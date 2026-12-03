@@ -9,6 +9,7 @@ import type { PagePack } from '../lib/pages'
 import TopBar from '../components/TopBar.astro'
 import Footer from '../components/Footer.astro'
 import FloatingActions from '../components/FloatingActions.astro'
+import ChatBot from '../components/ChatBot.astro'
 import { Nav } from '../components/islands/Nav'
 
 type Props = {
@@ -47,6 +48,7 @@ const head = headHtml(page ? buildHead(page) : NOT_FOUND_HEAD)
       </main>
       <Footer />
       <FloatingActions />
+      <ChatBot />
     </div>
     <script>
       import '../scripts/site'
