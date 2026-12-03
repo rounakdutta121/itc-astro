@@ -62,10 +62,10 @@ export const saltPage = {
     'At ITC India, we help the customer with six major standards of salt fog test providing assistance with several other related tests. Our team of experts with years of experience in testing provide the best testing guidance and analysis support.',
   ],
   popularStandards: [
-    { label: 'JSS 55555 (Test Number 9)', href: '/jss-55555-testing' },
-    { label: 'IEC 60068-2-11', href: '/salt-spray-testing/iec-60068-2-11' },
-    { label: 'ASTM B117', href: '/salt-spray-testing/astm-b117' },
-    { label: 'ISO 9227', href: '/metal-iso-9227-salt-spray-test' },
+    { label: 'JSS 55555 (Test Number 9)', href: '/jss-55555-testing/' },
+    { label: 'IEC 60068-2-11', href: '/salt-spray-testing/#standards' },
+    { label: 'ASTM B117', href: '/salt-spray-testing/#standards' },
+    { label: 'ISO 9227', href: '/metal-iso-9227-salt-spray-test/' },
     { label: 'QM-333' },
   ],
   distinctionsTitle: 'Distinctions:',
@@ -74,22 +74,22 @@ export const saltPage = {
   distinctions: [
     {
       title: 'JSS 55555 (Test Number 9)',
-      href: '/jss-55555-testing',
+      href: '/jss-55555-testing/',
       text: 'Joint Service Specification number 55555 mentions the environmental tests mandatory for equipment used in defense service. Its Test Number-09 is about salt fog testing, with the objective to check the resistance against corrosion of components under test by replicating true salt laden moist environments. This standard incorporates multiple cyclic spraying methods along with a post-spray storage process. Once the test is conducted, the final and initial readings are compared.',
     },
     {
       title: 'IEC 60068-2-11',
-      href: '/salt-spray-testing/iec-60068-2-11',
+      href: '/salt-spray-testing/#standards',
       text: 'This section of IEC 60068 talks about salt mist testing which is an essential environment test for electronic and electric components used in commercial or industrial purposes. The test simulates a moderately warm environment at 35°C introducing constant spraying of NaCl solution with a specific concentration to expose the equipment’s strength against the moist environment. The time duration is a specimen dependent factor and after the test, readings are checked.',
     },
     {
       title: 'ASTM B117',
-      href: '/salt-spray-testing/astm-b117',
+      href: '/salt-spray-testing/#standards',
       text: 'ASTM B117 standard for salt testing is the first and oldest internationally recognised standard for salt testing which examines overall coating, metallic finishing and other protective measures specially for automotive electric products. Its continuous spraying method using a 5% w/w NaCl solution with specimen dependent time duration makes it an efficient method for corrosion testing. The test readings are calculated before and after the test, and during the test also if the standards suggest.',
     },
     {
       title: 'ISO 9227',
-      href: '/metal-iso-9227-salt-spray-test',
+      href: '/metal-iso-9227-salt-spray-test/',
       text: 'International Organisation for Standardization 9227 provides procedural details along with appropriate apparatus and tools to perform salt spray testing on equipment to check the metallic and protective layer’s resistivity against corrosion. This standard is distinct from other standards as it involves three separate salt solutions NSS, AASS and CASS such that continuous spraying and post-test analysis including interim inspection and chamber’s corrosivity check with respect to reference panel.',
     },
     {
@@ -124,86 +124,3 @@ export const saltPage = {
 }
 
 /** Lab-facing detail pages for the two PDFs supplied with the brief (original summaries). */
-export type SaltStandardDetail = {
-  slug: string
-  code: string
-  title: string
-  method: string
-  editionNote: string
-  lede: string
-  whoFor: string
-  whatWeCover: string[]
-  labFlow: string[]
-  outcomes: string[]
-}
-
-export const saltStandardDetails: SaltStandardDetail[] = [
-  {
-    slug: 'iec-60068-2-11',
-    code: 'IEC 60068-2-11',
-    title: 'Salt mist (Test Ka)',
-    method: 'Continuous salt mist',
-    editionNote: 'Environmental testing — Tests — Test Ka: Salt mist',
-    lede:
-      'Salt mist programmes for electrical and electronic products that must show corrosion resistance in a controlled NaCl atmosphere. ITC India runs chamber exposures aligned to your referred severity and duration.',
-    whoFor:
-      'Industrial and commercial equipment with metallic parts or coatings that may see humid, salt-influenced storage or service conditions.',
-    whatWeCover: [
-      'Chamber cleanliness, ventilation and temperature set-points for Test Ka style mist',
-      'NaCl solution preparation to the concentration and pH required by the specification',
-      'Specimen placement and orientation so condensate drip risk is controlled',
-      'Continuous mist duration agreed from the product drawing and standard',
-      'Post-exposure recovery / cleaning steps where the method requires them',
-      'Visual and functional compare against the pre-test baseline',
-    ],
-    labFlow: [
-      'Confirm purpose, severity and duration from the referred IEC clause and product docs.',
-      'Clean and condition the specimen; photograph and record initial state.',
-      'Load the chamber, verify spray and temperature, then start the mist run.',
-      'Hold exposure for the agreed period with monitoring of chamber conditions.',
-      'Remove, treat as specified, and inspect coatings, metals and function.',
-      'Issue the report with conditions, observations and pass / fail against acceptance criteria.',
-    ],
-    outcomes: [
-      'Evidence of coating / metal behaviour under salt mist',
-      'Documented chamber conditions and exposure time for compliance files',
-      'Clear notes on corrosion, blistering or functional change where observed',
-    ],
-  },
-  {
-    slug: 'astm-b117',
-    code: 'ASTM B117',
-    title: 'Operating salt spray (fog) apparatus',
-    method: 'Continuous salt spray fog',
-    editionNote: 'Standard Practice for Operating Salt Spray (Fog) Apparatus',
-    lede:
-      'ASTM B117 practice covers how salt spray apparatus is operated for comparative corrosion evaluation of coatings and metallic finishes. ITC India applies the practice parameters your programme calls for — typically continuous 5% NaCl fog with specimen-dependent duration.',
-    whoFor:
-      'Automotive electrical parts, coated metals and protective finishes that need a widely recognised salt spray exposure for quality and durability evidence.',
-    whatWeCover: [
-      'Apparatus operation consistent with B117 practice (collection rates, temperature, solution)',
-      '5% w/w NaCl fog generation and specimen racking / angling',
-      'Continuous spray duration taken from your product or customer specification',
-      'Interim observation when the programme requires mid-test checks',
-      'Post-test examination of finish, substrate and functional interfaces',
-      'Traceable reporting of apparatus conditions and results',
-    ],
-    labFlow: [
-      'Agree the exposure hours and acceptance criteria with your quality team.',
-      'Prepare solution and verify chamber readiness before loading samples.',
-      'Expose specimens under continuous fog for the specified period.',
-      'Perform any mid-test inspections called out in the work order.',
-      'Unload, clean or rinse as directed, and score visual / functional outcomes.',
-      'Deliver the test report with apparatus parameters and observations.',
-    ],
-    outcomes: [
-      'Comparative corrosion performance under B117-style fog',
-      'Record of fog conditions suitable for supplier and OEM review',
-      'Actionable coating or design feedback before field exposure',
-    ],
-  },
-]
-
-export function getSaltStandardDetail(slug: string) {
-  return saltStandardDetails.find((item) => item.slug === slug)
-}

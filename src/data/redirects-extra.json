@@ -1,0 +1,25 @@
+{
+  "_about": "Redirects the live WordPress site answers today that are not in the SEO handover vercel.json. Checked against https://www.itcindia.org on 29 Nov 2026. scripts/make-vercel-json.mjs merges them into vercel.json and src/data/redirects.json.",
+  "exact": {
+    "/about/": "/about-us/",
+    "/contact/": "/contact-us/",
+    "/electrical-safety-testing/": "/electrical-safety-testing-for-lighting-products/",
+    "/services/electrical-safety-testing/": "/electrical-safety-testing-for-lighting-products/",
+    "/iec-60068-2-6-vibration-testing/": "/iec-60068-2-6-vibration-testing-2-2/",
+    "/your-product-our-expertise-iec-60601-1-testing-for-success/": "/iec-60601-testing/"
+  },
+  "files": {
+    "/index.php": "/",
+    "/sitemap_index.xml": "/sitemap.xml",
+    "/wp-sitemap.xml": "/sitemap.xml",
+    "/page-sitemap.xml": "/sitemap.xml",
+    "/post-sitemap.xml": "/sitemap.xml",
+    "/category-sitemap.xml": "/sitemap.xml",
+    "/post_tag-sitemap.xml": "/sitemap.xml"
+  },
+  "patterns": [
+    { "source": "/blog/page/(\\d+)(/?)", "destination": "/blog/" },
+    { "source": "/page/(\\d+)(/?)", "destination": "/blog/" },
+    { "source": "/author/([^/]+)(/?)", "destination": "/blog/" }
+  ]
+}

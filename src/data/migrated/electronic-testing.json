@@ -1,0 +1,164 @@
+{
+  "hero": "/images/page-heroes/electronic-testing.webp",
+  "heroPortrait": "/images/page-heroes/electronic-testing-portrait.webp",
+  "generatedIntro": "/images/page-sections/electronic-testing-s1.webp",
+  "generatedMid": "/images/page-sections/electronic-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/electronic-testing-s1.webp",
+    "/images/page-sections/electronic-testing-s2.webp",
+    "/images/page-sections/electronic-testing-s3.webp",
+    "/images/page-sections/electronic-testing-s4.webp",
+    "/images/page-sections/electronic-testing-s5.webp",
+    "/images/page-sections/electronic-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "REWRITE",
+  "note": "0 / 3 | 86 | no meta, thin | REWRITE – Electronic hub",
+  "slug": "electronic-testing",
+  "path": "/electronic-testing/",
+  "source": "https://www.itcindia.org/electronic-testing/",
+  "ok": true,
+  "title": "Electronic Testing - Electrical Safety Testing Laboratory",
+  "h1": "Electronic Testing Services",
+  "description": "EMC/EMI Testing Household Equipment Testing Information Technology Testing Electromedical Equipment Testing Testing For Medical Devices Patient Monitor testing IS 13450 PART 2 SEC 49/ IEC 80601-2-49/ISO 80601-2-49 Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133) Ventilator testing Lab as per ISO 80601-2-12 Nerve and Muscle Stimulator Testing as per IEC 60601-2-10 FREE testing…Read More+",
+  "sections": [
+    {
+      "heading": "Testing For Medical Devices",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/iec-80601-2-49-testing/\">Patient Monitor testing IS 13450 PART 2 SEC 49/ IEC 80601-2-49/ISO 80601-2-49</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133)",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">Ventilator testing Lab as per ISO 80601-2-12</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Nerve and Muscle Stimulator Testing as per IEC 60601-2-10",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">FREE testing for ventilators as per ISO 80601-2-12 /IEC 60601-1</a>",
+        "<a href=\"/testing-of-micro-wave-ovens/\">Testing of Micro- Wave Ovens as per IEC 60335-2-25 and IS 302 part 2 sec 25</a>",
+        "<a href=\"/testing-of-sensors-as-per-standard-iec-60751/\">Testing of sensors as per IEC 60751 </a>"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Electronic Product Testing Lab | Safety & EMC | ITC India",
+  "metaDescription": "Electronic product testing in India: IT and AV safety to IEC 62368-1, EMC, power supplies, UPS, inverters and telecom equipment. Get a quote.",
+  "canonical": "https://www.itcindia.org/electronic-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – handover doc → \"Electronic hub\"",
+  "wpType": "page",
+  "datePublished": "2018-07-20T04:42:39+00:00",
+  "dateModified": "2020-09-06T14:50:16+00:00"
+}

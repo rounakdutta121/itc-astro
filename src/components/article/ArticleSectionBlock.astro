@@ -1,0 +1,30 @@
+---
+import type { StoryBlock } from '../../lib/migrated'
+import { realTables } from '../../lib/migrated'
+import LinkedText from './LinkedText.astro'
+import SectionTables from './SectionTables.astro'
+import ArticleFigure from './ArticleFigure.astro'
+
+type Props = { block: StoryBlock }
+const { sec, index, images } = Astro.props.block
+const tables = realTables(sec.tables)
+---
+
+<section class="migrated-article__block">
+  <header class="migrated-article__block-head">
+    <span class="migrated-article__index" aria-hidden="true">{String(index).padStart(2, '0')}</span>
+    <h2 class="migrated-article__heading">{sec.heading}</h2>
+  </header>
+  <div class="migrated-article__block-body">
+    {sec.paragraphs.map((p) => <p><LinkedText text={p} /></p>)}
+    {
+      sec.bullets.length ? (
+        <ul class="migrated-article__bullets">
+          {sec.bullets.map((b) => <li><LinkedText text={b} /></li>)}
+        </ul>
+      ) : null
+    }
+    <SectionTables tables={tables} />
+    {images.map((im) => <ArticleFigure image={im} />)}
+  </div>
+</section>

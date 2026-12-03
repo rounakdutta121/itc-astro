@@ -1,0 +1,79 @@
+{
+  "path": "/software-testing/",
+  "slug": "software-testing",
+  "action": "REWRITE",
+  "ok": true,
+  "title": "Software Testing | ITC India",
+  "h1": "Software Testing Services",
+  "description": "Medical Device Usability Testing as per IEC 62366",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Medical Device Usability Testing as per IEC 62366"
+      ],
+      "bullets": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "hero": "/images/page-heroes/software-testing.webp",
+  "source": "https://www.itcindia.org/software-testing/",
+  "note": "8 | thin | REWRITE – Software hub",
+  "category": "electrical",
+  "heroPortrait": "/images/page-heroes/software-testing-portrait.webp",
+  "scrapedImages": [],
+  "generatedIntro": "/images/page-sections/software-testing-s1.webp",
+  "generatedMid": "/images/page-sections/software-testing-s2.webp",
+  "relatedLinks": [
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/face-mask-testing-lab/",
+      "label": "All About Masks"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-rodent-test-for-cables/",
+      "label": "Anti Rodent Test for Cables"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    }
+  ],
+  "generatedSections": [
+    "/images/page-sections/software-testing-s1.webp",
+    "/images/page-sections/software-testing-s2.webp",
+    "/images/page-sections/software-testing-s3.webp",
+    "/images/page-sections/software-testing-s4.webp",
+    "/images/page-sections/software-testing-s5.webp",
+    "/images/page-sections/software-testing-s6.webp"
+  ],
+  "seoTitle": "Medical Device Software Testing | IEC 62304 | ITC India",
+  "metaDescription": "Software testing for regulated products: IEC 62304 medical device software, IoT and embedded systems, and cybersecurity testing. Get a quote.",
+  "canonical": "https://www.itcindia.org/software-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – handover doc → \"Software hub\"",
+  "wpType": "page",
+  "datePublished": "2020-06-22T05:10:02+00:00",
+  "dateModified": "2020-11-24T07:10:18+00:00"
+}

@@ -1,0 +1,165 @@
+{
+  "hero": "/images/page-heroes/electrical-testing.webp",
+  "heroPortrait": "/images/page-heroes/electrical-testing-portrait.webp",
+  "generatedIntro": "/images/page-sections/electrical-testing-s1.webp",
+  "generatedMid": "/images/page-sections/electrical-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/electrical-testing-s1.webp",
+    "/images/page-sections/electrical-testing-s2.webp",
+    "/images/page-sections/electrical-testing-s3.webp",
+    "/images/page-sections/electrical-testing-s4.webp",
+    "/images/page-sections/electrical-testing-s5.webp",
+    "/images/page-sections/electrical-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "REWRITE",
+  "note": "0 / 2 | 121 | no meta, thin | REWRITE – Electrical hub, P14 (full text in Content tab)",
+  "slug": "electrical-testing",
+  "path": "/electrical-testing/",
+  "source": "https://www.itcindia.org/electrical-testing/",
+  "ok": true,
+  "title": "Electrical Testing - Electrical Safety Testing Laboratory",
+  "h1": "Electrical Testing Services",
+  "description": "Machinery Equipment Testing IP Testing Battery Testing Cable Gland Testing Cable Tray Testing Household Equipment Testing Photovoltaic Modules Testing Lab and Measuring Instruments Testing Testing for Lighting Products Solar Fence Energizer Testing Testing of Electric Food Mixers & Grinders as per standard IS 4250 Testing of Electric Motors as per standard IEC 60034 and IS…Read More+",
+  "sections": [
+    {
+      "heading": "Solar Fence Energizer Testing",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/electrical-kitchen-machine-testing/\">Testing of Electric Food Mixers &amp; Grinders as per standard IS 4250</a>",
+        "<a href=\"/electrical-motor-testing-lab/\">Testing of Electric Motors as per standard IEC 60034 and IS 325 /IS 996 /IS 9283 </a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IEC 60204-1 Safety of Machinery – Electrical Equipment of Machines",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/electrical-testing-for-automotive-components-2/\">Electrical testing /Fatigue Testing/Perfromance Tetsing of Automotive components /Automotive Luminaries</a>",
+        "<a href=\"/iec-61010-2-051-testing/\">Mixing and Stirring laboratory Equipment Testing as per standard IEC 61010-2-051</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/\">Plugs and socket testing Lab </a>",
+        "<a href=\"/testing-of-packing-for-transportations-lithium-ion-batteries/\">Testing of Packing for Transportations Lithium ion Batteries </a>"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Electrical Testing Lab | Product Safety Testing | ITC India",
+  "metaDescription": "NABL-accredited electrical testing for appliances, cables, enclosures, switchgear, batteries, solar and lighting products to IS and IEC standards.",
+  "canonical": "https://www.itcindia.org/electrical-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – audit doc, tab \"Ready-to-Use Content\" → Electrical hub",
+  "wpType": "page",
+  "datePublished": "2018-07-20T04:31:44+00:00",
+  "dateModified": "2020-04-28T07:20:03+00:00"
+}

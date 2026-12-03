@@ -15,7 +15,7 @@ export const siteFooter = {
     title: "Contact Us",
     company: 'ITC India Pvt Ltd.',
     address: 'Plot No. 146, JLPL Industrial Area, Sector 82, Mohali, Punjab,160062',
-    phoneDisplay: '09316473033',
+    phoneDisplay: '+91 93164 73033',
     phoneHref: 'tel:+919316473033',
     email: 'info@itcindia.org',
   },
@@ -26,11 +26,11 @@ export const siteFooter = {
   },
   {
     "label": "About Us",
-    "href": "/about-us"
+    "href": "/about-us/"
   },
   {
     "label": "Testing Services",
-    "href": "/services"
+    "href": "/services/"
   }
 ] as { label: string; href: string }[],
 } as const

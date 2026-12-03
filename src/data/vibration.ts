@@ -44,9 +44,9 @@ export const vibrationPage = {
   standardsIntro:
     'With a variety of vibration testing standards followed, we at ITC India conduct the testing based on the listed standards:',
   popularStandards: [
-    { label: 'IEC 60068 - 2 - 6', href: '/iec-60068-2-6-vibration-testing-2-2' },
-    { label: 'IEC 60068 - 2 - 64', href: '/vibration-testing/iec-60068-2-64' },
-    { label: 'JSS 55555 Test No. 28', href: '/jss-55555-testing' },
+    { label: 'IEC 60068 - 2 - 6', href: '/iec-60068-2-6-vibration-testing-2-2/' },
+    { label: 'IEC 60068 - 2 - 64', href: '/vibration-testing/#standards' },
+    { label: 'JSS 55555 Test No. 28', href: '/jss-55555-testing/' },
   ],
   standardsMore: 'And more…',
   distinctionsTitle: 'Distinctions:',
@@ -55,27 +55,27 @@ export const vibrationPage = {
   distinctions: [
     {
       title: 'IEC 60068-2-6:',
-      href: '/iec-60068-2-6-vibration-testing-2-2',
+      href: '/iec-60068-2-6-vibration-testing-2-2/',
       text: 'This part of IEC 60068 deals with the method of test (sine testing) used to check compliance of components and equipment which during transportation or in service are subjected to harmonic vibrational patterns. These conditions are replicated empirically in a controlled environment, examining the specimen and recording its response as an analysis report. Majorly serving the purpose for industrial and commercial equipment, IEC 60068-2-6 becomes an internationally recognised standard for sine testing.',
     },
     {
       title: 'IEC 60068-2-64:',
-      href: '/vibration-testing/iec-60068-2-64',
+      href: '/vibration-testing/#standards',
       text: 'This part of IEC 60068 deals with the method of test (random vibration) used to check the strength of the device under test (DUT) when subjected under vibrations of stochastic nature during transportation or in service conditions. The simulated set-up uses a single or multiple control points system to conduct the test using different frequencies on the specimen recording its response. And thus, IEC 60068-2-64 is recognised as an international standard for broadband random vibration testing.',
     },
     {
       title: 'JSS 55555 (Test No. 28):',
-      href: '/jss-55555-testing',
+      href: '/jss-55555-testing/',
       text: 'Joint Services Specification (JSS 55555) specifies environmental test procedures for military electronic and electrical equipment. Out of its 31 specified testings, Test Number 28 talks about vibration testing where both sine test (as Sinusoidal Vibration System) and random vibration test (Random Vibration System) are included. Describing the various parameters and scope of response, the fourth revision in JSS 55555 finds random vibration testing a more effective method of exposing the structural weakness of the equipment.',
     },
     {
       title: 'JSS 50101 (Test No. 23):',
-      href: '/jss-50101-testing',
+      href: '/jss-50101-testing/',
       text: 'Joint Service Specification Number 50101 provides methods and norms for environment testing of electronic devices and components used in defense services. This test serves the intention of predetermining the potential cause of failure when exposed to the service environment. Its Test Number 23 elaborates on sinusoidal vibration testing where the specimen is subjected to vibrational parameters explicitly mentioned with characteristics. The referred table is titled as Sinusoidal Vibration Severities.',
     },
     {
       title: 'IEC 61373',
-      href: '/iec-61373-vibration-testing',
+      href: '/iec-61373-vibration-testing/',
       text: 'This international standard defines shock and vibration testing requirements for railway rolling stock equipment. It specifies random vibration and shock testing levels to verify that equipment can withstand the random operational vibrations and impacts encountered during train transit.',
     },
   ],
@@ -115,93 +115,4 @@ export const vibrationPage = {
     },
   ],
   whatsappHref: `https://wa.me/${company.whatsapp}`,
-}
-
-export type VibrationStandardDetail = {
-  slug: string
-  code: string
-  title: string
-  method: string
-  editionNote: string
-  lede: string
-  whoFor: string
-  whatWeCover: string[]
-  labFlow: string[]
-  outcomes: string[]
-}
-
-/**
- * Lab-facing pages for the two IEC programmes.
- * Written as original service copy — not a reproduction of IEC text.
- */
-export const vibrationStandardDetails: VibrationStandardDetail[] = [
-  {
-    slug: 'iec-60068-2-6',
-    code: 'IEC 60068-2-6',
-    title: 'Sinusoidal vibration (Test Fc)',
-    method: 'Sinusoidal / sine testing',
-    editionNote: 'Environmental testing — Tests — Test Fc: Vibration (sinusoidal)',
-    lede:
-      'Sine vibration programmes for components and equipment that see harmonic vibration in transport or service. ITC India runs controlled shaker profiles with defined frequency ranges, amplitude limits and endurance strategy taken from your product specification.',
-    whoFor:
-      'Industrial and commercial electrical / electronic products that must demonstrate durability under coherent sinusoidal motion — fixtures moving in phase along parallel axes with uniform amplitude.',
-    whatWeCover: [
-      'Basic motion setup on the vibration shaker with mounting that matches service fixing',
-      'Control approach — single-point or multipoint — agreed against the governing specification',
-      'Frequency window, displacement / acceleration amplitude and sweep or fixed-frequency endurance',
-      'Tolerance checks for signal quality, spurious motion and frequency accuracy during the run',
-      'Response investigation where the specification calls for resonance or critical-frequency review',
-      'Preconditioning, intermediate checks and final visual / electrical / mechanical measurements',
-    ],
-    labFlow: [
-      'Confirm purpose and severity from your referred specification and product drawings.',
-      'Record DUT identity, mounting method and sensor locations near fixing points.',
-      'Establish machine limits, then prove response at a low excitation level.',
-      'Apply the sine endurance — sweep cycles or fixed frequencies — on each required axis.',
-      'Capture unusual behaviour, then compare post-test condition with the starting baseline.',
-      'Issue the report with test conditions, observations and pass / fail against the acceptance criteria.',
-    ],
-    outcomes: [
-      'Evidence that the DUT withstands the specified harmonic vibration environment',
-      'Clear record of severities, axes, durations and functional / structural response',
-      'Actionable notes on weakness, resonance behaviour or improvement scope where observed',
-    ],
-  },
-  {
-    slug: 'iec-60068-2-64',
-    code: 'IEC 60068-2-64',
-    title: 'Broadband random vibration (Test Fh)',
-    method: 'Broadband random vibration',
-    editionNote:
-      'Environmental testing — Tests — Test Fh: Vibration, broadband random and guidance',
-    lede:
-      'Random vibration programmes for products exposed to stochastic dynamic loads. ITC India applies controlled acceleration spectral density (ASD) profiles with agreed RMS levels, frequency span and duration — including guidance spectra for transport, stationary install, wheeled vehicles or aircraft-mounted equipment when specified.',
-    whoFor:
-      'Equipment that must keep functional and structural integrity under non-deterministic vibration — broadband excitation that exercises many frequencies together rather than a single sine tone.',
-    whatWeCover: [
-      'Shaker motion, cross-axis behaviour and mounting aligned to the service configuration',
-      'Measuring chain and control strategy for the defined ASD shape and crest-factor limits',
-      'Test frequency range, RMS acceleration and spectral breakpoints from the referred severity',
-      'Low-level equalisation before full-level random testing where the method requires it',
-      'Optional initial / final vibration response investigation around the random endurance',
-      'Recovery, final functional checks and a report that states conditions and results',
-    ],
-    labFlow: [
-      'Map the required spectrum category and breakpoints to your product’s use case.',
-      'Fixture the DUT, place control / response sensors and verify the measuring system.',
-      'Equalise at low level, then raise to the specified random severity for the set duration.',
-      'Run each required axis; watch for functional interruption or structural change.',
-      'Complete final response and performance checks after recovery where specified.',
-      'Deliver the test report with spectrum used, RMS, duration, axes and pass / fail outcome.',
-    ],
-    outcomes: [
-      'Proof of strength under broadband random vibration representative of the service environment',
-      'Documented ASD profile, control method and measured response for compliance files',
-      'Engineering insight into dynamic weakness before field or distribution exposure',
-    ],
-  },
-]
-
-export function getVibrationStandardDetail(slug: string) {
-  return vibrationStandardDetails.find((item) => item.slug === slug)
 }

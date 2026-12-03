@@ -1,0 +1,20 @@
+{
+  "path": "/about-us/",
+  "slug": "about-us",
+  "ok": false,
+  "seoOnly": true,
+  "source": "https://www.itcindia.org/about-us/",
+  "sections": [],
+  "images": [],
+  "hero": null,
+  "seoTitle": "About ITC India | NABL Accredited Testing Lab",
+  "metaDescription": "About ITC India Pvt Ltd, NABL-accredited testing and calibration laboratory in Mohali, Punjab: our labs, accreditations and team.",
+  "h1": "About Us",
+  "canonical": "https://www.itcindia.org/about-us/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging page (custom built). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2015-03-18T10:54:49+00:00",
+  "dateModified": "2025-05-02T05:44:23+00:00"
+}

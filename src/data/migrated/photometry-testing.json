@@ -1,0 +1,89 @@
+{
+  "hero": "/images/page-heroes/photometry-testing.webp",
+  "heroPortrait": "/images/page-heroes/photometry-testing-portrait.webp",
+  "generatedIntro": "/images/page-sections/photometry-testing-s1.webp",
+  "generatedMid": "/images/page-sections/photometry-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/photometry-testing-s1.webp",
+    "/images/page-sections/photometry-testing-s2.webp",
+    "/images/page-sections/photometry-testing-s3.webp",
+    "/images/page-sections/photometry-testing-s4.webp",
+    "/images/page-sections/photometry-testing-s5.webp",
+    "/images/page-sections/photometry-testing-s6.webp"
+  ],
+  "category": "photometry",
+  "action": "REWRITE",
+  "note": "hub page – exact 7 content links from live itcindia.org/photometry-testing",
+  "slug": "photometry-testing",
+  "path": "/photometry-testing/",
+  "source": "https://www.itcindia.org/photometry-testing/",
+  "ok": true,
+  "title": "Photometry Testing Laboratory in India | ITC India",
+  "h1": "Photometry Testing Lab",
+  "description": "Luminaries/LED Product Testing, LM-79 Testing, LM-80 Testing, Testing and Calibration of UV Lamp, Calibrating a UV intensity Meter, Measuring UV intensity.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "ITC India provides photometry testing for luminaires, LED products and UV light sources. Use the service links below to open each dedicated programme page for scope, method and enquiry."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Photometry Testing Services",
+      "paragraphs": [
+        "These are the photometry programmes listed on this page — seven service links, each opening its dedicated laboratory page."
+      ],
+      "bullets": [
+        "<a href=\"/luminaries-led-product-testing/\">Luminaries/LED Product Testing</a> — photometric evaluation for luminaires and LED lighting products.",
+        "<a href=\"/lm-79-testing/\">LM-79 Testing</a> — optical and electrical measurements of solid-state lighting as per IES LM-79.",
+        "<a href=\"/lm-80-testing/\">LM-80 Testing</a> — lumen maintenance testing for LED packages, arrays and modules.",
+        "<a href=\"/testing-of-uv-light-bulbs/\">Testing and Calibration of UV Lamp</a> — UV lamp / UV light bulb testing programmes.",
+        "<a href=\"/testing-of-uv-light-bulbs/\">Testing and Calibration of UV Lamp</a> — UV lamp calibration support for intensity verification.",
+        "<a href=\"/calibrating-a-uv-intensity-meter/\">Calibrating a UV intensity Meter</a> — calibration of UV intensity meters for reliable irradiance readings.",
+        "<a href=\"/measuring-uv-intensity/\">Measuring UV intensity</a> — measurement of UV intensity for lamps, processes and verification setups."
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/luminaries-led-product-testing/",
+      "label": "Luminaries/LED Product Testing"
+    },
+    {
+      "href": "/lm-79-testing/",
+      "label": "LM-79 Testing"
+    },
+    {
+      "href": "/lm-80-testing/",
+      "label": "LM-80 Testing"
+    },
+    {
+      "href": "/testing-of-uv-light-bulbs/",
+      "label": "Testing and Calibration of UV Lamp"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/measuring-uv-intensity/",
+      "label": "Measuring UV intensity"
+    }
+  ],
+  "seoTitle": "Photometry Testing Lab | LM-79, IES & Lux | ITC India",
+  "metaDescription": "NABL photometry testing for LED lamps and luminaires: LM-79, luminous flux, efficacy, CCT, CRI, light distribution and IES files. Get a quote.",
+  "canonical": "https://www.itcindia.org/photometry-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – handover doc → \"Photometry hub\"",
+  "wpType": "page",
+  "datePublished": "2018-07-20T05:27:48+00:00",
+  "dateModified": "2020-11-24T05:50:33+00:00"
+}

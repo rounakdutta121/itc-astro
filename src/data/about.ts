@@ -1,12 +1,5 @@
 import { company } from './content'
 
-export const aboutSeo = {
-  title: 'About US - Electrical Safety Testing Laboratory',
-  description:
-    'ITC India, NABL and IABCBL Accreditated Electrical Testing Laboratory',
-  canonical: 'https://www.itcindia.org/about-us/',
-}
-
 export const aboutHeroImage = {
   landscape: '/images/about/hero-people.webp',
   portrait: '/images/about/hero-people-portrait.webp',

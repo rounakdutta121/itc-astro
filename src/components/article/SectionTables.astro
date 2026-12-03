@@ -1,0 +1,39 @@
+---
+import type { ContentTable } from '../../lib/pages'
+import { realTables } from '../../lib/migrated'
+import LinkedText from './LinkedText.astro'
+
+type Props = { tables?: ContentTable[] }
+const list = realTables(Astro.props.tables)
+---
+
+{
+  list.map((table) => (
+    <div class="vib-distinctions__table-wrap migrated-article__table" role="region" aria-label="Reference table">
+      <table class="vib-distinctions__table">
+        {table.headers?.length ? (
+          <thead>
+            <tr>
+              {table.headers.map((h) => (
+                <th scope="col">{h}</th>
+              ))}
+            </tr>
+          </thead>
+        ) : null}
+        <tbody>
+          {table.rows.map((row) => (
+            <tr>
+              {row.map((cell, ci) =>
+                ci === 0 ? (
+                  <th scope="row"><LinkedText text={cell} /></th>
+                ) : (
+                  <td><LinkedText text={cell} /></td>
+                ),
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ))
+}

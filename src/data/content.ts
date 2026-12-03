@@ -18,39 +18,18 @@ export const company = {
 export { siteNav as navMenu, type NavItem } from './siteMenu'
 export { siteFooter } from './siteFooter'
 
-/** Flat primary links kept for any simple consumers. */
-export const navLinks = [
-  { label: 'Home', href: '/' },
-  { label: 'About Us', href: '/about-us' },
-  { label: 'Testing Services', href: '/services' },
-  { label: 'Vibration Testing Lab', href: '/vibration-testing' },
-  { label: 'Salt Spray Testing Lab', href: '/salt-spray-testing' },
-  { label: 'JSS 55555 Testing Laboratory in India | ITC India', href: '/jss-55555-testing' },
-  { label: 'Contact Us', href: '/contact-us' },
-  { label: 'Career in ITC', href: '/careers' },
-]
-
-export const homeSeo = {
-  title: 'NABL Accredited Electrical Safety Testing Lab | ITC India',
-  description:
-    'NABL-accredited electrical safety & product testing lab in Mohali, India. EMC, IP, vibration, battery, medical & calibration testing. Get a quote.',
-  canonical: 'https://www.itcindia.org/',
-}
-
 export const heroContent = {
-  eyebrow: 'NABL-Accredited Lab · Mohali, India',
-  title: 'Electrical Safety & Product Testing Laboratory',
+  eyebrow: 'NABL-Accredited Lab · Electrical & Product Testing',
   lede: 'NABL-accredited testing and calibration for manufacturers and exporters. Get test reports for BIS, CE and global market approvals from one lab in Mohali, Punjab.',
   primaryCta: 'Get a Testing Quote',
-  primaryHref: '/contact-us',
+  primaryHref: '/contact-us/',
   secondaryCta: 'Call +91 93164 73033',
   slides: [
     {
       landscape: '/images/hero-cinematic.webp',
       portrait: '/images/hero-cinematic-portrait.webp',
-      line1: 'Electrical Safety &',
-      line2: 'Product Testing',
-      line2Break: 'Laboratory',
+      line1: 'Electrical Safety',
+      line2: 'Testing Laboratory',
     },
     {
       landscape: '/images/hero-slide-1.webp',
@@ -95,7 +74,8 @@ export const services = [
     description:
       'Safety testing for appliances, cables, enclosures, switchgear, batteries and solar products to IEC and IS standards.',
     image: '/images/svc-electrical.webp',
-    href: '/electrical-testing',
+    imageAlt: 'Bench power supplies with test leads connected to a wiring harness',
+    href: '/electrical-testing/',
     cta: 'View Electrical Testing tests',
   },
   {
@@ -105,7 +85,8 @@ export const services = [
     description:
       'IEC 60601 safety and essential performance testing for medical electrical equipment and patient monitors.',
     image: '/images/svc-medical.webp',
-    href: '/iec-60601-testing',
+    imageAlt: 'Electrical safety analyser connected to medical equipment on a lab bench',
+    href: '/iec-60601-testing/',
     cta: 'View Electro-Medical Testing tests',
   },
   {
@@ -115,7 +96,8 @@ export const services = [
     description:
       'IEC 62368-1 testing for IT, audio-video, power supplies, UPS and inverters.',
     image: '/images/svc-electronics.webp',
-    href: '/electronic-testing',
+    imageAlt: 'Circuit board under a stereo microscope on an ESD-safe mat',
+    href: '/electronic-testing/',
     cta: 'View Electronic Testing tests',
   },
   {
@@ -125,7 +107,8 @@ export const services = [
     description:
       'Emission and immunity testing to CISPR 11, CISPR 15, IEC 61000 and EN 301 489.',
     image: '/images/svc-emc.webp',
-    href: '/emc-emi-testing',
+    imageAlt: 'Antenna mast inside an anechoic EMC test chamber',
+    href: '/emc-emi-testing/',
     cta: 'View EMC / EMI Testing tests',
   },
   {
@@ -135,7 +118,8 @@ export const services = [
     description:
       'IP41 to IP69K, vibration, shock, salt spray, solar radiation, JSS 55555 and MIL-STD-810H.',
     image: '/images/svc-ip.webp',
-    href: '/environmental-testing-services',
+    imageAlt: 'Water spray chamber for IP ingress protection testing',
+    href: '/environmental-testing-services/',
     cta: 'View Environmental & IP Testing tests',
   },
   {
@@ -145,7 +129,8 @@ export const services = [
     description:
       'LM-79, LM-80 and RDSO photometry for LED luminaires and lighting products.',
     image: '/images/svc-photometry.webp',
-    href: '/photometry-testing',
+    imageAlt: 'Integrating sphere for measuring lamp light output',
+    href: '/photometry-testing/',
     cta: 'View Photometry Testing tests',
   },
   {
@@ -155,7 +140,8 @@ export const services = [
     description:
       'NABL calibration for temperature, humidity, pressure, energy meters, glassware and EMC generators.',
     image: '/images/svc-calibration.webp',
-    href: '/energy-meter-calibration-testing-nabl',
+    imageAlt: 'Digital multimeters and reference instruments laid out for calibration',
+    href: '/energy-meter-calibration-testing-nabl/',
     cta: 'View Calibration Services tests',
   },
   {
@@ -165,7 +151,8 @@ export const services = [
     description:
       'IEC 61010 safety testing for lab, measuring, IVD and control equipment.',
     image: '/images/laboratory.webp',
-    href: '/iec-61010-1-testing',
+    imageAlt: 'Oscilloscope and handheld meters used on laboratory measuring equipment',
+    href: '/iec-61010-1-testing/',
     cta: 'View Laboratory Equipment tests',
   },
   {
@@ -175,7 +162,8 @@ export const services = [
     description:
       'PPE, robot safety (ISO 10218, ISO 13482), RoHS and chemical composition testing.',
     image: '/images/mechanical.webp',
-    href: '/mechanical-testing',
+    imageAlt: 'Mechanical test rigs for load and material testing',
+    href: '/mechanical-testing/',
     cta: 'View Mechanical & Chemical tests',
   },
   {
@@ -185,7 +173,8 @@ export const services = [
     description:
       'ISTA 1A–1D and 2A–2C transit tests: vibration, drop and compression.',
     image: '/images/packaging.webp',
-    href: '/packaging',
+    imageAlt: 'Cardboard boxes on a vibration table and a drop tester for packaging tests',
+    href: '/packaging/',
     cta: 'View Packaging Testing tests',
   },
   {
@@ -194,7 +183,8 @@ export const services = [
     title: 'Software Testing',
     description: 'IEC 62304 medical device software and Bluetooth testing.',
     image: '/images/svc-software.webp',
-    href: '/software-testing',
+    imageAlt: 'Monitors showing code and test dashboards for software testing',
+    href: '/software-testing/',
     cta: 'View Software Testing tests',
   },
   {
@@ -204,7 +194,8 @@ export const services = [
     description:
       'Drone and IoT security testing, plus our cybersecurity division.',
     image: '/images/svc-security.webp',
-    href: '/drone-information-security-testing',
+    imageAlt: 'Monitors showing security dashboards for connected-device cybersecurity testing',
+    href: '/drone-information-security-testing/',
     cta: 'View Information Security tests',
   },
 ]
@@ -220,11 +211,11 @@ export const aboutSection = {
   bullets: [
     {
       label: 'NABL accreditation under ISO/IEC 17025',
-      href: '/nabl-scope-certificate-india',
+      href: '/nabl-scope-certificate-india/',
     },
     {
       label: 'TEC fee schedule',
-      href: '/about-us/tec-fee-schedule',
+      href: '/about-us/tec-fee-schedule/',
     },
   ],
   cta: 'Plan a Lab Visit',
@@ -281,42 +272,42 @@ export const processSteps = [
 export const popularTests = [
   {
     label: 'IP Testing (IP65, IP66, IP67, IP68, IP69K)',
-    href: '/ip-testing-laboratory-india',
+    href: '/ip-testing-laboratory-india/',
   },
-  { label: 'Vibration Testing Lab', href: '/vibration-testing' },
+  { label: 'Vibration Testing Lab', href: '/vibration-testing/' },
   {
     label: 'Battery Testing IS 16046 / IEC 62133',
-    href: '/batteries-for-portable-products-testing-lab-is-16046-iec-62133',
+    href: '/batteries-for-portable-products-testing-lab-is-16046-iec-62133/',
   },
   {
     label: 'UN 38.3 Lithium Battery Testing',
-    href: '/un-38-3-lithium-ion-batteries-transpotation-testing',
+    href: '/un-38-3-lithium-ion-batteries-transpotation-testing/',
   },
   {
     label: 'IEC 60601 Medical Device Testing',
-    href: '/iec-60601-testing',
+    href: '/iec-60601-testing/',
   },
   {
     label: 'IEC 60335 Household Appliance Testing',
-    href: '/iec-60335-1-safety-testing-india',
+    href: '/iec-60335-1-safety-testing-india/',
   },
   {
     label: 'LM-79 Testing',
-    href: '/lm-79-testing',
+    href: '/lm-79-testing/',
   },
-  { label: 'JSS 55555 Environmental Testing', href: '/jss-55555-testing' },
-  { label: 'Salt Spray Testing', href: '/salt-spray-testing' },
+  { label: 'JSS 55555 Environmental Testing', href: '/jss-55555-testing/' },
+  { label: 'Salt Spray Testing', href: '/salt-spray-testing/' },
   {
     label: 'ATEX Testing',
-    href: '/atex-testing-certification',
+    href: '/atex-testing-certification/',
   },
   {
     label: 'Energy Meter Calibration (NABL)',
-    href: '/energy-meter-calibration-testing-nabl',
+    href: '/energy-meter-calibration-testing-nabl/',
   },
   {
     label: 'Calibration of Volumetric Glassware',
-    href: '/calibration-of-volumetric-glassware',
+    href: '/calibration-of-volumetric-glassware/',
   },
 ]
 
@@ -325,31 +316,31 @@ export const productCategories = [
     code: '60204',
     title: 'IEC 60204 Machinery',
     text: 'Metalworking, food, plastic, printing, wood, textile and construction machinery.',
-    href: '/machinery-equipment-testing-2',
+    href: '/machinery-equipment-testing-2/',
   },
   {
     code: '60598',
     title: 'IEC 60598 Lighting',
     text: 'Road lighting, emergency lighting, luminaires and lighting chains.',
-    href: '/electrical-safety-testing-for-lighting-products',
+    href: '/electrical-safety-testing-for-lighting-products/',
   },
   {
     code: '60601',
     title: 'IEC 60601 Medical',
     text: 'Hospital systems, infusion devices, autoclaves and stimulators.',
-    href: '/iec-60601-testing',
+    href: '/iec-60601-testing/',
   },
   {
     code: '61215',
     title: 'IEC 61215 PV Modules',
     text: 'Crystalline silicon PV design qualification and type approval.',
-    href: '/photovoltatc-pv-modules-testing',
+    href: '/photovoltatc-pv-modules-testing/',
   },
   {
     code: '61427',
     title: 'IEC 61427 Batteries',
     text: 'Secondary cells and batteries for photovoltaic energy systems.',
-    href: '/battery-testing',
+    href: '/battery-testing/',
   },
 ]
 

@@ -1,0 +1,23 @@
+---
+/**
+ * The live WordPress text of a custom-designed page (page JSON "contentHtml"). The custom design
+ * above it is new; this block keeps the text the old URL ranks with, so nothing is lost at launch.
+ */
+import type { PagePack } from '../lib/pages'
+import { PROSE_MIN_WORDS, wordCount } from '../lib/prose'
+import ProseContent from './ProseContent.astro'
+
+type Props = { page: PagePack }
+const { page } = Astro.props
+const show = Boolean(page.contentHtml) && wordCount(page.contentHtml) >= PROSE_MIN_WORDS
+---
+
+{
+  show && (
+    <section class="live-text">
+      <div class="wrap live-text__inner">
+        <ProseContent html={page.contentHtml!} pageH1={page.h1} />
+      </div>
+    </section>
+  )
+}
