@@ -19,6 +19,7 @@
 @import './components/HomeFaq.css';
 @import './components/Contact.css';
 @import './components/QuoteStrip.css';
+@import './components/QuoteModal.css';
 @import './components/ProseContent.css';
 @import './pages/VibrationTestingPage.css';
 @import './pages/AboutPage.css';

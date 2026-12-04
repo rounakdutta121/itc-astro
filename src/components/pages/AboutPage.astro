@@ -59,7 +59,7 @@ const h1 = pack.h1
         <h2 class="display">About ITC India</h2>
         {page.intro.map((p) => (
           <p>{p}</p>
-        ))}<SiteLink class="btn btn-solid" href="/contact-us">{page.cta}</SiteLink>
+        ))}<button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
       </div>
       <figure class="vib-intro__media">
         <img
@@ -214,7 +214,7 @@ const h1 = pack.h1
       <h2 class="display">Book an appointment now</h2>
       <p>{page.cta}</p>
       <div class="vib-cta__actions">
-        <SiteLink class="btn btn-solid" href="/contact-us">Book an appointment now</SiteLink>
+        <button type="button" class="btn btn-solid" data-open-quote>Book an appointment now</button>
         <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
       </div>
     </div>

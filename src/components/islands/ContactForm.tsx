@@ -1,14 +1,31 @@
 /**
- * Home / contact / service quote form. Posts to /api/contact and redirects to /thank-you/
+ * Home / contact / quote-modal form. Posts to /api/contact and redirects to /thank-you/
  * for Google Ads conversion tracking (GO-LIVE check #1 + #2).
  */
 import { useState, type SubmitEvent } from 'react'
 import { company, contactSection, services } from '../../data/content'
 import { goToThankYou, submitEnquiry } from '../../lib/submitEnquiry'
+import { isValidServiceId } from '../../lib/quoteService'
 
-export function ContactForm() {
+type Props = {
+  /** Prefix for field ids when more than one form is on the page (e.g. modal). */
+  idPrefix?: string
+  /** Pre-selected Testing category (services[].id). Empty = visitor chooses. */
+  defaultService?: string
+  /** Called after a successful submit, before thank-you redirect. */
+  onSuccess?: () => void
+  className?: string
+}
+
+export function ContactForm({
+  idPrefix = 'c',
+  defaultService = '',
+  onSuccess,
+  className = 'contact__form',
+}: Props) {
   const [pending, setPending] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const serviceDefault = isValidServiceId(defaultService) ? defaultService : ''
 
   const onSubmit = async (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault()
@@ -27,6 +44,7 @@ export function ContactForm() {
         details: String(data.get('details') || ''),
         website: String(data.get('website') || ''),
       })
+      onSuccess?.()
       goToThankYou()
     } catch (err) {
       setPending(false)
@@ -34,8 +52,10 @@ export function ContactForm() {
     }
   }
 
+  const id = (name: string) => `${idPrefix}-${name}`
+
   return (
-    <form className="contact__form" onSubmit={onSubmit}>
+    <form className={className} onSubmit={onSubmit}>
       {/* honeypot */}
       <input
         className="hp"
@@ -47,24 +67,24 @@ export function ContactForm() {
       />
       <div className="contact__fields">
         <div className="field">
-          <label htmlFor="c-name">Name</label>
-          <input id="c-name" name="name" required placeholder="Full name" />
+          <label htmlFor={id('name')}>Name</label>
+          <input id={id('name')} name="name" required placeholder="Full name" />
         </div>
         <div className="field">
-          <label htmlFor="c-company">Company</label>
-          <input id="c-company" name="company" required placeholder="Company name" />
+          <label htmlFor={id('company')}>Company</label>
+          <input id={id('company')} name="company" required placeholder="Company name" />
         </div>
         <div className="field">
-          <label htmlFor="c-email">Email</label>
-          <input id="c-email" name="email" type="email" required placeholder="you@company.com" />
+          <label htmlFor={id('email')}>Email</label>
+          <input id={id('email')} name="email" type="email" required placeholder="you@company.com" />
         </div>
         <div className="field">
-          <label htmlFor="c-phone">Mobile</label>
-          <input id="c-phone" name="phone" type="tel" required placeholder={company.phoneDisplay} />
+          <label htmlFor={id('phone')}>Mobile</label>
+          <input id={id('phone')} name="phone" type="tel" required placeholder={company.phoneDisplay} />
         </div>
         <div className="field">
-          <label htmlFor="c-service">Testing category</label>
-          <select id="c-service" name="service" required defaultValue="">
+          <label htmlFor={id('service')}>Testing category</label>
+          <select id={id('service')} name="service" required defaultValue={serviceDefault}>
             <option value="" disabled>
               Select a category
             </option>
@@ -77,9 +97,9 @@ export function ContactForm() {
         </div>
       </div>
       <div className="field">
-        <label htmlFor="c-details">Product and standard</label>
+        <label htmlFor={id('details')}>Product and standard</label>
         <textarea
-          id="c-details"
+          id={id('details')}
           name="details"
           required
           placeholder="Product type, target standard and market..."

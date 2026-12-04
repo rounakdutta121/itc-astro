@@ -1,6 +1,4 @@
 ---
-import SiteLink from './SiteLink.astro'
-
 type Props = {
   id?: string
   text?: string
@@ -9,7 +7,7 @@ type Props = {
 }
 
 const DEFAULT_TEXT = 'Need a test plan for your product? Tell us the standard and target market.'
-const { id, text = DEFAULT_TEXT, href = '/contact-us', cta = 'Get a Quote' } = Astro.props
+const { id, text = DEFAULT_TEXT, cta = 'Get a Quote' } = Astro.props
 ---
 
 <section
@@ -19,6 +17,6 @@ const { id, text = DEFAULT_TEXT, href = '/contact-us', cta = 'Get a Quote' } = A
 >
   <div class="wrap quote-strip__inner">
     <p class="quote-strip__text">{text}</p>
-    <SiteLink class="btn btn-solid" href={href}>{cta}</SiteLink>
+    <button type="button" class="btn btn-solid" data-open-quote>{cta}</button>
   </div>
 </section>

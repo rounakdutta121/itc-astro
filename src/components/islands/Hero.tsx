@@ -5,7 +5,7 @@
 import { useEffect, useState } from 'react'
 import { company, heroContent } from '../../data/content'
 
-export function Hero({ h1, primaryHref }: { h1: string; primaryHref: string }) {
+export function Hero({ h1 }: { h1: string; primaryHref?: string }) {
   // "Electrical Safety Testing Laboratory" from the SEO sheet
   // Two styled lines, same words: "Electrical Safety" / "Testing Laboratory"
   const cut = h1.search(/\sTesting\b/)
@@ -84,9 +84,9 @@ export function Hero({ h1, primaryHref }: { h1: string; primaryHref: string }) {
         )}
         <p className="hero__lede">{heroContent.lede}</p>
         <div className="hero__actions">
-          <a className="btn btn-solid" href={primaryHref}>
+          <button type="button" className="btn btn-solid" data-open-quote>
             {heroContent.primaryCta}
-          </a>
+          </button>
           <a className="btn btn-line hero__line" href={`tel:${company.phone}`}>
             {heroContent.secondaryCta}
           </a>

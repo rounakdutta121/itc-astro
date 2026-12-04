@@ -414,9 +414,9 @@ export function Nav() {
         </nav>
 
         <div className="nav__end">
-          <SiteLink className="btn btn-solid nav__cta" href="/contact-us/">
+          <button type="button" className="btn btn-solid nav__cta" data-open-quote>
             Get a Quote
-          </SiteLink>
+          </button>
           <button
             className={`nav__toggle${open ? ' is-active' : ''}`}
             type="button"
@@ -465,13 +465,14 @@ export function Nav() {
         </div>
 
         <div className="nav__drawer-foot">
-          <SiteLink
+          <button
+            type="button"
             className="btn btn-solid"
-            href="/contact-us/"
+            data-open-quote
             onClick={close}
           >
             Get a Quote
-          </SiteLink>
+          </button>
         </div>
       </div>
     </header>

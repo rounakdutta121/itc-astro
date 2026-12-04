@@ -69,7 +69,7 @@ function richText(text: string) {
         ))}
         {page.introLinks.map(([before, label, href, after]) => (
           <p>{before}<SiteLink href={href}>{label}</SiteLink>{after}</p>
-        ))}<SiteLink class="btn btn-solid" href="/contact-us">{page.cta}</SiteLink>
+        ))}<button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
       </div>
       <figure class="vib-intro__media">
         <img
@@ -261,7 +261,7 @@ function richText(text: string) {
       <h2 class="display">Book an appointment now</h2>
       <p>{page.cta}</p>
       <div class="vib-cta__actions">
-        <SiteLink class="btn btn-solid" href="/contact-us">Book an appointment now</SiteLink>
+        <button type="button" class="btn btn-solid" data-open-quote>Book an appointment now</button>
         <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
       </div>
     </div>

@@ -23,6 +23,8 @@ export type PagePack = PageSeo & {
   slug: string
   title?: string
   description?: string
+  /** Migrated WordPress category slug – used to prefill the quote modal service field. */
+  category?: string
   sections: Section[]
   images: ImageRef[]
   scrapedImages?: ImageRef[]

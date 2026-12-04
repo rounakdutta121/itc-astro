@@ -71,9 +71,13 @@ http
     const url = new URL(req.url, 'http://localhost')
     const pathname = url.pathname
 
-    // Local stand-in for Vercel /api/contact.js
+    // Local stand-in for Vercel /api/*.js
     if (pathname === '/api/contact' && req.method === 'POST') {
       const { default: handler } = await import(new URL('../api/contact.js', import.meta.url))
+      return handler(req, res)
+    }
+    if (pathname === '/api/lead-event' && (req.method === 'POST' || req.method === 'OPTIONS')) {
+      const { default: handler } = await import(new URL('../api/lead-event.js', import.meta.url))
       return handler(req, res)
     }
 

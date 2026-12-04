@@ -5,3 +5,5 @@ dist
 .tools
 import-output/
 *.log
+.env
+.env.local
