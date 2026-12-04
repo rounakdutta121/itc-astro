@@ -194,15 +194,15 @@ function samePath(href: string, path: string) {
   return withSlash(href.split(/[?#]/)[0]) === path
 }
 
-function findNavContext(
-  items: NavItem[],
-  path: string,
-  parent: NavItem | null,
-): { node: NavItem; parent: NavItem | null } | null {
+const SIDEBAR_LIMIT = 20
+
+/** Full trail from the root menu down to the page (inclusive). */
+function findNavTrail(items: NavItem[], path: string, trail: NavItem[] = []): NavItem[] | null {
   for (const item of items) {
-    if (samePath(item.href, path)) return { node: item, parent }
+    const next = [...trail, item]
+    if (samePath(item.href, path)) return next
     if (item.children?.length) {
-      const found = findNavContext(item.children, path, item)
+      const found = findNavTrail(item.children, path, next)
       if (found) return found
     }
   }
@@ -210,25 +210,102 @@ function findNavContext(
 }
 
 function tidyLabel(label: string) {
-  let text = label.trim()
+  let text = label.trim().replace(/^["“]|["”]$/g, '')
   if (text.length > 3 && text === text.toUpperCase()) text = text.charAt(0) + text.slice(1).toLowerCase()
   return text.charAt(0).toUpperCase() + text.slice(1)
 }
 
-function linksFrom(items: NavItem[] | undefined, currentPath: string): RelatedLink[] {
+function pushLink(
+  out: RelatedLink[],
+  seen: Set<string>,
+  href: string,
+  label: string,
+  currentPath: string,
+  limit = SIDEBAR_LIMIT,
+) {
+  if (out.length >= limit || !href.startsWith('/')) return
+  const path = withSlash(href.split(/[?#]/)[0])
+  if (path === currentPath || seen.has(path)) return
+  const entry = pageIndex.get(path)
+  if (!entry || entry.noindex) return
+  seen.add(path)
+  out.push({ href: path, label: tidyLabel(label) })
+}
+
+/** Leaf test pages under a nav branch (walks nested groups like Household Appliances). */
+function walkLeaves(
+  items: NavItem[] | undefined,
+  currentPath: string,
+  out: RelatedLink[],
+  seen: Set<string>,
+  limit: number,
+) {
+  for (const item of items || []) {
+    if (out.length >= limit) return
+    if (item.children?.length) {
+      walkLeaves(item.children, currentPath, out, seen, limit)
+      continue
+    }
+    pushLink(out, seen, item.href, item.label, currentPath, limit)
+  }
+}
+
+/**
+ * Same-discipline tests: prefer the current subgroup (e.g. Household), then fill from the
+ * rest of the discipline so the rail stays on-topic and still shows more services.
+ */
+function collectDisciplineLinks(
+  discipline: NavItem,
+  currentPath: string,
+  trail: NavItem[] | null,
+  limit = SIDEBAR_LIMIT,
+): RelatedLink[] {
   const seen = new Set<string>()
   const out: RelatedLink[] = []
-  for (const item of items || []) {
-    if (!item.href.startsWith('/')) continue
-    const path = withSlash(item.href.split(/[?#]/)[0])
-    if (path === currentPath || seen.has(path)) continue
-    const entry = pageIndex.get(path)
-    if (!entry || entry.noindex) continue
-    seen.add(path)
-    out.push({ href: path, label: tidyLabel(item.label) })
-    if (out.length >= 16) break
+  const subgroup = trail && trail.length >= 3 ? trail[trail.length - 2] : null
+  if (subgroup?.children?.length && subgroup !== discipline) {
+    walkLeaves(subgroup.children, currentPath, out, seen, limit)
+  }
+  walkLeaves(discipline.children, currentPath, out, seen, limit)
+  if (out.length < Math.min(8, limit)) {
+    for (const item of discipline.children || []) {
+      if (item.children?.length) pushLink(out, seen, item.href, item.label, currentPath, limit)
+    }
   }
   return out
+}
+
+/** Top-level Testing Services group this page belongs to (Electrical, Photometry, …). */
+function disciplineForPath(path: string): NavItem | null {
+  const trail = findNavTrail(siteNav, path)
+  if (!trail?.length) return null
+  const servicesIdx = trail.findIndex(
+    (item) => samePath(item.href, '/services/') || /^testing services$/i.test(item.label),
+  )
+  if (servicesIdx >= 0) return trail[servicesIdx + 1] || null
+  return null
+}
+
+const CATEGORY_DISCIPLINE: Record<string, string> = {
+  electrical: '/electrical-testing/',
+  electronic: '/electronic-testing/',
+  emc: '/emc-emi-testing/',
+  photometry: '/photometry-testing/',
+  calibration: '/calibration-services/',
+  environmental: '/environmental-testing-services/',
+  mechanical: '/mechanical-testing/',
+  medical: '/iec-60601-testing/',
+  chemical: '/chemical-testing-and-analysis/',
+  packaging: '/packaging/',
+  software: '/software-testing/',
+}
+
+function disciplineFromCategory(category: string | undefined): NavItem | null {
+  if (!category) return null
+  const href = CATEGORY_DISCIPLINE[category.toLowerCase()]
+  if (!href) return null
+  const services = siteNav.find((item) => samePath(item.href, '/services/') || /^testing services$/i.test(item.label))
+  return services?.children?.find((item) => samePath(item.href, href)) || null
 }
 
 export type Sidebar = {
@@ -237,33 +314,51 @@ export type Sidebar = {
   note: string
 }
 
-/** Menu siblings when this page sits in the service menu. Otherwise the published popular tests. */
-function buildSidebar(currentPath: string): Sidebar {
-  const ctx = findNavContext(siteNav, currentPath, null)
-  if (ctx?.node.children?.length) {
-    const links = linksFrom(ctx.node.children, currentPath)
-    if (links.length) {
-      const label = ctx.node.label
-      if (/^about/i.test(label)) {
-        return { links, heading: 'About the laboratory', note: 'Accreditation, fees and terms.' }
-      }
-      if (/contact/i.test(label)) {
-        return { links, heading: 'Other ways to reach us', note: 'Support and the enquiry form.' }
-      }
-      return { links, heading: 'Tests in this service', note: 'Open a standard to see the scope.' }
+/**
+ * Sidebar: other tests in the same Testing Services discipline (nav tree), not the old
+ * alphabetical relatedLinks dump. Falls back to popular tests only when the page is outside
+ * the service menu.
+ */
+function buildSidebar(pack: PagePack): Sidebar {
+  const currentPath = pack.path
+  const trail = findNavTrail(siteNav, currentPath)
+  const root = trail?.[0]
+
+  if (root && /^about/i.test(root.label)) {
+    const seen = new Set<string>()
+    const aboutLinks: RelatedLink[] = []
+    for (const item of root.children || []) pushLink(aboutLinks, seen, item.href, item.label, currentPath, 12)
+    if (aboutLinks.length) {
+      return { links: aboutLinks, heading: 'About the laboratory', note: 'Accreditation, fees and terms.' }
     }
   }
-  if (ctx?.parent?.children?.length) {
-    const links = linksFrom(ctx.parent.children, currentPath)
+  if (root && /contact/i.test(root.label)) {
+    const seen = new Set<string>()
+    const links: RelatedLink[] = []
+    for (const item of root.children || []) pushLink(links, seen, item.href, item.label, currentPath, 12)
     if (links.length) {
-      return { links, heading: 'More in this group', note: ctx.parent.label }
+      return { links, heading: 'Other ways to reach us', note: 'Support and the enquiry form.' }
     }
   }
+
+  const discipline =
+    disciplineForPath(currentPath) || disciplineFromCategory((pack as PagePack & { category?: string }).category)
+  if (discipline) {
+    const links = collectDisciplineLinks(discipline, currentPath, trail, SIDEBAR_LIMIT)
+    if (links.length) {
+      return {
+        links,
+        heading: 'Other testing services',
+        note: `${links.length} in ${discipline.label} · related standards & articles`,
+      }
+    }
+  }
+
   const links = popularTests
     .map((item) => ({ href: withSlash(item.href.split(/[?#]/)[0]), label: item.label }))
     .filter((item) => item.href !== currentPath && pageIndex.get(item.href) && !pageIndex.get(item.href)!.noindex)
-    .slice(0, 8)
-  return { links, heading: 'Popular tests', note: 'Standards clients book most often.' }
+    .slice(0, 12)
+  return { links, heading: 'Other testing services', note: `${links.length} suggestions · related standards & articles` }
 }
 
 export type StoryBlock = { sec: Section; index: number; images: Figure[] }
@@ -303,7 +398,7 @@ export function articleModel(pack: PagePack) {
     faqSections,
     mediaCount: Math.min(allImages.length, 8),
     moduleCount: storySections.length,
-    sidebar: buildSidebar(pack.path),
+    sidebar: buildSidebar(pack),
   }
 }
 
