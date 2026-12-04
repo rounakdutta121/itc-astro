@@ -1,7 +1,7 @@
 export const siteFooter = {
   about: [
-  "Thank you for visiting our website and browsing our services.",
-  "If you have any query regarding testing and Certification. Kindly send us your testing requirements with the product technical details to submit you our testing charges."
+  "ITC India is a NABL-accredited testing and calibration laboratory in Mohali, Punjab.",
+  "Send the product name, the standard and the target market. We reply with the scope, the timeline and the testing charges."
 ],
   inquiry: {
     title: "Inquiry for Testing & Certification",
@@ -31,6 +31,14 @@ export const siteFooter = {
   {
     "label": "Testing Services",
     "href": "/services/"
+  },
+  {
+    "label": "Blog",
+    "href": "/blog/"
+  },
+  {
+    "label": "Privacy Policy",
+    "href": "/privacy-policy/"
   }
 ] as { label: string; href: string }[],
 } as const

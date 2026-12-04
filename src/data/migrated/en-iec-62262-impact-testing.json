@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/en-iec-62262-impact-testing.webp",
-  "heroPortrait": "/images/page-heroes/en-iec-62262-impact-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/en-iec-62262-impact-testing.webp",
   "generatedIntro": "/images/page-sections/en-iec-62262-impact-testing-s1.webp",
   "generatedMid": "/images/page-sections/en-iec-62262-impact-testing-s2.webp",
   "generatedSections": [
@@ -271,5 +271,6 @@
   "contentImportedAt": "2026-11-29T05:47:05.557Z",
   "wpType": "post",
   "datePublished": "2019-06-17T10:51:30+00:00",
-  "ogImage": "/wp-content/uploads/2019/06/Impact-Testing.webp"
+  "ogImage": "/wp-content/uploads/2019/06/Impact-Testing.webp",
+  "heroAlt": "Impact test on an electrical enclosure – EN/ IEC 62262 Impact Testing"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1.webp",
-  "heroPortrait": "/images/page-heroes/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1.webp",
   "generatedIntro": "/images/page-sections/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1-s1.webp",
   "generatedMid": "/images/page-sections/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1-s2.webp",
   "generatedSections": [
@@ -32,7 +32,10 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "– Circuit breakers"
+      ]
     },
     {
       "heading": "– Switches",
@@ -163,5 +166,6 @@
   "wpType": "page",
   "datePublished": "2022-10-26T09:25:36+00:00",
   "dateModified": "2022-10-26T09:25:37+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture5-1.webp"
+  "ogImage": "/wp-content/uploads/2022/10/Picture5-1.webp",
+  "heroAlt": "UPS and inverter performance test"
 }

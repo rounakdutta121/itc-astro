@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/usability-file.webp",
-  "heroPortrait": "/images/page-heroes/usability-file-portrait.webp",
+  "heroPortrait": "/images/page-heroes/usability-file.webp",
   "generatedIntro": "/images/page-sections/usability-file-s1.webp",
   "generatedMid": "/images/page-sections/usability-file-s2.webp",
   "generatedSections": [
@@ -36,8 +36,9 @@
       "images": []
     },
     {
-      "heading": "What are human factors & usability?",
+      "heading": "Understanding Regulatory Requirements for Human Factors Usability Testing",
       "paragraphs": [
+        "What are human factors & usability?",
         "Human factors: “…the application of knowledge about human capabilities (physical, sensory, emotional, and intellectual) and limitations to the design and development of tools, devices, systems, environments, and organizations….”",
         "Usability: “Characteristic of the USER INTERFACE that establishes EFFECTIVENESS, EFFICIENCY, ease of USER learning and USER satisfaction” (ISO/IEC 62366:2007)."
       ],
@@ -70,6 +71,15 @@
       "images": []
     },
     {
+      "heading": "Device use Errors",
+      "paragraphs": [
+        "For Example"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Transdermal Patch Products",
       "paragraphs": [],
       "bullets": [
@@ -80,8 +90,11 @@
       "images": []
     },
     {
-      "heading": "Quality System regulation:",
-      "paragraphs": [],
+      "heading": "FDA Regulations Relevant to HF: Quality System regulation:",
+      "paragraphs": [
+        "Did I make the product right?",
+        "Did I make the right product?"
+      ],
       "bullets": [
         "Design Controls -The need for human factors is implied:",
         "Design input – includes “needs of the user and patient”",
@@ -102,10 +115,13 @@
         "Potential use errors and failures have been eliminated or limited to the extent possible through appropriate application of human factors methods"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Relative to device effectiveness"
+      ]
     },
     {
-      "heading": "AAMI/ANSI HE75:2009",
+      "heading": "Human Factors Standards: AAMI/ANSI HE75:2009",
       "paragraphs": [
         "General considerations and principles",
         "Design elements",
@@ -134,7 +150,10 @@
         "Training"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Note: Currently undergoing revision"
+      ]
     },
     {
       "heading": "ANSI/AAMI/ISO 14971:2007",
@@ -158,7 +177,7 @@
     },
     {
       "src": "/images/migrated/usability-file/526347427c84.webp",
-      "alt": ""
+      "alt": "Human-machine interface diagram linking human perception, processing and control actions to machine input and output"
     },
     {
       "src": "/images/migrated/usability-file/330f03ff7ad6.webp",
@@ -176,7 +195,7 @@
     },
     {
       "src": "/images/migrated/usability-file/526347427c84.webp",
-      "alt": ""
+      "alt": "Human-machine interface diagram linking human perception, processing and control actions to machine input and output"
     },
     {
       "src": "/images/migrated/usability-file/330f03ff7ad6.webp",
@@ -294,5 +313,6 @@
   "wpType": "page",
   "datePublished": "2021-07-02T08:29:33+00:00",
   "dateModified": "2021-07-02T08:29:34+00:00",
-  "ogImage": "/wp-content/uploads/2021/07/Ergonomics-and-Hedonomics.webp"
+  "ogImage": "/wp-content/uploads/2021/07/Ergonomics-and-Hedonomics.webp",
+  "heroAlt": "Medical device software and usability testing – Usability File"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/infrared-optometer-calibration-testing.webp",
-  "heroPortrait": "/images/page-heroes/infrared-optometer-calibration-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/infrared-optometer-calibration-testing.webp",
   "generatedIntro": "/images/page-sections/infrared-optometer-calibration-testing-s1.webp",
   "generatedMid": "/images/page-sections/infrared-optometer-calibration-testing-s2.webp",
   "generatedSections": [
@@ -76,21 +76,21 @@
   "images": [
     {
       "src": "/images/migrated/infrared-optometer-calibration-testing/d1e89d700535.webp",
-      "alt": "Infrared Optometer Calibration TESTING"
+      "alt": "Infrared optometer with illuminated eyepiece, the instrument checked in infrared optometer calibration"
     },
     {
       "src": "/images/migrated/infrared-optometer-calibration-testing/f26f23c0de90.webp",
-      "alt": "Infrared Optometer Calibration TESTING"
+      "alt": "Optometer display showing eye alignment markers during calibration"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/infrared-optometer-calibration-testing/d1e89d700535.webp",
-      "alt": "Infrared Optometer Calibration TESTING"
+      "alt": "Infrared optometer with illuminated eyepiece, the instrument checked in infrared optometer calibration"
     },
     {
       "src": "/images/migrated/infrared-optometer-calibration-testing/f26f23c0de90.webp",
-      "alt": "Infrared Optometer Calibration TESTING"
+      "alt": "Optometer display showing eye alignment markers during calibration"
     }
   ],
   "relatedLinks": [
@@ -199,5 +199,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-02-15T10:14:02+00:00",
-  "dateModified": "2023-02-15T10:14:03+00:00"
+  "dateModified": "2023-02-15T10:14:03+00:00",
+  "heroAlt": "Infrared optometer calibration"
 }

@@ -64,7 +64,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "φ =Eind *A* ( 1 – ρ )/ ρ",
+        "A – Surface area of the sphere",
+        "I = E * d2 / Cos θ"
+      ]
     }
   ],
   "images": [
@@ -87,10 +92,6 @@
     {
       "src": "/images/migrated/what-is-photometry-testing/4eb1809b4a1f.jpg",
       "alt": "Luminance energy"
-    },
-    {
-      "src": "/images/migrated/what-is-photometry-testing/c705f7440f2e.jpg",
-      "alt": "Luminance"
     }
   ],
   "scrapedImages": [
@@ -113,10 +114,6 @@
     {
       "src": "/images/migrated/what-is-photometry-testing/4eb1809b4a1f.jpg",
       "alt": "Luminance energy"
-    },
-    {
-      "src": "/images/migrated/what-is-photometry-testing/c705f7440f2e.jpg",
-      "alt": "Luminance"
     }
   ],
   "relatedLinks": [
@@ -225,5 +222,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2016-09-06T11:20:28+00:00",
-  "dateModified": "2020-12-05T07:07:50+00:00"
+  "dateModified": "2020-12-05T07:07:50+00:00",
+  "heroAlt": "Photometric test of an LED luminaire"
 }

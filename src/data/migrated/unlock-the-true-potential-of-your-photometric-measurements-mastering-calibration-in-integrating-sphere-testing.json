@@ -109,11 +109,7 @@
   "images": [
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/608365a33e06.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/f648cb8073c7.jpg",
-      "alt": ""
+      "alt": "Technician inside the open halves of a large integrating sphere used for photometric measurements"
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/d254e1330672.jpeg",
@@ -125,29 +121,21 @@
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a523445c1e6d.jpg",
-      "alt": ""
+      "alt": "Open integrating sphere beside an instrument rack in a photometry lab"
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/e246f7016854.jpg",
-      "alt": ""
+      "alt": "Mind map of training scope: calibration importance, integrating sphere theory, standard lamps and traceability"
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/2d3c2a4ea643.jpg",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/e3902e6c1d24.jpg",
-      "alt": ""
+      "alt": "Group of trainees with laptops and tablet discussing photometric measurement calibration"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/608365a33e06.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/f648cb8073c7.jpg",
-      "alt": ""
+      "alt": "Technician inside the open halves of a large integrating sphere used for photometric measurements"
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/d254e1330672.jpeg",
@@ -159,19 +147,15 @@
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a523445c1e6d.jpg",
-      "alt": ""
+      "alt": "Open integrating sphere beside an instrument rack in a photometry lab"
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/e246f7016854.jpg",
-      "alt": ""
+      "alt": "Mind map of training scope: calibration importance, integrating sphere theory, standard lamps and traceability"
     },
     {
       "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/2d3c2a4ea643.jpg",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/e3902e6c1d24.jpg",
-      "alt": ""
+      "alt": "Group of trainees with laptops and tablet discussing photometric measurement calibration"
     }
   ],
   "relatedLinks": [
@@ -281,5 +265,6 @@
   "wpType": "page",
   "datePublished": "2023-09-12T11:52:20+00:00",
   "dateModified": "2023-09-29T07:06:31+00:00",
-  "ogImage": "/wp-content/uploads/2023/09/lightnet-company-2.jpg"
+  "ogImage": "/wp-content/uploads/2023/09/lightnet-company-2.jpg",
+  "heroAlt": "Standard lamp calibration with an integrating sphere"
 }

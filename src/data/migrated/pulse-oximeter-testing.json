@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/pulse-oximeter-testing.webp",
-  "heroPortrait": "/images/page-heroes/pulse-oximeter-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/pulse-oximeter-testing.webp",
   "generatedIntro": "/images/page-sections/pulse-oximeter-testing-s1.webp",
   "generatedMid": "/images/page-sections/pulse-oximeter-testing-s2.webp",
   "generatedSections": [
@@ -25,9 +25,23 @@
     {
       "heading": "What is Pulse Oximeter?",
       "paragraphs": [
-        "A pulse oximeter is a device that is placed on a fingertip to estimate the oxygen saturation of the blood and the pulse rate using a light beam. Oxygen saturation gives us information about the amount of oxygen in the blood. There are many types of Pulse Oximeters and their accessories. ISO 80601-2-61 is applied to Pulse oximeter monitors, pulse oximeter probes and probe cable extenders etc. Some of the examples are shown below:"
+        "A pulse oximeter is a device that is placed on a fingertip to estimate the oxygen saturation of the blood and the pulse rate using a light beam. Oxygen saturation gives us information about the amount of oxygen in the blood. There are many types of Pulse Oximeters and their accessories. ISO 80601-2-61 is applied to Pulse oximeter monitors, pulse oximeter probes and probe cable extenders etc. Some of the examples are shown below:",
+        "Pulse Oximeter with external Probe",
+        "Pulse Oximeter with inbuilt light beam without External Probe"
       ],
       "bullets": [],
+      "tables": [],
+      "images": [],
+      "keep": [
+        "Pulse Oximeter with external Probe"
+      ]
+    },
+    {
+      "heading": "Major applicable Tests as per IEC 60601-1:",
+      "paragraphs": [],
+      "bullets": [
+        "Touch Current"
+      ],
       "tables": [],
       "images": []
     },
@@ -206,5 +220,6 @@
   "wpType": "page",
   "datePublished": "2022-06-24T09:04:22+00:00",
   "dateModified": "2022-06-24T09:04:23+00:00",
-  "ogImage": "/wp-content/uploads/2022/06/pulse-oximeter-with-external-probe.webp"
+  "ogImage": "/wp-content/uploads/2022/06/pulse-oximeter-with-external-probe.webp",
+  "heroAlt": "Pulse oximeter test with SpO2 simulator – Pulse Oximeter Testing"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/particle-counter-calibration.webp",
-  "heroPortrait": "/images/page-heroes/particle-counter-calibration-portrait.webp",
+  "heroPortrait": "/images/page-heroes/particle-counter-calibration.webp",
   "generatedIntro": "/images/page-sections/particle-counter-calibration-s1.webp",
   "generatedMid": "/images/page-sections/particle-counter-calibration-s2.webp",
   "generatedSections": [
@@ -39,7 +39,8 @@
         "There are various parameters involved in particle counter calibration including:"
       ],
       "bullets": [
-        "Size setting error"
+        "Size setting error",
+        "Size Resolution"
       ],
       "tables": [],
       "images": []
@@ -50,7 +51,8 @@
       "bullets": [
         "Maximum particle number concentration",
         "Sampling flow rate error",
-        "Sampling time error"
+        "Sampling time error",
+        "Response Rate"
       ],
       "tables": [],
       "images": []
@@ -100,7 +102,7 @@
     },
     {
       "src": "/images/migrated/particle-counter-calibration/c360938020e9.webp",
-      "alt": ""
+      "alt": "Portable particle counter with touchscreen and isokinetic sampling probe"
     }
   ],
   "scrapedImages": [
@@ -110,7 +112,7 @@
     },
     {
       "src": "/images/migrated/particle-counter-calibration/c360938020e9.webp",
-      "alt": ""
+      "alt": "Portable particle counter with touchscreen and isokinetic sampling probe"
     }
   ],
   "relatedLinks": [
@@ -220,5 +222,6 @@
   "wpType": "page",
   "datePublished": "2024-08-03T05:50:09+00:00",
   "dateModified": "2024-08-03T05:53:17+00:00",
-  "ogImage": "/wp-content/uploads/2024/08/image.webp"
+  "ogImage": "/wp-content/uploads/2024/08/image.webp",
+  "heroAlt": "Particle counter calibration"
 }

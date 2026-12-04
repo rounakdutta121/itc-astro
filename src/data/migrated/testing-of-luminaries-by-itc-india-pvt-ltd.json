@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-of-luminaries-by-itc-india-pvt-ltd.webp",
-  "heroPortrait": "/images/page-heroes/testing-of-luminaries-by-itc-india-pvt-ltd-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-of-luminaries-by-itc-india-pvt-ltd.webp",
   "generatedIntro": "/images/page-sections/testing-of-luminaries-by-itc-india-pvt-ltd-s1.webp",
   "generatedMid": "/images/page-sections/testing-of-luminaries-by-itc-india-pvt-ltd-s2.webp",
   "generatedSections": [
@@ -133,5 +133,6 @@
   "wpType": "post",
   "datePublished": "2019-04-27T06:13:40+00:00",
   "dateModified": "2019-05-24T08:44:57+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/Testing-of-Luminaries-by-ITC-India-Pvt-Ltd.webp"
+  "ogImage": "/wp-content/uploads/2019/04/Testing-of-Luminaries-by-ITC-India-Pvt-Ltd.webp",
+  "heroAlt": "Photometric test of an LED luminaire – Testing of Luminaries by ITC India Pvt Ltd"
 }

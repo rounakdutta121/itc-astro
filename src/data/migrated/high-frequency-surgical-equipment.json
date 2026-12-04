@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/high-frequency-surgical-equipment.webp",
-  "heroPortrait": "/images/page-heroes/high-frequency-surgical-equipment-portrait.webp",
+  "heroPortrait": "/images/page-heroes/high-frequency-surgical-equipment.webp",
   "generatedIntro": "/images/page-sections/high-frequency-surgical-equipment-s1.webp",
   "generatedMid": "/images/page-sections/high-frequency-surgical-equipment-s2.webp",
   "generatedSections": [
@@ -77,5 +77,8 @@
   "wpType": "post",
   "datePublished": "2019-04-22T08:50:21+00:00",
   "dateModified": "2019-05-24T07:40:32+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/What-are-High-Frequency-Surgical-Equipment.webp"
+  "ogImage": "/og/high-frequency-surgical-equipment.jpg",
+  "heroAlt": "Electrosurgical generator with an active electrode and return plate",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

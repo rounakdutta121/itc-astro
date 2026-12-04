@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/submerged-motor-ip-testing.webp",
-  "heroPortrait": "/images/page-heroes/submerged-motor-ip-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/submerged-motor-ip-testing.webp",
   "generatedIntro": "/images/page-sections/submerged-motor-ip-testing-s1.webp",
   "generatedMid": "/images/page-sections/submerged-motor-ip-testing-s2.webp",
   "generatedSections": [
@@ -106,21 +106,21 @@
   "images": [
     {
       "src": "/images/migrated/submerged-motor-ip-testing/19a776b6ea49.webp",
-      "alt": "Submerged Motor IP Testing"
+      "alt": "Motor assembly in a clear housing submerged in a water tank during submerged motor IP testing"
     },
     {
       "src": "/images/migrated/submerged-motor-ip-testing/c3428006c6be.webp",
-      "alt": "Submerged Motor IP Testing"
+      "alt": "Motor with impeller partly submerged in water to check sealing against water ingress"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/submerged-motor-ip-testing/19a776b6ea49.webp",
-      "alt": "Submerged Motor IP Testing"
+      "alt": "Motor assembly in a clear housing submerged in a water tank during submerged motor IP testing"
     },
     {
       "src": "/images/migrated/submerged-motor-ip-testing/c3428006c6be.webp",
-      "alt": "Submerged Motor IP Testing"
+      "alt": "Motor with impeller partly submerged in water to check sealing against water ingress"
     }
   ],
   "relatedLinks": [
@@ -229,5 +229,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-01-18T10:53:37+00:00",
-  "dateModified": "2023-01-18T10:53:38+00:00"
+  "dateModified": "2023-01-18T10:53:38+00:00",
+  "heroAlt": "IP68 water immersion test – Submerged Motor IP Testing"
 }

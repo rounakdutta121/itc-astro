@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-temperature-sensor.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-temperature-sensor-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-temperature-sensor.webp",
   "generatedIntro": "/images/page-sections/calibration-of-temperature-sensor-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-temperature-sensor-s2.webp",
   "generatedSections": [
@@ -44,20 +44,28 @@
       "heading": "Why is sensor calibration important?",
       "paragraphs": [
         "Sensor calibration is an essential process in ensuring accurate temperature measurements. Without proper calibration, the readings obtained from a temperature sensor may be unreliable and inaccurate. This can lead to incorrect data analysis and decision-making, which can have serious consequences in various industries. One of the main reasons why sensor calibration is important is because sensors can drift over time, resulting in a deviation from their initial accuracy. Environmental conditions such as changes in temperature or humidity can affect the performance of a sensor, causing it to provide inaccurate readings.",
-        "Regular calibration helps identify these deviations and allows for making adjustments to ensure accurate measurements. Another reason for sensor calibration is that different sensors may have slight variations in their response characteristics. Calibration helps standardize these variations so that different sensors used within the same system or process produce consistent results. In certain safety-critical industries like pharmaceuticals or food manufacturing, regulatory bodies often require calibrated sensors. Calibrated sensors provide assurance that processes are being monitored accurately and meet industry standards. Sensor calibration plays a vital role in maintaining measurement accuracy and reliability. It ensures consistency across multiple sensors and provides confidence in the data collected from them. By regularly calibrating temperature sensors, businesses can make informed decisions based on accurate information while adhering to industry regulations."
+        "Regular calibration helps identify these deviations and allows for making adjustments to ensure accurate measurements. Another reason for sensor calibration is that different sensors may have slight variations in their response characteristics. Calibration helps standardize these variations so that different sensors used within the same system or process produce consistent results. In certain safety-critical industries like pharmaceuticals or food manufacturing, regulatory bodies often require calibrated sensors. Calibrated sensors provide assurance that processes are being monitored accurately and meet industry standards. Sensor calibration plays a vital role in maintaining measurement accuracy and reliability. It ensures consistency across multiple sensors and provides confidence in the data collected from them. By regularly calibrating temperature sensors, businesses can make informed decisions based on accurate information while adhering to industry regulations.",
+        "Thermocouple Temperature Sensor"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Thermocouple Temperature Sensor"
+      ]
     },
     {
       "heading": "How often should calibration be done?",
       "paragraphs": [
-        "How often should calibration be done? This is a question that many people ask when it comes to temperature sensors. The answer can vary depending on various factors, such as the type of sensor being used and the specific application it is being used for. In general, Calibration of temperature sensor is recommended to calibrate temperature sensors at regular intervals to ensure accuracy and reliability. However, the frequency of calibration may differ based on factors such as industry standards or regulatory requirements. For some industries or applications where precision is crucial, frequent calibration may be necessary. This includes industries like pharmaceuticals, food processing, and scientific research where even small deviations in temperature measurements can have significant consequences. On the other hand, for less critical applications or environments with relatively stable conditions, less frequent calibrations might suffice. It’s important to consider factors like environmental changes and sensor drift over time when determining the appropriate calibration schedule. The best approach is to consult manufacturers’ recommendations or seek guidance from experts in order to establish a suitable calibration interval that meets your specific needs."
+        "How often should calibration be done? This is a question that many people ask when it comes to temperature sensors. The answer can vary depending on various factors, such as the type of sensor being used and the specific application it is being used for. In general, Calibration of temperature sensor is recommended to calibrate temperature sensors at regular intervals to ensure accuracy and reliability. However, the frequency of calibration may differ based on factors such as industry standards or regulatory requirements. For some industries or applications where precision is crucial, frequent calibration may be necessary. This includes industries like pharmaceuticals, food processing, and scientific research where even small deviations in temperature measurements can have significant consequences. On the other hand, for less critical applications or environments with relatively stable conditions, less frequent calibrations might suffice. It’s important to consider factors like environmental changes and sensor drift over time when determining the appropriate calibration schedule. The best approach is to consult manufacturers’ recommendations or seek guidance from experts in order to establish a suitable calibration interval that meets your specific needs.",
+        "waterproof tempeter sensor"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "waterproof tempeter sensor"
+      ]
     },
     {
       "heading": "Conclusion",
@@ -80,7 +88,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-temperature-sensor/cc73849c9238.jpg",
-      "alt": "CALIBRATION OF TEMPERATURE SENSOR"
+      "alt": "Thermocouple sensor with braided cable and spade terminals"
     },
     {
       "src": "/images/migrated/calibration-of-temperature-sensor/60e7ad616111.webp",
@@ -98,7 +106,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-temperature-sensor/cc73849c9238.jpg",
-      "alt": "CALIBRATION OF TEMPERATURE SENSOR"
+      "alt": "Thermocouple sensor with braided cable and spade terminals"
     },
     {
       "src": "/images/migrated/calibration-of-temperature-sensor/60e7ad616111.webp",
@@ -212,5 +220,8 @@
   "wpType": "page",
   "datePublished": "2023-09-19T11:15:15+00:00",
   "dateModified": "2023-09-19T11:15:22+00:00",
-  "ogImage": "/wp-content/uploads/2023/09/steptodown.com788621-1024x683.jpg"
+  "ogImage": "/og/calibration-of-temperature-sensor.jpg",
+  "heroAlt": "Temperature sensor calibration bath",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

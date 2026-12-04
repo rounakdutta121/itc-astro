@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/en-301-489-1-testing.webp",
-  "heroPortrait": "/images/page-heroes/en-301-489-1-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/en-301-489-1-testing.webp",
   "generatedIntro": "/images/page-sections/en-301-489-1-testing-s1.webp",
   "generatedMid": "/images/page-sections/en-301-489-1-testing-s2.webp",
   "generatedSections": [
@@ -377,5 +377,6 @@
   "wpType": "page",
   "datePublished": "2026-02-19T06:20:28+00:00",
   "dateModified": "2026-10-13T11:06:40+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/ITC-India-EN-301-489-1-Testing-Banner-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/ITC-India-EN-301-489-1-Testing-Banner-1024x576.webp",
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – EN 301 489-1 EMC Testing for Radio Equipment"
 }

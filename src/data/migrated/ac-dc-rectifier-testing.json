@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ac-dc-rectifier-testing.webp",
-  "heroPortrait": "/images/page-heroes/ac-dc-rectifier-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ac-dc-rectifier-testing.webp",
   "generatedIntro": "/images/page-sections/ac-dc-rectifier-testing-s1.webp",
   "generatedMid": "/images/page-sections/ac-dc-rectifier-testing-s2.webp",
   "generatedSections": [
@@ -84,21 +84,21 @@
   "images": [
     {
       "src": "/images/migrated/ac-dc-rectifier-testing/ad89e13b956d.webp",
-      "alt": "AC DC Rectifier testing"
+      "alt": "Technician measuring a small power adapter with a digital multimeter to check rectifier output"
     },
     {
       "src": "/images/migrated/ac-dc-rectifier-testing/061554dce367.webp",
-      "alt": "AC DC Rectifier testing"
+      "alt": "Gloved hands probing a circuit board with multimeter leads during AC DC rectifier testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/ac-dc-rectifier-testing/ad89e13b956d.webp",
-      "alt": "AC DC Rectifier testing"
+      "alt": "Technician measuring a small power adapter with a digital multimeter to check rectifier output"
     },
     {
       "src": "/images/migrated/ac-dc-rectifier-testing/061554dce367.webp",
-      "alt": "AC DC Rectifier testing"
+      "alt": "Gloved hands probing a circuit board with multimeter leads during AC DC rectifier testing"
     }
   ],
   "relatedLinks": [
@@ -206,5 +206,9 @@
   "sheetAction": "KEEP",
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
-  "datePublished": "2023-04-28T17:20:44+00:00"
+  "datePublished": "2023-04-28T17:20:44+00:00",
+  "heroAlt": "Rectifier cabinet with DC output cables on a test bench",
+  "ogImage": "/og/ac-dc-rectifier-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

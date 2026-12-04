@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262.webp",
-  "heroPortrait": "/images/page-heroes/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262-portrait.webp",
+  "heroPortrait": "/images/page-heroes/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262.webp",
   "generatedIntro": "/images/page-sections/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262-s1.webp",
   "generatedMid": "/images/page-sections/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262-s2.webp",
   "generatedSections": [
@@ -67,11 +67,15 @@
       "heading": "The Testing Methods Used",
       "paragraphs": [
         "The testing methods used in BS EN 50262 are crucial in determining the resistance of products to salt and sulfur dioxide-laden atmospheres. The test involves exposing the product samples to a controlled atmosphere with specified levels of salt and sulfur dioxide. During the test, we place the samples in a chamber and expose them to different concentrations of salt and sulfur dioxide for several hours. We repeat this process until we achieve the prescribed number of cycles. To ensure obtaining accurate results, testers must follow strict monitoring procedures during testing. These include maintaining constant temperature and humidity levels within the chamber, as well as recording any changes observed on each sample after exposure. The test results indicate whether or not a product can withstand harsh atmospheric conditions without corroding or deteriorating over time. This information helps manufacturers identify areas for improvement before launching their products into the market. Proper testing methods play an important role in ensuring that products meet industry standards for resistance to salt and sulfur dioxide-laden atmospheres.",
-        "The rigorous testing guidelines outlined by it help manufacturers produce high-quality products that provide long-lasting performance even under extreme environmental conditions."
+        "The rigorous testing guidelines outlined by it help manufacturers produce high-quality products that provide long-lasting performance even under extreme environmental conditions.",
+        "Teating chamber"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Teating chamber"
+      ]
     },
     {
       "heading": "Results Achieved in BS EN 50262 Testing",
@@ -220,5 +224,8 @@
   "wpType": "page",
   "datePublished": "2023-07-08T07:00:51+00:00",
   "dateModified": "2023-07-08T07:00:57+00:00",
-  "ogImage": "/wp-content/uploads/2023/07/BS-EN-TESTING.webp"
+  "ogImage": "/og/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262.jpg",
+  "heroAlt": "Metal panels hanging in a salt-fog corrosion chamber",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

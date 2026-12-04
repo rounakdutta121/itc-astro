@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/bs-en-iec-60335-2-16.webp",
-  "heroPortrait": "/images/page-heroes/bs-en-iec-60335-2-16-portrait.webp",
+  "heroPortrait": "/images/page-heroes/bs-en-iec-60335-2-16.webp",
   "generatedIntro": "/images/page-sections/bs-en-iec-60335-2-16-s1.webp",
   "generatedMid": "/images/page-sections/bs-en-iec-60335-2-16-s2.webp",
   "generatedSections": [
@@ -95,5 +95,6 @@
   "wpType": "post",
   "datePublished": "2017-08-22T09:39:16+00:00",
   "dateModified": "2017-08-22T09:43:48+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/BS-EN-IEC-60335-2-16.webp"
+  "ogImage": "/wp-content/uploads/2017/08/BS-EN-IEC-60335-2-16.webp",
+  "heroAlt": "Household appliance safety testing – BS EN/ IEC 60335-2-16"
 }

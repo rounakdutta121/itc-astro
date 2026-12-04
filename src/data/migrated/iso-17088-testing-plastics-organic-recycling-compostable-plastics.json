@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-17088-testing-plastics-organic-recycling-compostable-plastics.webp",
-  "heroPortrait": "/images/page-heroes/iso-17088-testing-plastics-organic-recycling-compostable-plastics-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-17088-testing-plastics-organic-recycling-compostable-plastics.webp",
   "generatedIntro": "/images/page-sections/iso-17088-testing-plastics-organic-recycling-compostable-plastics-s1.webp",
   "generatedMid": "/images/page-sections/iso-17088-testing-plastics-organic-recycling-compostable-plastics-s2.webp",
   "generatedSections": [
@@ -119,30 +119,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/d4b9499c4d63.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
       "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/6fdd12eec896.webp",
-      "alt": "ISO 17088 Testing Plastics compostable plastics"
+      "alt": "Pile of discarded plastic drink bottles, showing why compostable plastics testing matters"
     },
     {
       "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/0fc19bc4f431.webp",
-      "alt": "ISO 17088 Testing Plastics compostable plastics"
+      "alt": "Heap of colourful shredded plastic waste and bottle caps, the problem ISO 17088 compostable plastics address"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/d4b9499c4d63.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
       "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/6fdd12eec896.webp",
-      "alt": "ISO 17088 Testing Plastics compostable plastics"
+      "alt": "Pile of discarded plastic drink bottles, showing why compostable plastics testing matters"
     },
     {
       "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/0fc19bc4f431.webp",
-      "alt": "ISO 17088 Testing Plastics compostable plastics"
+      "alt": "Heap of colourful shredded plastic waste and bottle caps, the problem ISO 17088 compostable plastics address"
     }
   ],
   "relatedLinks": [
@@ -252,5 +244,6 @@
   "wpType": "page",
   "datePublished": "2022-11-03T06:17:22+00:00",
   "dateModified": "2022-12-03T05:00:20+00:00",
-  "ogImage": "/wp-content/uploads/2022/11/Picture11-1005x1024.webp"
+  "ogImage": "/wp-content/uploads/2022/11/Picture11-1005x1024.webp",
+  "heroAlt": "Biodegradability test reactors – ISO 17088 Compostable Plastics Testing"
 }

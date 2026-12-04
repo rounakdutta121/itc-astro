@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-11-particular-requirements-for-tumble-dryers.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-11-particular-requirements-for-tumble-dryers-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-11-particular-requirements-for-tumble-dryers.webp",
   "generatedIntro": "/images/page-sections/iec-60335-11-particular-requirements-for-tumble-dryers-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-11-particular-requirements-for-tumble-dryers-s2.webp",
   "generatedSections": [
@@ -72,29 +72,29 @@
   "images": [
     {
       "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/586e526b358f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Front-loading washing machine and tumble dryer side by side, appliances covered by IEC 60335-2-11"
     },
     {
       "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/a249b9c40a0a.webp",
-      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
+      "alt": "Hand removing the lint filter from the door of a household tumble dryer"
     },
     {
       "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/9e819d6005e0.jpg",
-      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
+      "alt": "Row of commercial drum tumble dryers in a laundromat"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/586e526b358f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Front-loading washing machine and tumble dryer side by side, appliances covered by IEC 60335-2-11"
     },
     {
       "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/a249b9c40a0a.webp",
-      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
+      "alt": "Hand removing the lint filter from the door of a household tumble dryer"
     },
     {
       "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/9e819d6005e0.jpg",
-      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
+      "alt": "Row of commercial drum tumble dryers in a laundromat"
     }
   ],
   "relatedLinks": [
@@ -204,5 +204,6 @@
   "wpType": "page",
   "datePublished": "2023-08-29T10:34:21+00:00",
   "dateModified": "2023-08-29T10:34:27+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/td-2.webp"
+  "ogImage": "/wp-content/uploads/2023/08/td-2.webp",
+  "heroAlt": "Washing machine safety test – IEC 60335-2-11 Particular Requirements for Tumble Dryers"
 }

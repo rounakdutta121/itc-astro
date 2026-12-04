@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/chemical-impurities-detection-testing.webp",
-  "heroPortrait": "/images/page-heroes/chemical-impurities-detection-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/chemical-impurities-detection-testing.webp",
   "generatedIntro": "/images/page-sections/chemical-impurities-detection-testing-s1.webp",
   "generatedMid": "/images/page-sections/chemical-impurities-detection-testing-s2.webp",
   "generatedSections": [
@@ -98,29 +98,29 @@
   "images": [
     {
       "src": "/images/migrated/chemical-impurities-detection-testing/ff1b795a59e3.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Automated sample storage racks and biohazard bin in an analytical laboratory"
     },
     {
       "src": "/images/migrated/chemical-impurities-detection-testing/4d7e1ccf8b3a.webp",
-      "alt": "Chemical Impurities detection testing"
+      "alt": "Gloved hand placing a test tube of dark liquid into an analyser for chemical impurities detection testing"
     },
     {
       "src": "/images/migrated/chemical-impurities-detection-testing/684ed6f0522d.jpg",
-      "alt": "Chemical Impurities detection testing"
+      "alt": "Masked lab worker loading sample tubes into an automated analyser"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/chemical-impurities-detection-testing/ff1b795a59e3.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Automated sample storage racks and biohazard bin in an analytical laboratory"
     },
     {
       "src": "/images/migrated/chemical-impurities-detection-testing/4d7e1ccf8b3a.webp",
-      "alt": "Chemical Impurities detection testing"
+      "alt": "Gloved hand placing a test tube of dark liquid into an analyser for chemical impurities detection testing"
     },
     {
       "src": "/images/migrated/chemical-impurities-detection-testing/684ed6f0522d.jpg",
-      "alt": "Chemical Impurities detection testing"
+      "alt": "Masked lab worker loading sample tubes into an automated analyser"
     }
   ],
   "relatedLinks": [
@@ -230,5 +230,8 @@
   "wpType": "page",
   "datePublished": "2023-02-28T06:19:41+00:00",
   "dateModified": "2023-02-28T06:19:42+00:00",
-  "ogImage": "/wp-content/uploads/2023/02/py6piyqc2lm-1024x777.jpg"
+  "ogImage": "/og/chemical-impurities-detection-testing.jpg",
+  "heroAlt": "Unmarked sample vials and a pipette for impurity testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

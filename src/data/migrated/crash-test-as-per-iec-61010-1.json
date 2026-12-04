@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/crash-test-as-per-iec-61010-1.webp",
-  "heroPortrait": "/images/page-heroes/crash-test-as-per-iec-61010-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/crash-test-as-per-iec-61010-1.webp",
   "generatedIntro": "/images/page-sections/crash-test-as-per-iec-61010-1-s1.webp",
   "generatedMid": "/images/page-sections/crash-test-as-per-iec-61010-1-s2.webp",
   "generatedSections": [
@@ -221,5 +221,8 @@
   "wpType": "page",
   "datePublished": "2023-04-28T17:00:00+00:00",
   "dateModified": "2023-04-28T17:00:01+00:00",
-  "ogImage": "/wp-content/uploads/2023/04/1624270596-zw-kia-carens-crash-test-1-1024x608.jpg"
+  "ogImage": "/og/crash-test-as-per-iec-61010-1.jpg",
+  "heroAlt": "Steel impact weight above an instrument enclosure for an IEC 61010 impact test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

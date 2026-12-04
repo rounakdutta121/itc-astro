@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/valve-regulated-lead-acid-batteries-vrla.webp",
-  "heroPortrait": "/images/page-heroes/valve-regulated-lead-acid-batteries-vrla-portrait.webp",
+  "heroPortrait": "/images/page-heroes/valve-regulated-lead-acid-batteries-vrla.webp",
   "generatedIntro": "/images/page-sections/valve-regulated-lead-acid-batteries-vrla-s1.webp",
   "generatedMid": "/images/page-sections/valve-regulated-lead-acid-batteries-vrla-s2.webp",
   "generatedSections": [
@@ -115,6 +115,13 @@
         }
       ],
       "images": []
+    },
+    {
+      "heading": "Type tests & acceptance test on VRLA batteries or sealed Lead acid batteries",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
     }
   ],
   "images": [
@@ -139,5 +146,6 @@
   "wpType": "post",
   "datePublished": "2019-01-18T10:10:47+00:00",
   "dateModified": "2019-05-24T08:47:20+00:00",
-  "ogImage": "/wp-content/uploads/2019/01/VRLA.webp"
+  "ogImage": "/wp-content/uploads/2019/01/VRLA.webp",
+  "heroAlt": "Lead-acid battery capacity test setup – Valve Regulated Lead Acid Batteries (VRLA)"
 }

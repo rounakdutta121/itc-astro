@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60601-2-20-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-60601-2-20-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-2-20-testing.webp",
   "generatedIntro": "/images/page-sections/iec-60601-2-20-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-60601-2-20-testing-s2.webp",
   "generatedSections": [
@@ -338,5 +338,6 @@
   "wpType": "page",
   "datePublished": "2026-02-15T03:06:08+00:00",
   "dateModified": "2026-10-14T09:13:08+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Infant-Transport-Incubator-Safety-Testing-Banner-1024x512.webp"
+  "ogImage": "/wp-content/uploads/2026/10/Infant-Transport-Incubator-Safety-Testing-Banner-1024x512.webp",
+  "heroAlt": "Infant incubator under electrical safety test – IEC 60601-2-20 Testing for Infant Transport Incubators"
 }

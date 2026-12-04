@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60896-11.webp",
-  "heroPortrait": "/images/page-heroes/iec-60896-11-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60896-11.webp",
   "generatedIntro": "/images/page-sections/iec-60896-11-s1.webp",
   "generatedMid": "/images/page-sections/iec-60896-11-s2.webp",
   "generatedSections": [
@@ -23,7 +23,7 @@
   "description": "IEC 60896 -11 STATIONARY LEAD – ACID BATTERIES PART 11 : VENTED TYPES GENERAL REQUIREMENTS AND METHODS OF TESTS Thank you for reading this post, don't forget to subscribe! Itc India Pvt Ltd is a testing and certification company which is well known for its excellent track record for the best customer satisfaction. We have…Read More+",
   "sections": [
     {
-      "heading": "GENERAL REQUIREMENTS AND METHODS OF TESTS",
+      "heading": "PART 11 : VENTED TYPES: GENERAL REQUIREMENTS AND METHODS OF TESTS",
       "paragraphs": [
         "Itc India Pvt Ltd is a testing and certification company which is well known for its excellent track record for the best customer satisfaction. We have never compromised on the quality and the services that we provide to our customer. We believe in keeping the customers happy and providing those services at a very competent price. We have an excellent staffs who will guide you with their best ideas by keeping in constant touch with your company and informing about the market trends.",
         "These vented lead acid batteries are also known as flooded or sealable or wet cell batteries. These batteries have terminals- negative terminal and positive terminal on their top or sides along with vent caps on their tops.",
@@ -76,13 +76,13 @@
   "images": [
     {
       "src": "/images/migrated/iec-60896-11/51c78c356994.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Stationary lead-acid battery cells in transparent cases, tested to IEC 60896-11"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-60896-11/51c78c356994.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Stationary lead-acid battery cells in transparent cases, tested to IEC 60896-11"
     }
   ],
   "relatedLinks": [],
@@ -95,5 +95,8 @@
   "wpType": "post",
   "datePublished": "2019-01-15T09:00:49+00:00",
   "dateModified": "2019-01-15T09:32:27+00:00",
-  "ogImage": "/wp-content/uploads/2019/01/IEC-60896-11.webp"
+  "ogImage": "/og/iec-60896-11.jpg",
+  "heroAlt": "Vented stationary lead-acid cells wired for a capacity test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

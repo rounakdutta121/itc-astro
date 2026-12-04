@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61000-6-1-emc-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-61000-6-1-emc-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61000-6-1-emc-testing.webp",
   "generatedIntro": "/images/page-sections/iec-61000-6-1-emc-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-61000-6-1-emc-testing-s2.webp",
   "generatedSections": [
@@ -337,5 +337,6 @@
   "wpType": "page",
   "datePublished": "2026-02-18T08:02:16+00:00",
   "dateModified": "2026-10-13T11:08:43+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-61000-6-1-EMC-Immunity-Testing-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-61000-6-1-EMC-Immunity-Testing-1024x576.webp",
+  "heroAlt": "EMC test chamber at ITC India – IEC 61000-6-1 EMC Immunity Testing in India"
 }

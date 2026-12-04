@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-lux-meter.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-lux-meter-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-lux-meter.webp",
   "generatedIntro": "/images/page-sections/calibration-of-lux-meter-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-lux-meter-s2.webp",
   "generatedSections": [
@@ -61,5 +61,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-10-24T09:42:27+00:00",
-  "dateModified": "2017-10-25T10:30:29+00:00"
+  "dateModified": "2017-10-25T10:30:29+00:00",
+  "heroAlt": "Lux meter calibration on an optical bench – Calibration of Lux Meter"
 }

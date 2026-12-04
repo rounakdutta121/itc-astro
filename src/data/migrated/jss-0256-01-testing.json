@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/jss-0256-01-testing.webp",
-  "heroPortrait": "/images/page-heroes/jss-0256-01-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/jss-0256-01-testing.webp",
   "generatedIntro": "/images/page-sections/jss-0256-01-testing-s1.webp",
   "generatedMid": "/images/page-sections/jss-0256-01-testing-s2.webp",
   "generatedSections": [
@@ -208,13 +208,13 @@
   "images": [
     {
       "src": "/images/migrated/jss-0256-01-testing/c93e8c8b09bf.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 0256-01 environmental testing banner with a missile inside a climatic test chamber"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/jss-0256-01-testing/c93e8c8b09bf.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 0256-01 environmental testing banner with a missile inside a climatic test chamber"
     }
   ],
   "relatedLinks": [
@@ -324,5 +324,8 @@
   "wpType": "page",
   "datePublished": "2026-04-22T10:58:53+00:00",
   "dateModified": "2026-10-13T11:19:19+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/JSS-0256-01-Missile-Testing-Banner-1024x576.webp"
+  "ogImage": "/og/jss-0256-01-testing.jpg",
+  "heroAlt": "Avionics electronics module inside a climatic chamber",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

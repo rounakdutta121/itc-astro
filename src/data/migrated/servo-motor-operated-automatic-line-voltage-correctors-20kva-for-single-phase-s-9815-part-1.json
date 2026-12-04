@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1.webp",
-  "heroPortrait": "/images/page-heroes/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1.webp",
   "generatedIntro": "/images/page-sections/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1-s1.webp",
   "generatedMid": "/images/page-sections/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1-s2.webp",
   "generatedSections": [
@@ -170,5 +170,6 @@
   "wpType": "page",
   "datePublished": "2022-10-22T06:19:58+00:00",
   "dateModified": "2022-10-22T06:19:59+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture2.webp"
+  "ogImage": "/wp-content/uploads/2022/10/Picture2.webp",
+  "heroAlt": "Electric motor test on a dynamometer"
 }

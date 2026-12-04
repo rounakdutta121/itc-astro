@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/nabl-scope-certificate-india.webp",
-  "heroPortrait": "/images/page-heroes/nabl-scope-certificate-india-portrait.webp",
+  "heroPortrait": "/images/page-heroes/nabl-scope-certificate-india.webp",
   "generatedIntro": "/images/page-sections/nabl-scope-certificate-india-s1.webp",
   "generatedMid": "/images/page-sections/nabl-scope-certificate-india-s2.webp",
   "generatedSections": [
@@ -321,5 +321,8 @@
   "wpType": "page",
   "datePublished": "2015-03-24T11:02:11+00:00",
   "dateModified": "2026-10-14T08:43:29+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/NABL-Accredited-Laboratory-Services-Banner-1024x576.webp"
+  "ogImage": "/og/nabl-scope-certificate-india.jpg",
+  "heroAlt": "Reference instruments on a calibration bench in an accredited laboratory",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

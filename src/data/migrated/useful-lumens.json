@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/useful-lumens.webp",
-  "heroPortrait": "/images/page-heroes/useful-lumens-portrait.webp",
+  "heroPortrait": "/images/page-heroes/useful-lumens.webp",
   "generatedIntro": "/images/page-sections/useful-lumens-s1.webp",
   "generatedMid": "/images/page-sections/useful-lumens-s2.webp",
   "generatedSections": [
@@ -60,5 +60,6 @@
   "wpType": "post",
   "datePublished": "2017-08-14T10:14:58+00:00",
   "dateModified": "2017-08-14T10:15:31+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/Useful-Lumens.webp"
+  "ogImage": "/wp-content/uploads/2017/08/Useful-Lumens.webp",
+  "heroAlt": "Photometric test of an LED luminaire – Useful Lumens"
 }

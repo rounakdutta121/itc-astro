@@ -9,7 +9,9 @@ import type { PagePack } from '../lib/pages'
 import TopBar from '../components/TopBar.astro'
 import Footer from '../components/Footer.astro'
 import FloatingActions from '../components/FloatingActions.astro'
-import ChatBot from '../components/ChatBot.astro'
+import ItcBot from '../components/ItcBot.astro'
+import Tracking from '../components/Tracking.astro'
+import ThankYouConversion from '../components/ThankYouConversion.astro'
 import { Nav } from '../components/islands/Nav'
 
 type Props = {
@@ -21,6 +23,7 @@ type Props = {
 
 const { page, article = false } = Astro.props
 const head = headHtml(page ? buildHead(page) : NOT_FOUND_HEAD)
+const isThankYou = page?.path === '/thank-you/'
 ---
 
 <!doctype html>
@@ -30,6 +33,7 @@ const head = headHtml(page ? buildHead(page) : NOT_FOUND_HEAD)
     <link rel="icon" type="image/webp" href="/logo.webp" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <Fragment set:html={head} />
+    <Tracking />
     <link rel="preload" as="image" href="/logo.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -48,8 +52,9 @@ const head = headHtml(page ? buildHead(page) : NOT_FOUND_HEAD)
       </main>
       <Footer />
       <FloatingActions />
-      <ChatBot />
+      <ItcBot />
     </div>
+    {isThankYou && <ThankYouConversion />}
     <script>
       import '../scripts/site'
     </script>

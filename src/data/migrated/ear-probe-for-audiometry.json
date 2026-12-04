@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ear-probe-for-audiometry.webp",
-  "heroPortrait": "/images/page-heroes/ear-probe-for-audiometry-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ear-probe-for-audiometry.webp",
   "generatedIntro": "/images/page-sections/ear-probe-for-audiometry-s1.webp",
   "generatedMid": "/images/page-sections/ear-probe-for-audiometry-s2.webp",
   "generatedSections": [
@@ -99,21 +99,21 @@
   "images": [
     {
       "src": "/images/migrated/ear-probe-for-audiometry/c7c129e6c70d.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Man inserting a small red ear probe into his ear canal for audiometry"
     },
     {
       "src": "/images/migrated/ear-probe-for-audiometry/f5f453634bbd.jpg",
-      "alt": "person wearing silver framed eyeglasses"
+      "alt": "Behind-the-ear device with thin tube fitted in a man's ear"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/ear-probe-for-audiometry/c7c129e6c70d.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Man inserting a small red ear probe into his ear canal for audiometry"
     },
     {
       "src": "/images/migrated/ear-probe-for-audiometry/f5f453634bbd.jpg",
-      "alt": "person wearing silver framed eyeglasses"
+      "alt": "Behind-the-ear device with thin tube fitted in a man's ear"
     }
   ],
   "relatedLinks": [
@@ -223,5 +223,8 @@
   "wpType": "page",
   "datePublished": "2022-12-19T10:55:13+00:00",
   "dateModified": "2022-12-19T10:55:14+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/rnue9vxx2sc-1024x683.jpg"
+  "ogImage": "/og/ear-probe-for-audiometry.jpg",
+  "heroAlt": "Audiometry ear probe seated on an ear-simulator coupler",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

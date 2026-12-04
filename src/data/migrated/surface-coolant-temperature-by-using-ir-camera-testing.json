@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/surface-coolant-temperature-by-using-ir-camera-testing.webp",
-  "heroPortrait": "/images/page-heroes/surface-coolant-temperature-by-using-ir-camera-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/surface-coolant-temperature-by-using-ir-camera-testing.webp",
   "generatedIntro": "/images/page-sections/surface-coolant-temperature-by-using-ir-camera-testing-s1.webp",
   "generatedMid": "/images/page-sections/surface-coolant-temperature-by-using-ir-camera-testing-s2.webp",
   "generatedSections": [
@@ -77,7 +77,7 @@
   "images": [
     {
       "src": "/images/migrated/surface-coolant-temperature-by-using-ir-camera-testing/3f5ebc264cdf.webp",
-      "alt": "Surface coolant temperature by using IR camera testing"
+      "alt": "Handheld IR camera displaying a thermal image, used to measure surface coolant temperature"
     },
     {
       "src": "/images/migrated/surface-coolant-temperature-by-using-ir-camera-testing/1d23edc68731.webp",
@@ -87,7 +87,7 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/surface-coolant-temperature-by-using-ir-camera-testing/3f5ebc264cdf.webp",
-      "alt": "Surface coolant temperature by using IR camera testing"
+      "alt": "Handheld IR camera displaying a thermal image, used to measure surface coolant temperature"
     },
     {
       "src": "/images/migrated/surface-coolant-temperature-by-using-ir-camera-testing/1d23edc68731.webp",
@@ -200,5 +200,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-04-26T17:01:25+00:00",
-  "dateModified": "2023-04-26T17:01:26+00:00"
+  "dateModified": "2023-04-26T17:01:26+00:00",
+  "heroAlt": "Surface temperature measurement with a thermal camera – Surface Coolant Temperature by Using IR Camera Testing"
 }

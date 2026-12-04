@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/astm-d999-vibration-testing-of-shipping-containers.webp",
-  "heroPortrait": "/images/page-heroes/astm-d999-vibration-testing-of-shipping-containers-portrait.webp",
+  "heroPortrait": "/images/page-heroes/astm-d999-vibration-testing-of-shipping-containers.webp",
   "generatedIntro": "/images/page-sections/astm-d999-vibration-testing-of-shipping-containers-s1.webp",
   "generatedMid": "/images/page-sections/astm-d999-vibration-testing-of-shipping-containers-s2.webp",
   "generatedSections": [
@@ -25,11 +25,15 @@
     {
       "heading": "Overview",
       "paragraphs": [
-        "Shipping containers are the unsung heroes of global trade, silently ferrying goods across oceans and continents. ASTM D999 – Vibration testing of shipping containers the ultimate guide to vibration testing for shipping containers."
+        "Shipping containers are the unsung heroes of global trade, silently ferrying goods across oceans and continents. ASTM D999 – Vibration testing of shipping containers the ultimate guide to vibration testing for shipping containers.",
+        "vibration test equipment"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "vibration test equipment"
+      ]
     },
     {
       "heading": "Purpose and significance of vibration testing for shipping containers",
@@ -84,7 +88,7 @@
     },
     {
       "src": "/images/migrated/astm-d999-vibration-testing-of-shipping-containers/019271c6ecb6.jpg",
-      "alt": "ASTM D999 - Vibration testing of shipping containers"
+      "alt": "Container ship loaded with shipping containers, the transport ASTM D999 vibration testing simulates"
     }
   ],
   "scrapedImages": [
@@ -102,7 +106,7 @@
     },
     {
       "src": "/images/migrated/astm-d999-vibration-testing-of-shipping-containers/019271c6ecb6.jpg",
-      "alt": "ASTM D999 - Vibration testing of shipping containers"
+      "alt": "Container ship loaded with shipping containers, the transport ASTM D999 vibration testing simulates"
     }
   ],
   "relatedLinks": [
@@ -212,5 +216,8 @@
   "wpType": "page",
   "datePublished": "2023-09-21T10:22:40+00:00",
   "dateModified": "2023-09-21T10:22:46+00:00",
-  "ogImage": "/wp-content/uploads/2023/09/hydaulic-press-1.webp"
+  "ogImage": "/og/astm-d999-vibration-testing-of-shipping-containers.jpg",
+  "heroAlt": "Shipping carton on a horizontal vibration table",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-profile-projectors.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-profile-projectors-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-profile-projectors.webp",
   "generatedIntro": "/images/page-sections/calibration-of-profile-projectors-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-profile-projectors-s2.webp",
   "generatedSections": [
@@ -66,11 +66,11 @@
     },
     {
       "src": "/images/migrated/calibration-of-profile-projectors/5011bb1096fa.webp",
-      "alt": "CALIBRATION OF PROFILE PROJECTORS"
+      "alt": "Operator inspecting a part silhouette on a profile projector screen"
     },
     {
       "src": "/images/migrated/calibration-of-profile-projectors/7f222bbae9bf.webp",
-      "alt": "CALIBRATION OF PROFILE PROJECTORS"
+      "alt": "Benchtop optical profile projector with illuminated stage and digital readout"
     }
   ],
   "scrapedImages": [
@@ -80,11 +80,11 @@
     },
     {
       "src": "/images/migrated/calibration-of-profile-projectors/5011bb1096fa.webp",
-      "alt": "CALIBRATION OF PROFILE PROJECTORS"
+      "alt": "Operator inspecting a part silhouette on a profile projector screen"
     },
     {
       "src": "/images/migrated/calibration-of-profile-projectors/7f222bbae9bf.webp",
-      "alt": "CALIBRATION OF PROFILE PROJECTORS"
+      "alt": "Benchtop optical profile projector with illuminated stage and digital readout"
     }
   ],
   "relatedLinks": [
@@ -194,5 +194,6 @@
   "wpType": "page",
   "datePublished": "2023-08-28T10:34:49+00:00",
   "dateModified": "2023-08-28T10:34:55+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/pp4.webp"
+  "ogImage": "/wp-content/uploads/2023/08/pp4.webp",
+  "heroAlt": "Profile projector calibration – Calibration of Profile Projectors"
 }

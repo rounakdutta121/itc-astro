@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/luminance-radiance-illuminance-and-irradiance.webp",
-  "heroPortrait": "/images/page-heroes/luminance-radiance-illuminance-and-irradiance-portrait.webp",
+  "heroPortrait": "/images/page-heroes/luminance-radiance-illuminance-and-irradiance.webp",
   "generatedIntro": "/images/page-sections/luminance-radiance-illuminance-and-irradiance-s1.webp",
   "generatedMid": "/images/page-sections/luminance-radiance-illuminance-and-irradiance-s2.webp",
   "generatedSections": [
@@ -54,5 +54,6 @@
   "wpType": "post",
   "datePublished": "2019-02-16T05:00:29+00:00",
   "dateModified": "2019-05-24T08:48:39+00:00",
-  "ogImage": "/wp-content/uploads/2019/02/Difference-Between-Luminance-radiance-illuminance-and-irradiance.webp"
+  "ogImage": "/wp-content/uploads/2019/02/Difference-Between-Luminance-radiance-illuminance-and-irradiance.webp",
+  "heroAlt": "Photometric test of an LED luminaire – Difference Between Luminance, radiance , illuminance and irradiance"
 }

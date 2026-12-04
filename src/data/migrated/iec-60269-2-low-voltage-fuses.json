@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60269-2-low-voltage-fuses.webp",
-  "heroPortrait": "/images/page-heroes/iec-60269-2-low-voltage-fuses-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60269-2-low-voltage-fuses.webp",
   "generatedIntro": "/images/page-sections/iec-60269-2-low-voltage-fuses-s1.webp",
   "generatedMid": "/images/page-sections/iec-60269-2-low-voltage-fuses-s2.webp",
   "generatedSections": [
@@ -44,7 +44,8 @@
         "Temperature rise & power dissipation test",
         "Non-fusing & Fusing test",
         "Verification of rated current test",
-        "Overload test"
+        "Overload test",
+        "Verification of Time Current Characteristics and Gates"
       ],
       "tables": [
         {
@@ -88,5 +89,6 @@
   "sheetAction": "KEEP",
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
-  "datePublished": "2017-08-03T08:29:14+00:00"
+  "datePublished": "2017-08-03T08:29:14+00:00",
+  "heroAlt": "Fuse testing in high-current test bay – IEC 60269-2 Low-voltage fuses"
 }

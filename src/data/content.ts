@@ -74,7 +74,7 @@ export const services = [
     description:
       'Safety testing for appliances, cables, enclosures, switchgear, batteries and solar products to IEC and IS standards.',
     image: '/images/svc-electrical.webp',
-    imageAlt: 'Bench power supplies with test leads connected to a wiring harness',
+    imageAlt: 'Bench power supplies with test leads beside a multicoloured wiring harness for electrical testing',
     href: '/electrical-testing/',
     cta: 'View Electrical Testing tests',
   },
@@ -85,7 +85,7 @@ export const services = [
     description:
       'IEC 60601 safety and essential performance testing for medical electrical equipment and patient monitors.',
     image: '/images/svc-medical.webp',
-    imageAlt: 'Electrical safety analyser connected to medical equipment on a lab bench',
+    imageAlt: 'Electrical safety analyser wired to a device on a lab bench for electro-medical testing',
     href: '/iec-60601-testing/',
     cta: 'View Electro-Medical Testing tests',
   },
@@ -96,7 +96,7 @@ export const services = [
     description:
       'IEC 62368-1 testing for IT, audio-video, power supplies, UPS and inverters.',
     image: '/images/svc-electronics.webp',
-    imageAlt: 'Circuit board under a stereo microscope on an ESD-safe mat',
+    imageAlt: 'Printed circuit board under a stereo microscope on an ESD-safe mat for electronic testing',
     href: '/electronic-testing/',
     cta: 'View Electronic Testing tests',
   },
@@ -107,7 +107,7 @@ export const services = [
     description:
       'Emission and immunity testing to CISPR 11, CISPR 15, IEC 61000 and EN 301 489.',
     image: '/images/svc-emc.webp',
-    imageAlt: 'Antenna mast inside an anechoic EMC test chamber',
+    imageAlt: 'Antenna mast inside an anechoic chamber lined with RF absorbers for EMC and EMI testing',
     href: '/emc-emi-testing/',
     cta: 'View EMC / EMI Testing tests',
   },
@@ -118,7 +118,7 @@ export const services = [
     description:
       'IP41 to IP69K, vibration, shock, salt spray, solar radiation, JSS 55555 and MIL-STD-810H.',
     image: '/images/svc-ip.webp',
-    imageAlt: 'Water spray chamber for IP ingress protection testing',
+    imageAlt: 'Stainless steel water spray chamber for environmental and IP ingress protection testing',
     href: '/environmental-testing-services/',
     cta: 'View Environmental & IP Testing tests',
   },
@@ -129,7 +129,7 @@ export const services = [
     description:
       'LM-79, LM-80 and RDSO photometry for LED luminaires and lighting products.',
     image: '/images/svc-photometry.webp',
-    imageAlt: 'Integrating sphere for measuring lamp light output',
+    imageAlt: 'Integrating sphere for measuring lamp light output in photometry testing',
     href: '/photometry-testing/',
     cta: 'View Photometry Testing tests',
   },
@@ -140,8 +140,8 @@ export const services = [
     description:
       'NABL calibration for temperature, humidity, pressure, energy meters, glassware and EMC generators.',
     image: '/images/svc-calibration.webp',
-    imageAlt: 'Digital multimeters and reference instruments laid out for calibration',
-    href: '/energy-meter-calibration-testing-nabl/',
+    imageAlt: 'Digital multimeters and a reference calibrator laid out for calibration services',
+    href: '/calibration-services/',
     cta: 'View Calibration Services tests',
   },
   {
@@ -151,7 +151,7 @@ export const services = [
     description:
       'IEC 61010 safety testing for lab, measuring, IVD and control equipment.',
     image: '/images/laboratory.webp',
-    imageAlt: 'Oscilloscope and handheld meters used on laboratory measuring equipment',
+    imageAlt: 'Oscilloscope, handheld multimeter and analog meter on a lab bench used as laboratory measuring equipment',
     href: '/iec-61010-1-testing/',
     cta: 'View Laboratory Equipment tests',
   },
@@ -162,7 +162,7 @@ export const services = [
     description:
       'PPE, robot safety (ISO 10218, ISO 13482), RoHS and chemical composition testing.',
     image: '/images/mechanical.webp',
-    imageAlt: 'Mechanical test rigs for load and material testing',
+    imageAlt: 'Mechanical test frames for load and material testing in a laboratory',
     href: '/mechanical-testing/',
     cta: 'View Mechanical & Chemical tests',
   },
@@ -173,7 +173,7 @@ export const services = [
     description:
       'ISTA 1A–1D and 2A–2C transit tests: vibration, drop and compression.',
     image: '/images/packaging.webp',
-    imageAlt: 'Cardboard boxes on a vibration table and a drop tester for packaging tests',
+    imageAlt: 'Cardboard boxes on a vibration table and a drop tester for packaging testing',
     href: '/packaging/',
     cta: 'View Packaging Testing tests',
   },
@@ -183,7 +183,7 @@ export const services = [
     title: 'Software Testing',
     description: 'IEC 62304 medical device software and Bluetooth testing.',
     image: '/images/svc-software.webp',
-    imageAlt: 'Monitors showing code and test dashboards for software testing',
+    imageAlt: 'Monitors showing source code and test result dashboards for software testing',
     href: '/software-testing/',
     cta: 'View Software Testing tests',
   },
@@ -194,7 +194,7 @@ export const services = [
     description:
       'Drone and IoT security testing, plus our cybersecurity division.',
     image: '/images/svc-security.webp',
-    imageAlt: 'Monitors showing security dashboards for connected-device cybersecurity testing',
+    imageAlt: 'Monitors showing padlock and shield security dashboards for information security testing',
     href: '/drone-information-security-testing/',
     cta: 'View Information Security tests',
   },
@@ -204,7 +204,7 @@ export const aboutSection = {
   eyebrow: 'About ITC India',
   title: 'NABL-Accredited Testing Laboratory in Mohali, Serving All of India',
   paragraphs: [
-    'ITC India Pvt Ltd (Institute of Testing and Certification India) is an independent testing and calibration laboratory in Mohali, Punjab, near Chandigarh. We are accredited by NABL to ISO/IEC 17025.',
+    'ITC India Pvt Ltd (Institute of Testing & Certification India Pvt. Ltd.) is an independent electrical testing and calibration laboratory in Mohali, Punjab, near Chandigarh. We are accredited by NABL to ISO/IEC 17025.',
     'Manufacturers, importers and exporters send us products to check them against Indian (IS), international (IEC, ISO, EN) and defence (JSS, MIL-STD) standards. Our reports support BIS registration, CE marking, tenders and export approvals.',
     'Our Mohali facility has dedicated set-ups for electrical safety, EMC, IP and environmental testing, vibration, photometry and calibration. That means fewer labs to manage, one point of contact, and faster reports for your launch.',
   ],
@@ -389,5 +389,6 @@ export const contactSection = {
   title: 'Get a Testing Quote',
   text: 'Tell us the product and target market. Our engineers reply with the right standards, a timeline and a price.',
   submit: 'Get a Quote',
-  submitted: 'Request received',
+  submitted:
+    'Your email app should open with this enquiry. If it does not, write to info@itcindia.org.',
 }

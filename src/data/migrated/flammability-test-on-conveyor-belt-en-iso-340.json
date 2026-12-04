@@ -33,7 +33,7 @@
         },
         {
           "src": "/images/migrated/flammability-test-on-conveyor-belt-en-iso-340/504fe0adf5c7.webp",
-          "alt": ""
+          "alt": "Inclined rubber conveyor belt on a steel frame in a warehouse, the type checked by EN ISO 340 flammability tests"
         },
         {
           "src": "/images/migrated/flammability-test-on-conveyor-belt-en-iso-340/3f5866bfbb52.webp",
@@ -53,7 +53,7 @@
     },
     {
       "src": "/images/migrated/flammability-test-on-conveyor-belt-en-iso-340/504fe0adf5c7.webp",
-      "alt": ""
+      "alt": "Inclined rubber conveyor belt on a steel frame in a warehouse, the type checked by EN ISO 340 flammability tests"
     },
     {
       "src": "/images/migrated/flammability-test-on-conveyor-belt-en-iso-340/3f5866bfbb52.webp",
@@ -71,7 +71,7 @@
     },
     {
       "src": "/images/migrated/flammability-test-on-conveyor-belt-en-iso-340/504fe0adf5c7.webp",
-      "alt": ""
+      "alt": "Inclined rubber conveyor belt on a steel frame in a warehouse, the type checked by EN ISO 340 flammability tests"
     },
     {
       "src": "/images/migrated/flammability-test-on-conveyor-belt-en-iso-340/3f5866bfbb52.webp",
@@ -185,5 +185,6 @@
   "wpType": "page",
   "datePublished": "2022-06-24T09:17:01+00:00",
   "dateModified": "2022-06-24T09:17:02+00:00",
-  "ogImage": "/wp-content/uploads/2022/06/conveyor-belt.jpg"
+  "ogImage": "/wp-content/uploads/2022/06/conveyor-belt.jpg",
+  "heroAlt": "Flame propagation test on a cable"
 }

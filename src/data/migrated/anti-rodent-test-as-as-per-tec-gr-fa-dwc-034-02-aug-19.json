@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19.webp",
-  "heroPortrait": "/images/page-heroes/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19-portrait.webp",
+  "heroPortrait": "/images/page-heroes/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19.webp",
   "generatedIntro": "/images/page-sections/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19-s1.webp",
   "generatedMid": "/images/page-sections/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19-s2.webp",
   "generatedSections": [
@@ -202,5 +202,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-04-04T10:44:32+00:00",
-  "dateModified": "2023-04-04T10:44:33+00:00"
+  "dateModified": "2023-04-04T10:44:33+00:00",
+  "heroAlt": "Cable specimen beside a closed chamber for an anti-rodent material test",
+  "ogImage": "/og/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/high-voltage-short-circuit-test-facility-for-mcc-and-fuse.webp",
-  "heroPortrait": "/images/page-heroes/high-voltage-short-circuit-test-facility-for-mcc-and-fuse-portrait.webp",
+  "heroPortrait": "/images/page-heroes/high-voltage-short-circuit-test-facility-for-mcc-and-fuse.webp",
   "generatedIntro": "/images/page-sections/high-voltage-short-circuit-test-facility-for-mcc-and-fuse-s1.webp",
   "generatedMid": "/images/page-sections/high-voltage-short-circuit-test-facility-for-mcc-and-fuse-s2.webp",
   "generatedSections": [
@@ -26,11 +26,15 @@
       "heading": "Overview",
       "paragraphs": [
         "Our high voltage and short circuit test facility is here to give your equipment the ultimate stress-test, ensuring its reliability even in the most extreme conditions.",
-        "Join us as we dive into the details of this cutting-edge facility that will leave you feeling confident in the safety and performance of your power distribution components.”"
+        "Join us as we dive into the details of this cutting-edge facility that will leave you feeling confident in the safety and performance of your power distribution components.”",
+        "fuse High voltage & short circuit test"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "fuse High voltage & short circuit test"
+      ]
     },
     {
       "heading": "What is a High voltage & short circuit test facility?",
@@ -48,11 +52,15 @@
       "paragraphs": [
         "When it comes to high voltage and short circuit testing, there are a few key things to know.",
         "First, Mcc and fuse must have a test facility that can provide the necessary power.",
-        "Second, devices being tested must be able to withstand high voltages and currents that will be present during the test. Finally, the test facility must be able to safely control the high voltage and current during the test."
+        "Second, devices being tested must be able to withstand high voltages and currents that will be present during the test. Finally, the test facility must be able to safely control the high voltage and current during the test.",
+        "Mcc High voltage & short circuit test"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Mcc High voltage & short circuit test"
+      ]
     },
     {
       "heading": "Why is This Important for MCC and Fuse Equipment?",
@@ -97,7 +105,7 @@
     },
     {
       "src": "/images/migrated/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/1aa098d938f8.webp",
-      "alt": "High voltage & short circuit test facility for Mcc and fuse"
+      "alt": "Bench setup of connected enclosures and heavy cables in a high voltage and short circuit test facility"
     }
   ],
   "scrapedImages": [
@@ -111,7 +119,7 @@
     },
     {
       "src": "/images/migrated/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/1aa098d938f8.webp",
-      "alt": "High voltage & short circuit test facility for Mcc and fuse"
+      "alt": "Bench setup of connected enclosures and heavy cables in a high voltage and short circuit test facility"
     }
   ],
   "relatedLinks": [
@@ -221,5 +229,8 @@
   "wpType": "page",
   "datePublished": "2023-03-21T10:15:50+00:00",
   "dateModified": "2023-03-21T10:15:51+00:00",
-  "ogImage": "/wp-content/uploads/2023/03/kk7upfb2ywu-683x1024.jpg"
+  "ogImage": "/og/high-voltage-short-circuit-test-facility-for-mcc-and-fuse.jpg",
+  "heroAlt": "High-current fuse test bay with copper busbars and a viewing window",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/reach-certification-services.webp",
-  "heroPortrait": "/images/page-heroes/reach-certification-services-portrait.webp",
+  "heroPortrait": "/images/page-heroes/reach-certification-services.webp",
   "generatedIntro": "/images/page-sections/reach-certification-services-s1.webp",
   "generatedMid": "/images/page-sections/reach-certification-services-s2.webp",
   "generatedSections": [
@@ -85,6 +85,13 @@
       "images": []
     },
     {
+      "heading": "📚 Case Studies: Real Results with REACH",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "✅ Case Study 1: Chemical Manufacturer from Gujarat",
       "paragraphs": [
         "Client Profile: Mid-sized chemical manufacturer exporting industrial solvents to Germany Challenge: Due to a lack of in-house regulatory knowledge, they failed the pre-registration process as a result of incorrect substance identification"
@@ -131,6 +138,21 @@
       "images": []
     },
     {
+      "heading": "💡 Industries We Serve",
+      "paragraphs": [],
+      "bullets": [
+        "Chemicals & Intermediates",
+        "Electronics & Appliances",
+        "Paints & Coatings",
+        "Textiles & Apparel",
+        "Cosmetics & Personal Care",
+        "Automotive Parts",
+        "Plastic and Rubber Products"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "📞 Get REACH Certified Today!",
       "paragraphs": [
         "Don’t risk non-compliance. Let ITC India Pvt Ltd be your partner in navigating EU regulations with complete confidence.",
@@ -164,5 +186,6 @@
   "wpType": "post",
   "datePublished": "2025-05-21T06:48:59+00:00",
   "dateModified": "2025-05-21T07:05:41+00:00",
-  "ogImage": "/wp-content/uploads/2025/05/ChatGPT-Image-May-21-2025-12_15_26-PM-1-1024x1024.webp"
+  "ogImage": "/wp-content/uploads/2025/05/reach-certification-services-share-image.webp",
+  "heroAlt": "Chemical analysis laboratory – REACH Certification Services"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/thank-you.webp",
-  "heroPortrait": "/images/page-heroes/thank-you-portrait.webp",
+  "heroPortrait": "/images/page-heroes/thank-you.webp",
   "generatedIntro": "/images/page-sections/thank-you-s1.webp",
   "generatedMid": "/images/page-sections/thank-you-s2.webp",
   "generatedSections": [
@@ -140,5 +140,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2015-04-10T06:37:51+00:00",
-  "dateModified": "2020-11-25T08:55:07+00:00"
+  "dateModified": "2020-11-25T08:55:07+00:00",
+  "heroAlt": "Sample submission desk at ITC India laboratory – Thank You"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60947-4-1-low-voltage-switchgear-and-controlgear.webp",
-  "heroPortrait": "/images/page-heroes/iec-60947-4-1-low-voltage-switchgear-and-controlgear-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60947-4-1-low-voltage-switchgear-and-controlgear.webp",
   "generatedIntro": "/images/page-sections/iec-60947-4-1-low-voltage-switchgear-and-controlgear-s1.webp",
   "generatedMid": "/images/page-sections/iec-60947-4-1-low-voltage-switchgear-and-controlgear-s2.webp",
   "generatedSections": [
@@ -47,5 +47,8 @@
   "wpType": "post",
   "datePublished": "2017-08-04T05:38:05+00:00",
   "dateModified": "2017-08-04T05:39:42+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/IEC-60947-4-1-Low-voltage-switchgear-and-controlgear-Part-4-1-300x112.webp"
+  "ogImage": "/og/iec-60947-4-1-low-voltage-switchgear-and-controlgear.jpg",
+  "heroAlt": "Industrial contactor wired on a DIN rail for an endurance test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

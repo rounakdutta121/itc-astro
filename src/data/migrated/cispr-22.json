@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/cispr-22.webp",
-  "heroPortrait": "/images/page-heroes/cispr-22-portrait.webp",
+  "heroPortrait": "/images/page-heroes/cispr-22.webp",
   "generatedIntro": "/images/page-sections/cispr-22-s1.webp",
   "generatedMid": "/images/page-sections/cispr-22-s2.webp",
   "generatedSections": [
@@ -156,7 +156,10 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "keep": [
+        "A brief of CISPR22 Limits"
+      ]
     }
   ],
   "images": [
@@ -188,5 +191,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2019-09-09T05:08:29+00:00",
-  "ogImage": "/wp-content/uploads/2019/09/CISPR-22.webp"
+  "ogImage": "/wp-content/uploads/2019/09/CISPR-22.webp",
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – CISPR 22"
 }

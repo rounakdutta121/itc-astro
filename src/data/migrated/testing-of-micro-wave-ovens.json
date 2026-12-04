@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-of-micro-wave-ovens.webp",
-  "heroPortrait": "/images/page-heroes/testing-of-micro-wave-ovens-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-of-micro-wave-ovens.webp",
   "generatedIntro": "/images/page-sections/testing-of-micro-wave-ovens-s1.webp",
   "generatedMid": "/images/page-sections/testing-of-micro-wave-ovens-s2.webp",
   "generatedSections": [
@@ -51,7 +51,9 @@
       "paragraphs": [
         "Main tests under Microwave Oven Testing are as follows:"
       ],
-      "bullets": [],
+      "bullets": [
+        "Power Input and Current"
+      ],
       "tables": [],
       "images": []
     },
@@ -59,7 +61,8 @@
       "heading": "Heating or Temperature Rise Test",
       "paragraphs": [],
       "bullets": [
-        "Leakage current and Electric Strength"
+        "Leakage current and Electric Strength",
+        "Moisture Resistance"
       ],
       "tables": [],
       "images": []
@@ -69,7 +72,10 @@
       "paragraphs": [],
       "bullets": [
         "Protection against access to live parts",
-        "Transient over-voltages."
+        "Transient over-voltages.",
+        "Overload Protection of Transformers",
+        "Endurance Test",
+        "Stability and Mechanical Hazards"
       ],
       "tables": [],
       "images": []
@@ -194,5 +200,6 @@
   "wpType": "page",
   "datePublished": "2020-11-25T08:27:47+00:00",
   "dateModified": "2020-12-22T05:44:49+00:00",
-  "ogImage": "/wp-content/uploads/2020/04/Testing-of-Microwave-oven-per-IEC-60335-2-25-and-IS-302-part-2-sec-25.jpg"
+  "ogImage": "/wp-content/uploads/2020/04/Testing-of-Microwave-oven-per-IEC-60335-2-25-and-IS-302-part-2-sec-25.jpg",
+  "heroAlt": "Microwave oven leakage test – Microwave Oven Testing"
 }

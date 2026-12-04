@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-13482-safety-requirement-for-personal-care-robots.webp",
-  "heroPortrait": "/images/page-heroes/iso-13482-safety-requirement-for-personal-care-robots-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-13482-safety-requirement-for-personal-care-robots.webp",
   "generatedIntro": "/images/page-sections/iso-13482-safety-requirement-for-personal-care-robots-s1.webp",
   "generatedMid": "/images/page-sections/iso-13482-safety-requirement-for-personal-care-robots-s2.webp",
   "generatedSections": [
@@ -101,11 +101,11 @@
   "images": [
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/f3855710840b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Young girl beside a humanoid personal care robot in a shopping arcade, showing human-robot interaction"
     },
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/71367c944420.jpg",
-      "alt": "ISO 13482- SAFETY REQUIREMENT FOR PERSONAL CARE ROBOTS"
+      "alt": "White humanoid personal care robot with chest tablet, a type of robot assessed under ISO 13482 safety requirements"
     },
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/09711dad7a13.jpg",
@@ -113,17 +113,17 @@
     },
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/859cf77477ed.jpg",
-      "alt": "ISO 13482- SAFETY REQUIREMENT FOR PERSONAL CARE ROBOTS"
+      "alt": "Humanoid service robot with an illuminated touchscreen on its chest, for choosing a personal care robot"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/f3855710840b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Young girl beside a humanoid personal care robot in a shopping arcade, showing human-robot interaction"
     },
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/71367c944420.jpg",
-      "alt": "ISO 13482- SAFETY REQUIREMENT FOR PERSONAL CARE ROBOTS"
+      "alt": "White humanoid personal care robot with chest tablet, a type of robot assessed under ISO 13482 safety requirements"
     },
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/09711dad7a13.jpg",
@@ -131,7 +131,7 @@
     },
     {
       "src": "/images/migrated/iso-13482-safety-requirement-for-personal-care-robots/859cf77477ed.jpg",
-      "alt": "ISO 13482- SAFETY REQUIREMENT FOR PERSONAL CARE ROBOTS"
+      "alt": "Humanoid service robot with an illuminated touchscreen on its chest, for choosing a personal care robot"
     }
   ],
   "relatedLinks": [
@@ -241,5 +241,6 @@
   "wpType": "page",
   "datePublished": "2022-12-10T07:11:23+00:00",
   "dateModified": "2022-12-10T07:31:23+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/andy-kelly-0E_vhMVqL9g-unsplash-1024x683.jpg"
+  "ogImage": "/wp-content/uploads/2022/12/andy-kelly-0E_vhMVqL9g-unsplash-1024x683.jpg",
+  "heroAlt": "Industrial robot safety test cell – ISO 13482 – Safety Requirement for Personal Care Robots"
 }

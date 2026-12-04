@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/rdso-tl-0091-testing.webp",
-  "heroPortrait": "/images/page-heroes/rdso-tl-0091-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/rdso-tl-0091-testing.webp",
   "generatedIntro": "/images/page-sections/rdso-tl-0091-testing-s1.webp",
   "generatedMid": "/images/page-sections/rdso-tl-0091-testing-s2.webp",
   "generatedSections": [
@@ -180,13 +180,13 @@
   "images": [
     {
       "src": "/images/migrated/rdso-tl-0091-testing/32d96d1d8e09.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India RDSO TL 0091 testing banner showing LED luminaires in an Indian Railways passenger coach"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/rdso-tl-0091-testing/32d96d1d8e09.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India RDSO TL 0091 testing banner showing LED luminaires in an Indian Railways passenger coach"
     }
   ],
   "relatedLinks": [
@@ -296,5 +296,6 @@
   "wpType": "page",
   "datePublished": "2026-05-01T05:55:51+00:00",
   "dateModified": "2026-10-14T09:25:05+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/ITC-India-Railway-LED-Testing-Banner-1024x512.webp"
+  "ogImage": "/wp-content/uploads/2026/10/ITC-India-Railway-LED-Testing-Banner-1024x512.webp",
+  "heroAlt": "Shock and vibration test for railway equipment – RDSO TL 0091 Testing for Railway LED Luminaires in India"
 }

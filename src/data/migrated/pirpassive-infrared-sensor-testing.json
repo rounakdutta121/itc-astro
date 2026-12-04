@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/pirpassive-infrared-sensor-testing.webp",
-  "heroPortrait": "/images/page-heroes/pirpassive-infrared-sensor-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/pirpassive-infrared-sensor-testing.webp",
   "generatedIntro": "/images/page-sections/pirpassive-infrared-sensor-testing-s1.webp",
   "generatedMid": "/images/page-sections/pirpassive-infrared-sensor-testing-s2.webp",
   "generatedSections": [
@@ -50,11 +50,15 @@
     {
       "heading": "What are the benefits of PIR(passive infrared sensor) Testing ?",
       "paragraphs": [
-        "PIR testing, or passive infrared sensor testing, is a crucial step in ensuring the proper functionality of motion detection systems. By regularly performing PIR tests, you can identify any potential issues with your sensors and prevent false alarms or missed detections. One of the main benefits of PIR testing is increased accuracy. With regular testing, you can ensure that your sensors are detecting movement as intended and not triggering false alarms due to environmental factors such as changes in temperature or sunlight. This helps to improve overall security by reducing the risk of missing important events. Another benefit is cost savings. Identifying and addressing issues early on through routine PIR testing can help prevent more costly repairs down the line. It also helps avoid unnecessary service calls for technicians who may be called out for false alarm incidents. Moreover, regular PIR checks provide peace of mind that your security system is working optimally at all times. Whether it’s a commercial building or residential property, knowing that your security measures are functioning correctly brings an added level of comfort and protection. Conducting regular PIR tests offers many benefits, including increasing accuracy, saving costs, and providing peace of mind that your premises are secure from unwanted intruders."
+        "PIR testing, or passive infrared sensor testing, is a crucial step in ensuring the proper functionality of motion detection systems. By regularly performing PIR tests, you can identify any potential issues with your sensors and prevent false alarms or missed detections. One of the main benefits of PIR testing is increased accuracy. With regular testing, you can ensure that your sensors are detecting movement as intended and not triggering false alarms due to environmental factors such as changes in temperature or sunlight. This helps to improve overall security by reducing the risk of missing important events. Another benefit is cost savings. Identifying and addressing issues early on through routine PIR testing can help prevent more costly repairs down the line. It also helps avoid unnecessary service calls for technicians who may be called out for false alarm incidents. Moreover, regular PIR checks provide peace of mind that your security system is working optimally at all times. Whether it’s a commercial building or residential property, knowing that your security measures are functioning correctly brings an added level of comfort and protection. Conducting regular PIR tests offers many benefits, including increasing accuracy, saving costs, and providing peace of mind that your premises are secure from unwanted intruders.",
+        "PIR CIRCUIT"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "PIR CIRCUIT"
+      ]
     },
     {
       "heading": "How to properly test a PIR sensor",
@@ -109,20 +113,20 @@
   "images": [
     {
       "src": "/images/migrated/pirpassive-infrared-sensor-testing/56c398ab319e.webp",
-      "alt": "PIR(passive infrared sensor) Testing"
+      "alt": "PIR passive infrared sensor with white Fresnel dome lens on a circuit board"
     },
     {
-      "src": "/images/migrated/pirpassive-infrared-sensor-testing/0b1a9186cd38.png",
+      "src": "/images/migrated/pirpassive-infrared-sensor-testing/0b1a9186cd38.webp",
       "alt": "Electrical Safety Testing Laboratory"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/pirpassive-infrared-sensor-testing/56c398ab319e.webp",
-      "alt": "PIR(passive infrared sensor) Testing"
+      "alt": "PIR passive infrared sensor with white Fresnel dome lens on a circuit board"
     },
     {
-      "src": "/images/migrated/pirpassive-infrared-sensor-testing/0b1a9186cd38.png",
+      "src": "/images/migrated/pirpassive-infrared-sensor-testing/0b1a9186cd38.webp",
       "alt": "Electrical Safety Testing Laboratory"
     }
   ],
@@ -232,5 +236,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-04-20T11:43:29+00:00",
-  "dateModified": "2023-04-20T11:43:30+00:00"
+  "dateModified": "2023-04-20T11:43:30+00:00",
+  "heroAlt": "PIR sensor test – PIR (Passive Infrared Sensor) Testing",
+  "ogImage": "/og/pirpassive-infrared-sensor-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

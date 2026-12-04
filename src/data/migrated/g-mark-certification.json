@@ -69,8 +69,10 @@
       "images": []
     },
     {
-      "heading": "Water Heater",
-      "paragraphs": [],
+      "heading": "Product Categories",
+      "paragraphs": [
+        "Water Heater"
+      ],
       "bullets": [
         "Freezer/Refrigerator",
         "Socket/Plug",
@@ -113,7 +115,8 @@
       "heading": "Manufacturer Declaration of Conformity",
       "paragraphs": [],
       "bullets": [
-        "Test Report with the correct national deviations"
+        "Test Report with the correct national deviations",
+        "Importer Declaration of Conformity"
       ],
       "tables": [],
       "images": []
@@ -177,11 +180,15 @@
     {
       "heading": "How to get the G Mark certification for children toys?",
       "paragraphs": [
-        "Toys covered by the G Mark means that the products designed and manufactured for the purpose of play under the age of 14 years including the following categories:"
+        "Toys covered by the G Mark means that the products designed and manufactured for the purpose of play under the age of 14 years including the following categories:",
+        "Functional Toys"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Functional Toys"
+      ]
     },
     {
       "heading": "Aquatic Toys",
@@ -355,5 +362,6 @@
   "wpType": "page",
   "datePublished": "2021-06-10T11:09:09+00:00",
   "dateModified": "2022-11-05T09:45:47+00:00",
-  "ogImage": "/wp-content/uploads/2021/06/G-mark-certification.webp"
+  "ogImage": "/wp-content/uploads/2021/06/G-mark-certification.webp",
+  "heroAlt": "Product testing for G-Mark certification"
 }

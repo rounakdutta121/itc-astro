@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electrical-motor-testing-lab.webp",
-  "heroPortrait": "/images/page-heroes/electrical-motor-testing-lab-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electrical-motor-testing-lab.webp",
   "generatedIntro": "/images/page-sections/electrical-motor-testing-lab-s1.webp",
   "generatedMid": "/images/page-sections/electrical-motor-testing-lab-s2.webp",
   "generatedSections": [
@@ -236,5 +236,6 @@
   "wpType": "page",
   "datePublished": "2020-11-18T11:01:45+00:00",
   "dateModified": "2020-12-05T07:17:02+00:00",
-  "ogImage": "/wp-content/uploads/2020/04/Electrcal-Motor-testing-IEC-60034-1-2.jpg"
+  "ogImage": "/wp-content/uploads/2020/04/Electrcal-Motor-testing-IEC-60034-1-2.jpg",
+  "heroAlt": "Electric motor test on a dynamometer – Electrical Motor Testing"
 }

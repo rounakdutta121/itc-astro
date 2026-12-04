@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/swaat-testing.webp",
-  "heroPortrait": "/images/page-heroes/swaat-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/swaat-testing.webp",
   "generatedIntro": "/images/page-sections/swaat-testing-s1.webp",
   "generatedMid": "/images/page-sections/swaat-testing-s2.webp",
   "generatedSections": [
@@ -30,11 +30,16 @@
         "Unlike traditional salt spray tests, SWAAT leverages synthetic sea salt and glacial acetic acid, recreating aggressive, cyclic exposure conditions that accelerate material breakdown. This makes it the gold standard for evaluating marine coatings, aerospace alloys, and high-performance industrial materials.",
         "🌊 Why SWAAT is a Game-Changer",
         "🔹 Replicates Harsh Marine Environments – Simulates oceanic exposure with greater realism. 🔹 Uses Synthetic Sea Salt, Not Just NaCl – More closely mimics seawater chemistry. 🔹 Acidified with Glacial Acetic Acid – Creates a corrosive, low-pH (2.8–3.0) environment. 🔹 Higher Temperature Exposure (49°C / 120°F) – Accelerates corrosion analysis. 🔹 Cyclic Testing Conditions – Alternates between wet and dry phases for real-world accuracy. 🔹 Wet Bottom Conditions – Ensures continuous humidity exposure for enhanced testing.",
-        "🌟 The result? Faster, more precise, and highly predictive corrosion data."
+        "🌟 The result? Faster, more precise, and highly predictive corrosion data.",
+        "🛠 The SWAAT Testing Process"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "🌊 Why SWAAT is a Game-Changer",
+        "🛠 The SWAAT Testing Process"
+      ]
     },
     {
       "heading": "🔬 1. Advanced Chamber Testing",
@@ -148,13 +153,13 @@
   "images": [
     {
       "src": "/images/migrated/swaat-testing/2eeafb526c44.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Sea water acetic acid test chamber with clear lid and control panel for SWAAT testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/swaat-testing/2eeafb526c44.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Sea water acetic acid test chamber with clear lid and control panel for SWAAT testing"
     }
   ],
   "relatedLinks": [],
@@ -167,5 +172,6 @@
   "wpType": "post",
   "datePublished": "2025-04-07T08:03:32+00:00",
   "dateModified": "2025-04-07T08:23:15+00:00",
-  "ogImage": "/wp-content/uploads/2025/04/ChatGPT-Image-Apr-7-2025-01_29_36-PM-1024x1024.webp"
+  "ogImage": "/wp-content/uploads/2025/04/swaat-testing-share-image.webp",
+  "heroAlt": "Salt spray corrosion test chamber – SWAAT Testing"
 }

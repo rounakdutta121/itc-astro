@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/customer-support.webp",
-  "heroPortrait": "/images/page-heroes/customer-support-portrait.webp",
+  "heroPortrait": "/images/page-heroes/customer-support.webp",
   "generatedIntro": "/images/page-sections/customer-support-s1.webp",
   "generatedMid": "/images/page-sections/customer-support-s2.webp",
   "generatedSections": [
@@ -35,5 +35,6 @@
   "datePublished": "2018-08-25T09:32:24+00:00",
   "dateModified": "2020-11-18T07:53:19+00:00",
   "contentHtml": "<p>Already working with us? For test report copies, sample status, invoices or changes to an ongoing job, contact our customer support team with your job or report number.</p>\n<ul>\n<li>Phone and WhatsApp: <a href=\"tel:+919316473033\">+91 93164 73033</a></li>\n<li>Email: <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></li>\n</ul>\n<h2>Frequently asked questions</h2>\n<h3>How do I check my sample status?</h3>\n<p>Call or WhatsApp <a href=\"tel:+919316473033\">+91 93164 73033</a>, or email <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>, with your job number. We will tell you where your sample is in testing and when to expect the report.</p>\n<h3>How do I get a copy of my test report?</h3>\n<p>Email <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a> with the report number and your company name, and we will send you a copy.</p>\n<p>New project? Send a <a href=\"/inquiry/\">testing inquiry</a> or see our <a href=\"/contact-us/\">contact details</a>.</p>",
-  "contentSource": "SEO handover doc (main page texts) via scripts/write-main-pages.mjs"
+  "contentSource": "SEO handover doc (main page texts) via scripts/write-main-pages.mjs",
+  "heroAlt": "Sample submission desk at ITC India laboratory – Customer Support"
 }

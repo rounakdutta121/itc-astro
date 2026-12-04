@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/flame-retardant-test-as-per-iso-340.webp",
-  "heroPortrait": "/images/page-heroes/flame-retardant-test-as-per-iso-340-portrait.webp",
+  "heroPortrait": "/images/page-heroes/flame-retardant-test-as-per-iso-340.webp",
   "generatedIntro": "/images/page-sections/flame-retardant-test-as-per-iso-340-s1.webp",
   "generatedMid": "/images/page-sections/flame-retardant-test-as-per-iso-340-s2.webp",
   "generatedSections": [
@@ -104,7 +104,7 @@
     },
     {
       "src": "/images/migrated/flame-retardant-test-as-per-iso-340/cf677f2d94bb.webp",
-      "alt": "Flame Retardant Test as per ISO 340"
+      "alt": "Vertical strip specimen igniting over a Bunsen burner flame"
     },
     {
       "src": "/images/migrated/flame-retardant-test-as-per-iso-340/da3e770e4f30.webp",
@@ -118,7 +118,7 @@
     },
     {
       "src": "/images/migrated/flame-retardant-test-as-per-iso-340/cf677f2d94bb.webp",
-      "alt": "Flame Retardant Test as per ISO 340"
+      "alt": "Vertical strip specimen igniting over a Bunsen burner flame"
     },
     {
       "src": "/images/migrated/flame-retardant-test-as-per-iso-340/da3e770e4f30.webp",
@@ -232,5 +232,6 @@
   "wpType": "page",
   "datePublished": "2023-05-22T11:00:59+00:00",
   "dateModified": "2023-05-22T11:01:00+00:00",
-  "ogImage": "/wp-content/uploads/2023/05/image.webp"
+  "ogImage": "/wp-content/uploads/2023/05/image.webp",
+  "heroAlt": "Flame propagation test on a cable – Flame Retardant Test as per ISO 340"
 }

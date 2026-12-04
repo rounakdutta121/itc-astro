@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/chemical-testing-and-analysis.webp",
-  "heroPortrait": "/images/page-heroes/chemical-testing-and-analysis-portrait.webp",
+  "heroPortrait": "/images/page-heroes/chemical-testing-and-analysis.webp",
   "generatedIntro": "/images/page-sections/chemical-testing-and-analysis-s1.webp",
   "generatedMid": "/images/page-sections/chemical-testing-and-analysis-s2.webp",
   "generatedSections": [
@@ -22,6 +22,25 @@
   "h1": "Chemical Testing and Analysis Lab",
   "description": "Exacting Standards, Trusted ResultsThank you for reading this post, don't forget to subscribe! Chemical testing and analysis are pivotal for ensuring adherence to regulatory standards and gaining insights into the quality and composition of chemical substances across diverse sectors. These activities are fundamental to product innovation, industrial operations, and manufacturing processes. Achieving dependable and precise…Read More+",
   "sections": [
+    {
+      "heading": "Chemical testing lab in Mohali, Punjab",
+      "paragraphs": [
+        "ITC India's chemical testing lab in Mohali, Punjab, near Chandigarh, analyses the composition of products and materials and checks them against regulatory limits. Manufacturers, importers and exporters use our chemical analysis for RoHS and REACH compliance, material checks, quality control and investigations."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What chemical testing and analysis involves",
+      "paragraphs": [
+        "Chemical testing finds out which substances a sample contains (qualitative analysis) and how much of each is present (quantitative analysis). The result is compared with a limit, a specification or a reference sample.",
+        "For products, the most common questions are whether restricted substances such as lead, cadmium or certain phthalates are below the legal limits, and whether a material is what the supplier says it is."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
     {
       "heading": "Exacting Standards, Trusted Results",
       "paragraphs": [
@@ -87,6 +106,98 @@
         "ISO 17161: Fine Ceramics—Ceramic composites.",
         "ISO 14720-2: Testing of ceramic raw and basic materials—Part 2: ICP-OES analysis or ion chromatography after burning in an oxygen flow."
       ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Chemical tests we offer",
+      "paragraphs": [
+        "Each service has its own page with the standard and method:"
+      ],
+      "bullets": [
+        "<a href=\"/rohs-testing/\">RoHS testing</a>",
+        "<a href=\"/rohs-3-testing-nabl-report/\">RoHS 3 testing with NABL report</a>",
+        "<a href=\"/reach-certification-services/\">REACH (SVHC) compliance</a>",
+        "<a href=\"/testing-of-chemical-composition/\">Testing of chemical composition</a>",
+        "<a href=\"/chemical-analysis-testing/\">Chemical analysis testing</a>",
+        "<a href=\"/chemical-impurities-detection-testing/\">Chemical impurities detection</a>",
+        "<a href=\"/biodegradability/\">Biodegradability testing</a>",
+        "<a href=\"/iso-17088-testing-plastics-organic-recycling-compostable-plastics/\">Compostable plastics, ISO 17088</a>",
+        "<a href=\"/recyclability-test/\">Recyclability test</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Methods used in chemical analysis",
+      "paragraphs": [
+        "The method depends on the sample and the substance. Common methods include X-ray fluorescence (XRF) for fast screening of metals in solid materials, ICP spectrometry for precise metal content, and chromatography or infrared spectroscopy for organic substances such as phthalates and flame retardants. We use the method the standard asks for, for example IEC 62321 for RoHS."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How to send samples for chemical testing",
+      "paragraphs": [
+        "Most chemical testing projects follow these four steps:"
+      ],
+      "bullets": [
+        "Tell us the product or material, the substances or standard to test for, and the market.",
+        "We confirm the tests, the sample quantity, the cost and the timeline.",
+        "Samples are prepared and analysed in our laboratory.",
+        "You receive a test report with the measured values and the limits."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related testing services",
+      "paragraphs": [
+        "Other services often booked with chemical testing:"
+      ],
+      "bullets": [
+        "<a href=\"/electrical-testing/\">Electrical testing services</a>",
+        "<a href=\"/electronic-testing/\">Electronic product testing</a>",
+        "<a href=\"/mechanical-testing/\">Mechanical testing</a>",
+        "<a href=\"/nabl-scope-certificate-india/\">NABL scope and certificates</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is chemical testing?",
+      "paragraphs": [
+        "Chemical testing is the laboratory analysis of a product or material to find out which substances it contains and in what amounts. It is used to check compliance with limits such as RoHS and REACH, to verify materials and to investigate quality problems."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the difference between chemical testing and chemical analysis?",
+      "paragraphs": [
+        "The terms are often used for the same work. Chemical analysis is the measurement itself; chemical testing usually means analysis against a standard or limit, with a pass or fail result in the report."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Which substances does RoHS restrict?",
+      "paragraphs": [
+        "RoHS restricts ten substances in electrical and electronic equipment: lead, mercury, cadmium, hexavalent chromium, PBB, PBDE and four phthalates (DEHP, BBP, DBP and DIBP). See <a href=\"/rohs-testing/\">RoHS testing</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Where is your chemical testing lab?",
+      "paragraphs": [
+        "Our laboratory is at Plot No. 146, JLPL Industrial Area, Sector 82, Mohali, Punjab 160062, near Chandigarh. Call +91 93164 73033 or email info@itcindia.org to plan your samples."
+      ],
+      "bullets": [],
       "tables": [],
       "images": []
     }
@@ -191,7 +302,7 @@
       "label": "CALIBRATION OF PROFILE PROJECTORS"
     }
   ],
-  "seoTitle": "Chemical Testing and Analysis | ITC India",
+  "seoTitle": "Chemical Testing and Analysis Lab in India | ITC India",
   "metaDescription": "Chemical testing lab in India for products and materials: composition, RoHS, heavy metals, plastics and biodegradability analysis. Get a quote.",
   "canonical": "https://www.itcindia.org/chemical-testing-and-analysis/",
   "robots": "index, follow",
@@ -199,5 +310,10 @@
   "contentTask": "NEW TEXT – audit doc, tab \"Ready-to-Use Content\" → chemical page (keep the \"what is chemical testing\" paragraph from WordPress)",
   "wpType": "page",
   "datePublished": "2024-08-23T11:25:29+00:00",
-  "dateModified": "2024-08-24T05:05:39+00:00"
+  "dateModified": "2024-08-24T05:05:39+00:00",
+  "heroAlt": "Glassware inside a fume hood in a chemical testing laboratory",
+  "ogImage": "/og/chemical-testing-and-analysis.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
 }

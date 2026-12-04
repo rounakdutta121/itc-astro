@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/bs-en-iec-60335-2-7.webp",
-  "heroPortrait": "/images/page-heroes/bs-en-iec-60335-2-7-portrait.webp",
+  "heroPortrait": "/images/page-heroes/bs-en-iec-60335-2-7.webp",
   "generatedIntro": "/images/page-sections/bs-en-iec-60335-2-7-s1.webp",
   "generatedMid": "/images/page-sections/bs-en-iec-60335-2-7-s2.webp",
   "generatedSections": [
@@ -273,7 +273,11 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "keep": [
+        "This standard does not covers",
+        "List of tests for IEC 60335-1"
+      ]
     },
     {
       "heading": "Why ITC India Pvt Ltd for testing Washing Machines?",
@@ -316,5 +320,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-08-31T06:46:42+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/Household-and-similar-electrical-appliances.webp"
+  "ogImage": "/wp-content/uploads/2017/08/Household-and-similar-electrical-appliances.webp",
+  "heroAlt": "Washing machine safety test – BS EN/ IEC 60335-2-7 Household and similar electrical appliances"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/en-301-489-52-v1-2-1-testing.webp",
-  "heroPortrait": "/images/page-heroes/en-301-489-52-v1-2-1-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/en-301-489-52-v1-2-1-testing.webp",
   "generatedIntro": "/images/page-sections/en-301-489-52-v1-2-1-testing-s1.webp",
   "generatedMid": "/images/page-sections/en-301-489-52-v1-2-1-testing-s2.webp",
   "generatedSections": [
@@ -326,5 +326,6 @@
   "wpType": "page",
   "datePublished": "2026-02-19T07:25:57+00:00",
   "dateModified": "2026-10-13T11:16:58+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/EN-301-489-52-EMC-Testing-Lab-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/EN-301-489-52-EMC-Testing-Lab-1024x576.webp",
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – EN 301 489-52 EMC Testing for Cellular & 5G User Equipment"
 }

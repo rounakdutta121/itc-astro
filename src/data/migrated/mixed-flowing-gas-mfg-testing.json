@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/mixed-flowing-gas-mfg-testing.webp",
-  "heroPortrait": "/images/page-heroes/mixed-flowing-gas-mfg-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/mixed-flowing-gas-mfg-testing.webp",
   "generatedIntro": "/images/page-sections/mixed-flowing-gas-mfg-testing-s1.webp",
   "generatedMid": "/images/page-sections/mixed-flowing-gas-mfg-testing-s2.webp",
   "generatedSections": [
@@ -25,11 +25,15 @@
     {
       "heading": "Overview",
       "paragraphs": [
-        "When it comes to ensuring the safety and efficiency of various industrial processes, testing is an integral part. And one such testing method that has gained significant importance in recent years is Mixed Flowing Gas (MFG) testing."
+        "When it comes to ensuring the safety and efficiency of various industrial processes, testing is an integral part. And one such testing method that has gained significant importance in recent years is Mixed Flowing Gas (MFG) testing.",
+        "TESTING CHAMBER"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "TESTING CHAMBER"
+      ]
     },
     {
       "heading": "What is MFG Testing?",
@@ -66,29 +70,29 @@
   "images": [
     {
       "src": "/images/migrated/mixed-flowing-gas-mfg-testing/6c543d309d43.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Stainless steel corrosive gas test chamber with viewing window and control panel"
     },
     {
       "src": "/images/migrated/mixed-flowing-gas-mfg-testing/1fb2ac24f565.webp",
-      "alt": "MIXED FLOWING GAS (MFG) TESTING"
+      "alt": "Row of stainless steel gas test cabinets with gauges and controls used for mixed flowing gas (MFG) testing"
     },
     {
       "src": "/images/migrated/mixed-flowing-gas-mfg-testing/d876ced42204.jpg",
-      "alt": "MIXED FLOWING GAS (MFG) TESTING"
+      "alt": "Enclosed test chamber with control screen in a lab, illustrating why MFG corrosion testing matters"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/mixed-flowing-gas-mfg-testing/6c543d309d43.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Stainless steel corrosive gas test chamber with viewing window and control panel"
     },
     {
       "src": "/images/migrated/mixed-flowing-gas-mfg-testing/1fb2ac24f565.webp",
-      "alt": "MIXED FLOWING GAS (MFG) TESTING"
+      "alt": "Row of stainless steel gas test cabinets with gauges and controls used for mixed flowing gas (MFG) testing"
     },
     {
       "src": "/images/migrated/mixed-flowing-gas-mfg-testing/d876ced42204.jpg",
-      "alt": "MIXED FLOWING GAS (MFG) TESTING"
+      "alt": "Enclosed test chamber with control screen in a lab, illustrating why MFG corrosion testing matters"
     }
   ],
   "relatedLinks": [
@@ -198,5 +202,6 @@
   "wpType": "page",
   "datePublished": "2023-09-12T10:49:00+00:00",
   "dateModified": "2023-09-12T10:49:07+00:00",
-  "ogImage": "/wp-content/uploads/2023/09/steptodown.com412530-1024x861.jpg"
+  "ogImage": "/wp-content/uploads/2023/09/steptodown.com412530-1024x861.jpg",
+  "heroAlt": "Salt spray corrosion test chamber – Mixed Flowing Gas (MFG) Testing"
 }

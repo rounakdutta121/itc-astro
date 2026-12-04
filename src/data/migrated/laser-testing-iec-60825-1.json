@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/laser-testing-iec-60825-1.webp",
-  "heroPortrait": "/images/page-heroes/laser-testing-iec-60825-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/laser-testing-iec-60825-1.webp",
   "generatedIntro": "/images/page-sections/laser-testing-iec-60825-1-s1.webp",
   "generatedMid": "/images/page-sections/laser-testing-iec-60825-1-s2.webp",
   "generatedSections": [
@@ -321,5 +321,8 @@
   "wpType": "post",
   "datePublished": "2025-05-02T09:03:20+00:00",
   "dateModified": "2025-05-02T09:03:57+00:00",
-  "ogImage": "/wp-content/uploads/2025/05/ChatGPT-Image-May-2-2025-02_31_32-PM-1024x683.webp"
+  "ogImage": "/og/laser-testing-iec-60825-1.jpg",
+  "heroAlt": "Laser module aimed at a power detector on an optical bench",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

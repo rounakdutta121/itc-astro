@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/privacy-policy.webp",
-  "heroPortrait": "/images/page-heroes/privacy-policy-portrait.webp",
+  "heroPortrait": "/images/page-heroes/privacy-policy.webp",
   "generatedIntro": "/images/page-sections/privacy-policy-s1.webp",
   "generatedMid": "/images/page-sections/privacy-policy-s2.webp",
   "generatedSections": [
@@ -22,6 +22,13 @@
   "h1": "Privacy Policy",
   "description": "Privacy Policy of ITC India",
   "sections": [
+    {
+      "heading": "Policy, Mission & Goal of the Company",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
     {
       "heading": "Laboratory policy",
       "paragraphs": [
@@ -166,5 +173,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2015-03-24T10:43:57+00:00",
-  "dateModified": "2020-11-24T05:54:56+00:00"
+  "dateModified": "2020-11-24T05:54:56+00:00",
+  "heroAlt": "Testing laboratory documentation desk – Privacy Policy"
 }

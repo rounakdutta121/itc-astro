@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/en-62304-2006-a1-2015.webp",
-  "heroPortrait": "/images/page-heroes/en-62304-2006-a1-2015-portrait.webp",
+  "heroPortrait": "/images/page-heroes/en-62304-2006-a1-2015.webp",
   "generatedIntro": "/images/page-sections/en-62304-2006-a1-2015-s1.webp",
   "generatedMid": "/images/page-sections/en-62304-2006-a1-2015-s2.webp",
   "generatedSections": [
@@ -165,5 +165,6 @@
   "contentImportedAt": "2026-11-29T05:46:56.808Z",
   "wpType": "page",
   "datePublished": "2021-11-30T11:58:05+00:00",
-  "dateModified": "2021-11-30T12:13:02+00:00"
+  "dateModified": "2021-11-30T12:13:02+00:00",
+  "heroAlt": "Medical device software and usability testing – EN 62304:2006+A1:2015"
 }

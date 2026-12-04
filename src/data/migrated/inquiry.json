@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/inquiry.webp",
-  "heroPortrait": "/images/page-heroes/inquiry-portrait.webp",
+  "heroPortrait": "/images/page-heroes/inquiry.webp",
   "generatedIntro": "/images/page-sections/inquiry-s1.webp",
   "generatedMid": "/images/page-sections/inquiry-s2.webp",
   "generatedSections": [
@@ -142,5 +142,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2015-03-18T10:56:13+00:00",
-  "dateModified": "2023-08-16T09:22:51+00:00"
+  "dateModified": "2023-08-16T09:22:51+00:00",
+  "heroAlt": "Product samples waiting on a laboratory receiving bench",
+  "ogImage": "/og/inquiry.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

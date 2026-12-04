@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/gowns-drapes-testing.webp",
-  "heroPortrait": "/images/page-heroes/gowns-drapes-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/gowns-drapes-testing.webp",
   "generatedIntro": "/images/page-sections/gowns-drapes-testing-s1.webp",
   "generatedMid": "/images/page-sections/gowns-drapes-testing-s2.webp",
   "generatedSections": [
@@ -179,5 +179,8 @@
   "wpType": "page",
   "datePublished": "2022-10-27T07:54:03+00:00",
   "dateModified": "2022-11-19T09:53:30+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture10.webp"
+  "ogImage": "/og/gowns-drapes-testing.jpg",
+  "heroAlt": "Surgical gown fabric under a hydrostatic pressure test head",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

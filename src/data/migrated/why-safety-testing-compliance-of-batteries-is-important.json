@@ -36,8 +36,10 @@
       "images": []
     },
     {
-      "heading": "Effect on User",
-      "paragraphs": [],
+      "heading": "How do Non compliance batteries effect User, supplier, manufacturer, importer?",
+      "paragraphs": [
+        "Effect on User"
+      ],
       "bullets": [
         "Risk to users safety",
         "resulted in injury",
@@ -104,5 +106,6 @@
   "wpType": "post",
   "datePublished": "2019-01-18T09:51:32+00:00",
   "dateModified": "2019-05-24T08:47:04+00:00",
-  "ogImage": "/wp-content/uploads/2019/01/battery-testing.webp"
+  "ogImage": "/wp-content/uploads/2019/01/battery-testing.webp",
+  "heroAlt": "Lithium-ion battery pack under charge-discharge test"
 }

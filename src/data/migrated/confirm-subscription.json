@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/confirm-subscription.webp",
-  "heroPortrait": "/images/page-heroes/confirm-subscription-portrait.webp",
+  "heroPortrait": "/images/page-heroes/confirm-subscription.webp",
   "generatedIntro": "/images/page-sections/confirm-subscription-s1.webp",
   "generatedMid": "/images/page-sections/confirm-subscription-s2.webp",
   "generatedSections": [
@@ -139,5 +139,6 @@
   "sheetAction": "NOINDEX",
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
-  "datePublished": "2018-09-20T06:14:38+00:00"
+  "datePublished": "2018-09-20T06:14:38+00:00",
+  "heroAlt": "Sample submission desk at ITC India laboratory – Confirm Subscription"
 }

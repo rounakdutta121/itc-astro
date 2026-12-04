@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/jss-55555-2012-mil-std-461-g.webp",
-  "heroPortrait": "/images/page-heroes/jss-55555-2012-mil-std-461-g-portrait.webp",
+  "heroPortrait": "/images/page-heroes/jss-55555-2012-mil-std-461-g.webp",
   "generatedIntro": "/images/page-sections/jss-55555-2012-mil-std-461-g-s1.webp",
   "generatedMid": "/images/page-sections/jss-55555-2012-mil-std-461-g-s2.webp",
   "generatedSections": [
@@ -204,13 +204,13 @@
   "images": [
     {
       "src": "/images/migrated/jss-55555-2012-mil-std-461-g/c1c89f9c46d1.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 55555 environmental testing banner with climatic chambers for defence electronic equipment"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/jss-55555-2012-mil-std-461-g/c1c89f9c46d1.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 55555 environmental testing banner with climatic chambers for defence electronic equipment"
     }
   ],
   "relatedLinks": [
@@ -320,5 +320,8 @@
   "wpType": "page",
   "datePublished": "2026-07-08T09:20:30+00:00",
   "dateModified": "2026-10-14T04:30:41+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/JSS-55555-Environmental-Testing-Banner-1024x578.webp"
+  "ogImage": "/og/jss-55555-2012-mil-std-461-g.jpg",
+  "heroAlt": "Equipment rack at the door of an anechoic climatic chamber",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

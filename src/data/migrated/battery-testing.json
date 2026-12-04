@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/battery-testing.webp",
-  "heroPortrait": "/images/page-heroes/battery-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/battery-testing.webp",
   "generatedIntro": "/images/page-sections/battery-testing-s1.webp",
   "generatedMid": "/images/page-sections/battery-testing-s2.webp",
   "generatedSections": [
@@ -75,7 +75,9 @@
     },
     {
       "heading": "The following type tests are carried out in given sequence:",
-      "paragraphs": [],
+      "paragraphs": [
+        "** For the capacities not covered in this table, the cell dimensions shall not exceed the dimension of the cell next higher size covered in this table"
+      ],
       "bullets": [
         "Verification of constructional requirements (Clause 12.2) Cell lids, venting device, Electrolyte level indicator, and terminal posts, connectors, and nuts and bolts spray arrestor are verified for their constructional requirements. The cells shall meet the entire requirement according to the Clause 6 of IS 1651.",
         "Verification of marking (clause 12.3): The following information must be durably marked on outside the cell. Source of manufacturer, Ah capacity at 10- hours’ rate, Upper and lower electrolyte level for transport containers, year of manufacturer, country of origin and the standard mark. The cell shall be suitably packed to avoid any loss and damage during transit.",
@@ -318,18 +320,34 @@
       ],
       "tables": [],
       "images": []
+    },
+    {
+      "heading": "FAQs",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/secondary-battery-and-their-application/\">Different Types of Secondary Battery and their application</a>",
+        "<a href=\"/secondary-cells-and-batteries/\">Secondary cells and batteries</a>",
+        "<a href=\"/valve-regulated-lead-acid-batteries-vrla/\">Valve Regulated Lead Acid Batteries (VRLA)</a>",
+        "<a href=\"/why-safety-testing-compliance-of-batteries-is-important/\">Why Safety Testing/Compliance of Batteries is Important?</a>",
+        "<a href=\"/lithium-ion-battery-testing/\">Lithium Ion Battery Testing</a>",
+        "<a href=\"/iec-60896-11/\">IEC 60896 -11 Stationary Lead – Acid Batteries Part 11</a>",
+        "<a href=\"/iec-60896-22-stationary-lead-acid-batteries-part-22/\">IEC 60896-22 Stationary lead-acid batteries – Part 22</a>",
+        "<a href=\"/stationary-lead-acid-battery/\">Stationary Lead Acid Battery</a>"
+      ],
+      "tables": [],
+      "images": []
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/battery-testing/5a689d2eed0b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/content/battery-testing-1.webp",
+      "alt": "Digital multimeter measuring the terminals of a lead-acid battery"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/battery-testing/5a689d2eed0b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/content/battery-testing-1.webp",
+      "alt": "Digital multimeter measuring the terminals of a lead-acid battery"
     }
   ],
   "relatedLinks": [
@@ -439,7 +457,8 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:20:02+00:00",
   "dateModified": "2020-11-17T08:17:42+00:00",
-  "ogImage": "/wp-content/uploads/2015/03/battery-testing-laboratory-in-india.jpg",
-  "ogImageWidth": 480,
-  "ogImageHeight": 360
+  "ogImage": "/og/battery-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "heroAlt": "Lead-acid battery capacity test setup – Battery Testing Lab – IS 1651 & IEC 60896"
 }

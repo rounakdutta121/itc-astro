@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-8768-complete-filled-transport-packages-toppling-test.webp",
-  "heroPortrait": "/images/page-heroes/iso-8768-complete-filled-transport-packages-toppling-test-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-8768-complete-filled-transport-packages-toppling-test.webp",
   "generatedIntro": "/images/page-sections/iso-8768-complete-filled-transport-packages-toppling-test-s1.webp",
   "generatedMid": "/images/page-sections/iso-8768-complete-filled-transport-packages-toppling-test-s2.webp",
   "generatedSections": [
@@ -69,7 +69,7 @@
     },
     {
       "src": "/images/migrated/iso-8768-complete-filled-transport-packages-toppling-test/68c23a1941a4.webp",
-      "alt": ""
+      "alt": "Robotic gripper stacking white cartons on a pallet, showing filled transport packages handled in transit"
     }
   ],
   "scrapedImages": [
@@ -79,7 +79,7 @@
     },
     {
       "src": "/images/migrated/iso-8768-complete-filled-transport-packages-toppling-test/68c23a1941a4.webp",
-      "alt": ""
+      "alt": "Robotic gripper stacking white cartons on a pallet, showing filled transport packages handled in transit"
     }
   ],
   "relatedLinks": [
@@ -189,5 +189,8 @@
   "wpType": "page",
   "datePublished": "2023-08-23T11:25:09+00:00",
   "dateModified": "2023-08-23T11:25:15+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/TOPP3.webp"
+  "ogImage": "/og/iso-8768-complete-filled-transport-packages-toppling-test.jpg",
+  "heroAlt": "Tall carton tipping during a package topple test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

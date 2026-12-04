@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-54122022-compostable-plastic-shopping-bags-testing.webp",
-  "heroPortrait": "/images/page-heroes/iso-54122022-compostable-plastic-shopping-bags-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-54122022-compostable-plastic-shopping-bags-testing.webp",
   "generatedIntro": "/images/page-sections/iso-54122022-compostable-plastic-shopping-bags-testing-s1.webp",
   "generatedMid": "/images/page-sections/iso-54122022-compostable-plastic-shopping-bags-testing-s2.webp",
   "generatedSections": [
@@ -95,15 +95,15 @@
   "images": [
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/c98d0a3bd2a7.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Plastic shopping bag carried in a retail store, the type of bag evaluated under ISO 5412:2022 testing"
     },
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/84838f02a539.webp",
-      "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
+      "alt": "Shopper in a clothing store carrying a clear plastic bag printed 'Shopping Bag'"
     },
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/03fa8ec42605.webp",
-      "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
+      "alt": "Courgette, red pepper and carrots in a thin white bag, as carried in ISO 5412:2022 compostable plastic shopping bags"
     },
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/2716c4f31885.webp",
@@ -113,15 +113,15 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/c98d0a3bd2a7.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Plastic shopping bag carried in a retail store, the type of bag evaluated under ISO 5412:2022 testing"
     },
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/84838f02a539.webp",
-      "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
+      "alt": "Shopper in a clothing store carrying a clear plastic bag printed 'Shopping Bag'"
     },
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/03fa8ec42605.webp",
-      "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
+      "alt": "Courgette, red pepper and carrots in a thin white bag, as carried in ISO 5412:2022 compostable plastic shopping bags"
     },
     {
       "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/2716c4f31885.webp",
@@ -235,5 +235,6 @@
   "wpType": "page",
   "datePublished": "2022-12-07T11:56:44+00:00",
   "dateModified": "2022-12-09T05:56:18+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/shopping-g6e777f909_1920-1024x683.jpg"
+  "ogImage": "/wp-content/uploads/2022/12/shopping-g6e777f909_1920-1024x683.jpg",
+  "heroAlt": "Biodegradability test reactors – ISO 5412:2022 compostable plastic shopping bags Testing"
 }

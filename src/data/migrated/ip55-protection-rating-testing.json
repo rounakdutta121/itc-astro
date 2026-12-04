@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip55-protection-rating-testing.webp",
-  "heroPortrait": "/images/page-heroes/ip55-protection-rating-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip55-protection-rating-testing.webp",
   "generatedIntro": "/images/page-sections/ip55-protection-rating-testing-s1.webp",
   "generatedMid": "/images/page-sections/ip55-protection-rating-testing-s2.webp",
   "generatedSections": [
@@ -302,5 +302,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2026-02-15T07:54:33+00:00",
-  "dateModified": "2026-10-05T09:26:43+00:00"
+  "dateModified": "2026-10-05T09:26:43+00:00",
+  "heroAlt": "Enclosure on a turntable during an IP55 water spray test",
+  "ogImage": "/og/ip55-protection-rating-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

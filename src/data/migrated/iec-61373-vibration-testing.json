@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61373-vibration-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-61373-vibration-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61373-vibration-testing.webp",
   "generatedIntro": "/images/page-sections/iec-61373-vibration-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-61373-vibration-testing-s2.webp",
   "generatedSections": [
@@ -314,5 +314,6 @@
   "wpType": "page",
   "datePublished": "2026-05-01T06:22:27+00:00",
   "dateModified": "2026-10-14T08:44:46+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-61373-Railway-Vibration-Testing-Banner-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-61373-Railway-Vibration-Testing-Banner-1024x576.webp",
+  "heroAlt": "Shock and vibration test for railway equipment – IEC 61373 Vibration & Shock Testing for Railway Equipment"
 }

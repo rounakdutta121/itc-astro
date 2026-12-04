@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-humidity-chamber.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-humidity-chamber-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-humidity-chamber.webp",
   "generatedIntro": "/images/page-sections/calibration-of-humidity-chamber-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-humidity-chamber-s2.webp",
   "generatedSections": [
@@ -196,5 +196,6 @@
   "wpType": "page",
   "datePublished": "2023-08-09T10:36:16+00:00",
   "dateModified": "2023-08-09T10:36:22+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/chamber-2.webp"
+  "ogImage": "/wp-content/uploads/2023/08/chamber-2.webp",
+  "heroAlt": "Climatic chamber for environmental testing – Calibration of Humidity Chamber"
 }

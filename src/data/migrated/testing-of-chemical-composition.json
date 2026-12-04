@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-of-chemical-composition.webp",
-  "heroPortrait": "/images/page-heroes/testing-of-chemical-composition-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-of-chemical-composition.webp",
   "generatedIntro": "/images/page-sections/testing-of-chemical-composition-s1.webp",
   "generatedMid": "/images/page-sections/testing-of-chemical-composition-s2.webp",
   "generatedSections": [
@@ -28,11 +28,15 @@
       "paragraphs": [
         "Chemical composition is a critical component of almost every manufactured product. Whether it’s the raw materials used to make a product or the finished product itself, testing the chemical composition is essential in ensuring that products meet industry standards and regulations.",
         "In this blog post, we’ll explore some of the most commonly used methods for testing chemical composition and there important. We’ll also look at why it’s important to be aware of your company’s chemical composition policies when manufacturing products.",
-        "By understanding these methods and policies, you can ensure that you’re producing quality products while staying within necessary safety guidelines."
+        "By understanding these methods and policies, you can ensure that you’re producing quality products while staying within necessary safety guidelines.",
+        "Chemical testing"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Chemical testing"
+      ]
     },
     {
       "heading": "What is the purpose of Testing of Chemical composition?",
@@ -48,11 +52,15 @@
       "paragraphs": [
         "There are many elements that can be included in the composition of a chemical substance. However, not all of these elements are required for every substance.",
         "Chemical analysts commonly test for hydrogen, oxygen, nitrogen, carbon, and sulfur, among other elements.",
-        "These five elements make up the majority of the mass of most organic compounds. In addition to these five elements, other common elements that may be tested for include chlorine, bromine, iodine, phosphorus, silicon, and aluminum."
+        "These five elements make up the majority of the mass of most organic compounds. In addition to these five elements, other common elements that may be tested for include chlorine, bromine, iodine, phosphorus, silicon, and aluminum.",
+        "Chemical testing analysis"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Chemical testing analysis"
+      ]
     },
     {
       "heading": "Why is it necessary to know the composition?",
@@ -87,11 +95,15 @@
     {
       "heading": "What are the results of the tests?",
       "paragraphs": [
-        "The tests showed that the chemical composition of the sample was in line with the expected composition. There were no unexpected results."
+        "The tests showed that the chemical composition of the sample was in line with the expected composition. There were no unexpected results.",
+        "Chemical testing process"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Chemical testing process"
+      ]
     },
     {
       "heading": "Conclusion",
@@ -107,29 +119,29 @@
   "images": [
     {
       "src": "/images/migrated/testing-of-chemical-composition/f510b1e654aa.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Scientist loading a sample into an analytical instrument to identify elements in a material"
     },
     {
       "src": "/images/migrated/testing-of-chemical-composition/f380e57b3584.webp",
-      "alt": "Testing of Chemical composition"
+      "alt": "Test tubes with yellow and orange chemical samples held by a gloved lab analyst"
     },
     {
       "src": "/images/migrated/testing-of-chemical-composition/2dff01bb37d9.webp",
-      "alt": "Testing of Chemical composition"
+      "alt": "Gloved hands pipetting a yellow sample into a flask during testing of chemical composition"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/testing-of-chemical-composition/f510b1e654aa.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Scientist loading a sample into an analytical instrument to identify elements in a material"
     },
     {
       "src": "/images/migrated/testing-of-chemical-composition/f380e57b3584.webp",
-      "alt": "Testing of Chemical composition"
+      "alt": "Test tubes with yellow and orange chemical samples held by a gloved lab analyst"
     },
     {
       "src": "/images/migrated/testing-of-chemical-composition/2dff01bb37d9.webp",
-      "alt": "Testing of Chemical composition"
+      "alt": "Gloved hands pipetting a yellow sample into a flask during testing of chemical composition"
     }
   ],
   "relatedLinks": [
@@ -239,5 +251,8 @@
   "wpType": "page",
   "datePublished": "2023-03-06T10:20:30+00:00",
   "dateModified": "2023-03-06T10:21:57+00:00",
-  "ogImage": "/wp-content/uploads/2023/03/wc9giz849gw-1024x682.jpg"
+  "ogImage": "/og/testing-of-chemical-composition.jpg",
+  "heroAlt": "Spectrometer with plastic, metal and powder samples for chemical composition testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -48,19 +48,11 @@ export const siteNav: NavItem[] = [
                 "href": "/iec-60335-2-3-safety-testing-india/"
               },
               {
-                "label": "IEC 60335-2-3/IS 302-2-3 ELECTRIC IRON TESTING",
-                "href": "/iec-60335-2-3-safety-testing-india/"
-              },
-              {
                 "label": "IEC 60335-2-5 the safety of electric dishwashers for household",
                 "href": "/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/"
               },
               {
                 "label": "IEC 60335-2-7 Washing Machine Safety Testing in India",
-                "href": "/washing-machine-safety-testing/"
-              },
-              {
-                "label": "IEC 60335-2-7 DOMESTIC WASHING MACHINE TESTING",
                 "href": "/washing-machine-safety-testing/"
               },
               {
@@ -84,11 +76,7 @@ export const siteNav: NavItem[] = [
                 "href": "/iec-60335-2-23-testing/"
               },
               {
-                "label": "IEC 60335-2-24 Requirements for Refrigerators, Freezers & Ice Makers",
-                "href": "/iec-60335-2-24-safety-testing-india/"
-              },
-              {
-                "label": "IEC 60335-2-24 Testing for Refrigerators in India | ITC India",
+                "label": "IEC 60335-2-24 Requirements for Refrigerators, Freezers and Ice Makers",
                 "href": "/iec-60335-2-24-safety-testing-india/"
               },
               {
@@ -215,7 +203,7 @@ export const siteNav: NavItem[] = [
           },
           {
             "label": "Fire Resistance Testing",
-            "href": "#",
+            "href": "/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/",
             "children": [
               {
                 "label": "Flame Testing on Cable: IEC 60332-1-2 & IEC 60332-1-1",
@@ -236,10 +224,6 @@ export const siteNav: NavItem[] = [
           {
             "label": "IEC 60601-1 Testing for Medical Electrical Equipment",
             "href": "/iec-60601-1-testing/"
-          },
-          {
-            "label": "IEC 60601 Testing",
-            "href": "/iec-60601-testing/"
           },
           {
             "label": "Infrared Optometer Calibration TESTING",
@@ -364,10 +348,6 @@ export const siteNav: NavItem[] = [
             "href": "/laptop-and-monitor-testing/"
           },
           {
-            "label": "Audio Video & IT Equipment",
-            "href": "/electronic-testing/"
-          },
-          {
             "label": "IEC 62368-1:2023 Testing",
             "href": "/iec-62368-1-2023-testing/"
           },
@@ -447,7 +427,7 @@ export const siteNav: NavItem[] = [
       },
       {
         "label": "Calibration",
-        "href": "#",
+        "href": "/calibration-services/",
         "children": [
           {
             "label": "CALIBRATION OF TEMPERATURE SENSOR",

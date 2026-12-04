@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/it-equipments-testing.webp",
-  "heroPortrait": "/images/page-heroes/it-equipments-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/it-equipments-testing.webp",
   "generatedIntro": "/images/page-sections/it-equipments-testing-s1.webp",
   "generatedMid": "/images/page-sections/it-equipments-testing-s2.webp",
   "generatedSections": [
@@ -168,5 +168,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2015-03-27T04:18:08+00:00",
-  "dateModified": "2020-11-23T07:02:22+00:00"
+  "dateModified": "2020-11-23T07:02:22+00:00",
+  "heroAlt": "Open computer chassis with test leads during an IT equipment safety test",
+  "ogImage": "/og/it-equipments-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60601-2-2-testing-services.webp",
-  "heroPortrait": "/images/page-heroes/iec-60601-2-2-testing-services-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-2-2-testing-services.webp",
   "generatedIntro": "/images/page-sections/iec-60601-2-2-testing-services-s1.webp",
   "generatedMid": "/images/page-sections/iec-60601-2-2-testing-services-s2.webp",
   "generatedSections": [
@@ -333,7 +333,7 @@
     },
     {
       "src": "/images/migrated/iec-60601-2-2-testing-services/7501183129f7.jpg",
-      "alt": ""
+      "alt": "Engineer connecting test leads to an electrosurgical generator and analyser"
     }
   ],
   "scrapedImages": [
@@ -347,7 +347,7 @@
     },
     {
       "src": "/images/migrated/iec-60601-2-2-testing-services/7501183129f7.jpg",
-      "alt": ""
+      "alt": "Engineer connecting test leads to an electrosurgical generator and analyser"
     }
   ],
   "relatedLinks": [
@@ -457,5 +457,6 @@
   "wpType": "page",
   "datePublished": "2026-02-13T07:07:53+00:00",
   "dateModified": "2026-02-16T06:05:08+00:00",
-  "ogImage": "/wp-content/uploads/2025/07/1.jpg"
+  "ogImage": "/wp-content/uploads/2025/07/1.jpg",
+  "heroAlt": "Electrosurgical unit output test – IEC 60601-2-2 Testing Services for High-Frequency Surgical Equipment Manufacturers"
 }

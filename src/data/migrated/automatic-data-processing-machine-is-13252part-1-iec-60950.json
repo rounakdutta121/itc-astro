@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/automatic-data-processing-machine-is-13252part-1-iec-60950.webp",
-  "heroPortrait": "/images/page-heroes/automatic-data-processing-machine-is-13252part-1-iec-60950-portrait.webp",
+  "heroPortrait": "/images/page-heroes/automatic-data-processing-machine-is-13252part-1-iec-60950.webp",
   "generatedIntro": "/images/page-sections/automatic-data-processing-machine-is-13252part-1-iec-60950-s1.webp",
   "generatedMid": "/images/page-sections/automatic-data-processing-machine-is-13252part-1-iec-60950-s2.webp",
   "generatedSections": [
@@ -37,7 +37,8 @@
         "Read data from magnetic cards or barcodes",
         "Process that information quickly",
         "Store it securely",
-        "Share it when needed"
+        "Share it when needed",
+        "Passport Reader"
       ],
       "tables": [],
       "images": []
@@ -59,7 +60,11 @@
       "paragraphs": [],
       "bullets": [
         "Mail process Machines/Postage Machines/Franking Machine",
-        "Power Banks to be used In moveable Applications"
+        "Power Banks to be used In moveable Applications",
+        "Smart Card Reader",
+        "Power Adaptors For It Equipments",
+        "Cctv Cameras/Cctv Recorders",
+        "USB Driven Barcode Readers,Iris Scanners,"
       ],
       "tables": [],
       "images": []
@@ -209,5 +214,6 @@
   "wpType": "page",
   "datePublished": "2022-10-27T06:20:48+00:00",
   "dateModified": "2025-04-09T06:47:01+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture6.webp"
+  "ogImage": "/wp-content/uploads/2022/10/Picture6.webp",
+  "heroAlt": "IT equipment safety test – IS 13252 (Part 1) Testing for IT Equipment"
 }

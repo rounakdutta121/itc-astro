@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/grp-electrical-enclosure-testing.webp",
-  "heroPortrait": "/images/page-heroes/grp-electrical-enclosure-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/grp-electrical-enclosure-testing.webp",
   "generatedIntro": "/images/page-sections/grp-electrical-enclosure-testing-s1.webp",
   "generatedMid": "/images/page-sections/grp-electrical-enclosure-testing-s2.webp",
   "generatedSections": [
@@ -88,21 +88,21 @@
   "images": [
     {
       "src": "/images/migrated/grp-electrical-enclosure-testing/c894b493a7a8.webp",
-      "alt": "GRP Electrical Enclosure testing"
+      "alt": "Technician applying a handheld test probe to the terminals of a blue enclosure panel"
     },
     {
       "src": "/images/migrated/grp-electrical-enclosure-testing/75efe40ecb51.webp",
-      "alt": "GRP Electrical Enclosure testing"
+      "alt": "Open cream-coloured GRP electrical enclosure with internal components ready for testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/grp-electrical-enclosure-testing/c894b493a7a8.webp",
-      "alt": "GRP Electrical Enclosure testing"
+      "alt": "Technician applying a handheld test probe to the terminals of a blue enclosure panel"
     },
     {
       "src": "/images/migrated/grp-electrical-enclosure-testing/75efe40ecb51.webp",
-      "alt": "GRP Electrical Enclosure testing"
+      "alt": "Open cream-coloured GRP electrical enclosure with internal components ready for testing"
     }
   ],
   "relatedLinks": [
@@ -211,5 +211,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-01-20T06:53:02+00:00",
-  "dateModified": "2023-01-20T06:53:03+00:00"
+  "dateModified": "2023-01-20T06:53:03+00:00",
+  "heroAlt": "Moulded GRP electrical enclosure on a laboratory stand",
+  "ogImage": "/og/grp-electrical-enclosure-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

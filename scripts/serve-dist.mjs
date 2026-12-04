@@ -3,6 +3,7 @@
  * Local stand-in for Vercel: serves dist/ and applies vercel.json the same way.
  *   - "redirects" in order, first match wins (path-to-regexp style sources used in this repo)
  *   - "/path/" → dist/path/index.html, files served as-is
+ *   - middleware.js matcher paths → its Response (410 for the spam posts)
  *   - anything else → dist/404.html with HTTP 404
  * Usage: node scripts/serve-dist.mjs [port]   (default 4173)
  */
@@ -48,6 +49,10 @@ function toRegExp(source) {
 
 const rules = vercel.redirects.map((r) => ({ ...r, re: toRegExp(r.source) }))
 
+// middleware.js (Vercel Routing Middleware) runs after the redirects, only for its matcher paths
+const mw = fs.existsSync('middleware.js') ? await import(new URL('../middleware.js', import.meta.url)) : null
+const mwPaths = new Set(mw?.config?.matcher || [])
+
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css',
   '.json': 'application/json', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8',
@@ -62,9 +67,16 @@ function send(res, status, file, extra = {}) {
 }
 
 http
-  .createServer((req, res) => {
+  .createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost')
     const pathname = url.pathname
+
+    // Local stand-in for Vercel /api/contact.js
+    if (pathname === '/api/contact' && req.method === 'POST') {
+      const { default: handler } = await import(new URL('../api/contact.js', import.meta.url))
+      return handler(req, res)
+    }
+
     for (const r of rules) {
       const m = pathname.match(r.re)
       if (!m) continue
@@ -74,6 +86,11 @@ http
       dest += url.search
       res.writeHead(r.statusCode || 308, { Location: dest })
       return res.end()
+    }
+    if (mw && mwPaths.has(pathname)) {
+      const r = mw.default(req)
+      res.writeHead(r.status, Object.fromEntries(r.headers))
+      return r.text().then((t) => res.end(t))
     }
     let rel
     try {

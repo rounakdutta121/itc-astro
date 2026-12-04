@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/room-heater-testing.webp",
-  "heroPortrait": "/images/page-heroes/room-heater-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/room-heater-testing.webp",
   "generatedIntro": "/images/page-sections/room-heater-testing-s1.webp",
   "generatedMid": "/images/page-sections/room-heater-testing-s2.webp",
   "generatedSections": [
@@ -23,6 +23,15 @@
   "description": "ITCIndia Can do Room Heater Testing as per IEC 60335-2-30, IS 302-2-30, ASTM E1509 Standards in India, Mumbai, Ahmedabad, Delhi, Pune, Chennai, bangalore",
   "sections": [
     {
+      "heading": "Applicable Standards:",
+      "paragraphs": [],
+      "bullets": [
+        "ASTM E1509"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Essential Tests:",
       "paragraphs": [],
       "bullets": [
@@ -44,8 +53,10 @@
       "images": []
     },
     {
-      "heading": "Table A",
-      "paragraphs": [],
+      "heading": "Some Important Test Results are shown in tabular form",
+      "paragraphs": [
+        "Table A"
+      ],
       "bullets": [],
       "tables": [
         {
@@ -332,5 +343,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2016-12-01T07:11:01+00:00",
-  "dateModified": "2020-11-24T06:59:00+00:00"
+  "dateModified": "2020-11-24T06:59:00+00:00",
+  "heroAlt": "Fan heater fitted with thermocouples during a temperature-rise test",
+  "ogImage": "/og/room-heater-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

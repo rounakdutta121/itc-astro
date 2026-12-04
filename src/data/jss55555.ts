@@ -117,7 +117,8 @@ export const jss55555Page = {
     },
     {
       q: 'What kind of tests are included in the JSS 55555 tests?',
-      a: 'Tests like bump test, drop test and various other tests including the thermal chamber, climate chamber, humidity chamber etc. are present to provide varied scope of environmental testing.',
+      // second sentence: answer to "Which tests are covered under JSS 55555?" from the live page (merged – same question)
+      a: 'Tests like bump test, drop test and various other tests including the thermal chamber, climate chamber, humidity chamber etc. are present to provide varied scope of environmental testing. JSS 55555 contains methods addressing environmental stresses such as temperature, humidity, vibration, shock, corrosion, dust, rain, drop, toppling and solar radiation. The exact applicable tests depend on the equipment classification and governing specification.',
     },
     {
       q: 'I am a commercial business which deals with electronic items, can I get JSS 55555 testing done?',
@@ -135,6 +136,43 @@ export const jss55555Page = {
       q: 'What if my equipment does not pass the tests?',
       a: 'In such cases, our team of experts provide post-test support with proper explanation of the test report, error percentage and other parameters with fields of improvement and betterment approach.',
     },
+    // FAQs from the live itcindia.org page (migration audit 3 Dec, SPECIAL rows)
+    {
+      q: 'What is JSS 55555 testing?',
+      a: 'JSS 55555 testing evaluates electrical and electronic equipment against environmental and mechanical stresses defined by the applicable Joint Services Specification and equipment requirement.',
+    },
+    {
+      q: 'Does every product need all JSS 55555 tests?',
+      a: 'No. The testing programme should be tailored according to the product classification, intended service environment and procurement requirement. Only the applicable methods, severities and test sequence should be selected.',
+    },
+    {
+      q: 'What information is required for a JSS 55555 testing quotation?',
+      a: 'Provide the product details, dimensions and weight, applicable JSS 55555 revision, test number or clause, severity, duration, mounting or fixture details, equipment operating condition and acceptance criteria.',
+    },
+    {
+      q: 'Can JSS 55555 testing be combined with other environmental standards?',
+      a: 'A project may separately invoke JSS 55555 together with standards such as IEC 60068, MIL-STD-810H or additional EMC requirements. Each requirement should be reviewed independently so that the correct test methods, severities and acceptance criteria are applied.',
+    },
+  ],
+  // "JSS 55555 Testing Process at ITC India" section from the live page (migration audit 3 Dec, SPECIAL rows)
+  processTitle: 'JSS 55555 Testing Process at ITC India',
+  processSteps: [
+    'The first step is a technical review of the customer requirement. Manufacturers should provide the product description, dimensions and weight, applicable JSS 55555 revision, required test numbers or clauses, equipment classification, operating condition during testing, mounting details, required test sequence and acceptance criteria.',
+    'Based on the requirement, the laboratory team can review whether the requested test can be performed using the available facility and whether any special fixture, monitoring arrangement or functional check is required.',
+    'Testing is then conducted according to the agreed method and test conditions, with relevant observations and results documented in the test report.',
+  ],
+  // Internal link lines from the live page: [text before, link text, href, text after]
+  processLinks: [
+    ['For corrosion-related requirements, see our ', 'Salt Spray Testing Laboratory', '/salt-spray-testing/', '.'],
+    ['Where enclosure protection is separately specified using an IP rating, see our ', 'IEC 60529 IP Testing Laboratory', '/ip-testing-laboratory-india/', '.'],
+  ],
+  introLinks: [
+    ['For broader climatic and environmental capabilities, see ITC India’s ', 'Environmental Testing Laboratory', '/environmental-testing-services/', ' services.'],
+  ],
+  typesLinks: [
+    ['For dedicated dynamic evaluation, visit ITC India’s ', 'Vibration Testing Laboratory', '/vibration-testing/', '.'],
+    ['Products requiring IEC-based climatic and mechanical methods can also be evaluated through our ', 'IEC 60068 Environmental Testing', '/iec-60068-environmental-conditioning/', ' capabilities.'],
+    ['Where a procurement specification separately invokes U.S. military environmental requirements, see our ', 'MIL-STD-810H Vibration & Shock Testing', '/mil-std-810h-vibration-shock-testing/', ' services.'],
   ],
   whatsappHref: `https://wa.me/${company.whatsapp}`,
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/infrared-heater-testing.webp",
-  "heroPortrait": "/images/page-heroes/infrared-heater-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/infrared-heater-testing.webp",
   "generatedIntro": "/images/page-sections/infrared-heater-testing-s1.webp",
   "generatedMid": "/images/page-sections/infrared-heater-testing-s2.webp",
   "generatedSections": [
@@ -55,13 +55,13 @@
   "images": [
     {
       "src": "/images/migrated/infrared-heater-testing/30e100f182dd.webp",
-      "alt": ""
+      "alt": "Infrared heater with glowing heating elements and chrome reflector for infrared heater testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/infrared-heater-testing/30e100f182dd.webp",
-      "alt": ""
+      "alt": "Infrared heater with glowing heating elements and chrome reflector for infrared heater testing"
     }
   ],
   "relatedLinks": [
@@ -170,5 +170,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-01-16T10:01:14+00:00",
-  "dateModified": "2023-01-16T10:05:54+00:00"
+  "dateModified": "2023-01-16T10:05:54+00:00",
+  "heroAlt": "Infrared panel heater with thermocouples during a temperature-rise test",
+  "ogImage": "/og/infrared-heater-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

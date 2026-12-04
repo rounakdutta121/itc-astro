@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/drone-information-security-testing.webp",
-  "heroPortrait": "/images/page-heroes/drone-information-security-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/drone-information-security-testing.webp",
   "generatedIntro": "/images/page-sections/drone-information-security-testing-s1.webp",
   "generatedMid": "/images/page-sections/drone-information-security-testing-s2.webp",
   "generatedSections": [
@@ -29,7 +29,8 @@
         "https://www.itcindia.org/services/drone-security-testing The Complete Client Guide",
         "According to the official Indian government white-paper on UAS cybersecurity, drone systems are a convergence of multiple technologies — aeronautics, wireless communications, sensing and software — which creates many attack surfaces. https://www.cert-in.org.in",
         "In short: if your drone gets compromised, consequences include data theft (video/telemetry), hijacked control (take-over or “fly-away”), GPS spoofing, jamming, sensor manipulation, firmware tampering, supply-chain backdoors and more.",
-        "For clients who deploy drones in business-critical or regulated environments, skipping security testing is risky. That is why a dedicated drone information-security testing programme is no longer optional — it’s essential. This client guide lays out what to ask, how we run the tests, what you’ll receive and the business case for investment."
+        "For clients who deploy drones in business-critical or regulated environments, skipping security testing is risky. That is why a dedicated drone information-security testing programme is no longer optional — it’s essential. This client guide lays out what to ask, how we run the tests, what you’ll receive and the business case for investment.",
+        "Understanding the Drone Cybersecurity Landscape"
       ],
       "bullets": [],
       "tables": [],
@@ -102,7 +103,9 @@
     },
     {
       "heading": "Stage 4: Field and Compliance Testing",
-      "paragraphs": [],
+      "paragraphs": [
+        "3. Key Decision Points for Clients"
+      ],
       "bullets": [
         "Finally, we deploy the drone in its real operational context (or an approximation), test its integration with your systems (GCS, cloud backend, mobile apps, APIs), check logging, monitoring, incident-response readiness, supply-chain traces, firmware integrity in situ. If required we assess compliance with applicable standards/regulation (for example, categories of operations under local civil-aviation rules, secure boot, remote ID, etc).",
         "This end-to-end view shows you how the drone behaves in live usage and whether your risk posture is acceptable."
@@ -134,7 +137,10 @@
         "Use it for competitive advantage. Having “cyber-assured drone operations” is a strong differentiator for enterprise, public-sector, regulated environments."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "3.5. “What tools are used?”"
+      ]
     },
     {
       "heading": "4. Integrating Fault Detection and Runtime Verification",
@@ -171,7 +177,10 @@
     },
     {
       "heading": "6. Deliverables and Outcomes",
-      "paragraphs": [],
+      "paragraphs": [
+        "7. The Business Case for Drone Security Testing:",
+        "Why should you invest in drone cybersecurity testing?"
+      ],
       "bullets": [
         "Executive Summary: A high-level non-technical overview of findings, risk rating, business impact, recommended actions — suitable for C-suite, board, auditors.",
         "Vulnerability Map: A visual/structured map of all identified vulnerabilities by category (software/firmware/hardware/communications), severity, exploitability, remediation priority.",
@@ -201,7 +210,8 @@
       "heading": "7.1 Drone Testing with DJI Tello",
       "paragraphs": [],
       "bullets": [
-        "As a simple illustrative example: The DJI Tello is a hobbyist drone often used for training, inspection, educational tasks. Even such “entry-level” platforms deserve security review — for example: WiFi telemetry may be open, mobile-app credentials weak, firmware updates insufficiently verified. A brief SIL test on the Tello might reveal mobile-app API vulnerabilities or telemetry traffic in plain text; a HIL test could attempt GPS spoofing or take-over of video feed. If you scale from a hobbyist model to enterprise-grade UAVs (dual-GNSS RTK, payloads, BVLOS operations), the risks and value of testing grow considerably."
+        "As a simple illustrative example: The DJI Tello is a hobbyist drone often used for training, inspection, educational tasks. Even such “entry-level” platforms deserve security review — for example: WiFi telemetry may be open, mobile-app credentials weak, firmware updates insufficiently verified. A brief SIL test on the Tello might reveal mobile-app API vulnerabilities or telemetry traffic in plain text; a HIL test could attempt GPS spoofing or take-over of video feed. If you scale from a hobbyist model to enterprise-grade UAVs (dual-GNSS RTK, payloads, BVLOS operations), the risks and value of testing grow considerably.",
+        "8. Future of Drone Security Testing:"
       ],
       "tables": [],
       "images": []
@@ -221,7 +231,10 @@
         "Integration with IoT / smart-cities / digital-twins: As drones become part of broader digital ecosystems, their cyber-risk becomes intertwined with the urban/industrial infrastructure."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "9. FAQs"
+      ]
     },
     {
       "heading": "Q1. How long does a drone security test take?",
@@ -284,7 +297,7 @@
   "images": [
     {
       "src": "/images/migrated/drone-information-security-testing/5c61dcc4ef64.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Secure Your Drone banner with drone and remote controller illustration for drone information security"
     },
     {
       "src": "/images/migrated/drone-information-security-testing/67ca434749eb.jpg",
@@ -302,7 +315,7 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/drone-information-security-testing/5c61dcc4ef64.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Secure Your Drone banner with drone and remote controller illustration for drone information security"
     },
     {
       "src": "/images/migrated/drone-information-security-testing/67ca434749eb.jpg",
@@ -424,5 +437,8 @@
   "wpType": "page",
   "datePublished": "2025-11-18T06:11:07+00:00",
   "dateModified": "2025-11-18T06:11:09+00:00",
-  "ogImage": "/wp-content/uploads/2025/11/Picture1.jpg"
+  "ogImage": "/og/drone-information-security-testing.jpg",
+  "heroAlt": "Drone connected by cable to a closed laptop on a test bench",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/cable-tray-safe-working-load-test-swl.webp",
-  "heroPortrait": "/images/page-heroes/cable-tray-safe-working-load-test-swl-portrait.webp",
+  "heroPortrait": "/images/page-heroes/cable-tray-safe-working-load-test-swl.webp",
   "generatedIntro": "/images/page-sections/cable-tray-safe-working-load-test-swl-s1.webp",
   "generatedMid": "/images/page-sections/cable-tray-safe-working-load-test-swl-s2.webp",
   "generatedSections": [
@@ -85,5 +85,6 @@
   "wpType": "post",
   "datePublished": "2018-01-30T06:20:30+00:00",
   "dateModified": "2018-01-31T09:57:58+00:00",
-  "ogImage": "/wp-content/uploads/2018/01/Cable-tray-Safe-Working-Load-Test-SWL-300x188.webp"
+  "ogImage": "/wp-content/uploads/2018/01/Cable-tray-Safe-Working-Load-Test-SWL-300x188.webp",
+  "heroAlt": "Cable tray safe working load test"
 }

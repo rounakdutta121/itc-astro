@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-10218-robotics-safety-testing.webp",
-  "heroPortrait": "/images/page-heroes/iso-10218-robotics-safety-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-10218-robotics-safety-testing.webp",
   "generatedIntro": "/images/page-sections/iso-10218-robotics-safety-testing-s1.webp",
   "generatedMid": "/images/page-sections/iso-10218-robotics-safety-testing-s2.webp",
   "generatedSections": [
@@ -333,5 +333,6 @@
   "wpType": "page",
   "datePublished": "2026-05-20T13:59:22+00:00",
   "dateModified": "2026-10-14T05:42:18+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/ISO-10218-Robotics-Safety-Testing-1024x577.webp"
+  "ogImage": "/wp-content/uploads/2026/10/ISO-10218-Robotics-Safety-Testing-1024x577.webp",
+  "heroAlt": "Industrial robot safety test cell – ISO 10218 Safety Testing for Industrial Robots & Robot Cells"
 }

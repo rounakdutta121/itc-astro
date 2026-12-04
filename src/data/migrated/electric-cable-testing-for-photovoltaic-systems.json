@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electric-cable-testing-for-photovoltaic-systems.webp",
-  "heroPortrait": "/images/page-heroes/electric-cable-testing-for-photovoltaic-systems-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electric-cable-testing-for-photovoltaic-systems.webp",
   "generatedIntro": "/images/page-sections/electric-cable-testing-for-photovoltaic-systems-s1.webp",
   "generatedMid": "/images/page-sections/electric-cable-testing-for-photovoltaic-systems-s2.webp",
   "generatedSections": [
@@ -42,8 +42,10 @@
       "images": []
     },
     {
-      "heading": "DC Solar Cable Types",
-      "paragraphs": [],
+      "heading": "Type of Electric cables for photovoltaic systems",
+      "paragraphs": [
+        "DC Solar Cable Types"
+      ],
       "bullets": [
         "Module cables",
         "String cables",
@@ -118,10 +120,6 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/db3efaa3310f.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
       "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/a371362c65db.jpg",
       "alt": ""
     },
@@ -131,10 +129,6 @@
     }
   ],
   "scrapedImages": [
-    {
-      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/db3efaa3310f.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
     {
       "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/a371362c65db.jpg",
       "alt": ""
@@ -251,5 +245,8 @@
   "wpType": "page",
   "datePublished": "2021-10-21T08:52:02+00:00",
   "dateModified": "2021-10-21T08:52:04+00:00",
-  "ogImage": "/wp-content/uploads/2021/10/electric-cable-testing.jpg"
+  "ogImage": "/og/electric-cable-testing-for-photovoltaic-systems.jpg",
+  "heroAlt": "Photovoltaic cable and tester on a bench with a solar panel",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/what-is-nema-certification.webp",
-  "heroPortrait": "/images/page-heroes/what-is-nema-certification-portrait.webp",
+  "heroPortrait": "/images/page-heroes/what-is-nema-certification.webp",
   "generatedIntro": "/images/page-sections/what-is-nema-certification-s1.webp",
   "generatedMid": "/images/page-sections/what-is-nema-certification-s2.webp",
   "generatedSections": [
@@ -279,5 +279,6 @@
   "wpType": "post",
   "datePublished": "2019-04-25T05:46:18+00:00",
   "dateModified": "2019-05-24T08:43:47+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/Type-1.webp"
+  "ogImage": "/wp-content/uploads/2019/04/Type-1.webp",
+  "heroAlt": "Enclosure test for NEMA rating – What is NEMA Certification?"
 }

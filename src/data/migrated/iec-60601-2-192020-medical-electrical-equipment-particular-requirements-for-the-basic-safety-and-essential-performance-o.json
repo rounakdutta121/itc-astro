@@ -138,13 +138,13 @@
   "images": [
     {
       "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/80f6405254cf.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Newborn with monitoring sensors inside an infant incubator, equipment covered by IEC 60601-2-19:2020"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/80f6405254cf.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Newborn with monitoring sensors inside an infant incubator, equipment covered by IEC 60601-2-19:2020"
     }
   ],
   "relatedLinks": [
@@ -254,5 +254,6 @@
   "wpType": "page",
   "datePublished": "2023-01-16T07:10:26+00:00",
   "dateModified": "2023-01-16T07:10:27+00:00",
-  "ogImage": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-1024x683.jpg"
+  "ogImage": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-1024x683.jpg",
+  "heroAlt": "Infant incubator under electrical safety test"
 }

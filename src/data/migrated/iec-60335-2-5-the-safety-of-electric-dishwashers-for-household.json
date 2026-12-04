@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household.webp",
   "generatedIntro": "/images/page-sections/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household-s2.webp",
   "generatedSections": [
@@ -93,11 +93,11 @@
   "images": [
     {
       "src": "/images/migrated/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/cf720a8121c2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Loaded household dishwasher with plates and bowls, tested for safety to IEC 60335-2-5"
     },
     {
       "src": "/images/migrated/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/6e9439ca236b.jpg",
-      "alt": "IEC 60335-2-5 the safety of electric dishwashers for household"
+      "alt": "Open built-in household dishwasher with empty racks pulled out"
     },
     {
       "src": "/images/migrated/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/33c1c8db1e60.jpg",
@@ -107,11 +107,11 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/cf720a8121c2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Loaded household dishwasher with plates and bowls, tested for safety to IEC 60335-2-5"
     },
     {
       "src": "/images/migrated/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/6e9439ca236b.jpg",
-      "alt": "IEC 60335-2-5 the safety of electric dishwashers for household"
+      "alt": "Open built-in household dishwasher with empty racks pulled out"
     },
     {
       "src": "/images/migrated/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/33c1c8db1e60.jpg",
@@ -225,5 +225,8 @@
   "wpType": "page",
   "datePublished": "2023-07-28T09:56:57+00:00",
   "dateModified": "2023-07-28T09:57:03+00:00",
-  "ogImage": "/wp-content/uploads/2023/07/rhere0cr8kk-1024x683.jpg"
+  "ogImage": "/og/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household.jpg",
+  "heroAlt": "Dishwasher with the door open and a thermocouple during a safety test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

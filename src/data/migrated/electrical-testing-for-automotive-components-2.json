@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electrical-testing-for-automotive-components-2.webp",
-  "heroPortrait": "/images/page-heroes/electrical-testing-for-automotive-components-2-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electrical-testing-for-automotive-components-2.webp",
   "generatedIntro": "/images/page-sections/electrical-testing-for-automotive-components-2-s1.webp",
   "generatedMid": "/images/page-sections/electrical-testing-for-automotive-components-2-s2.webp",
   "generatedSections": [
@@ -37,8 +37,10 @@
       "images": []
     },
     {
-      "heading": "Environmental Testing (Hot/Cold/Humidity/Thermal Shock)",
-      "paragraphs": [],
+      "heading": "Major Technical Capabilities in automotive testing:",
+      "paragraphs": [
+        "Environmental Testing (Hot/Cold/Humidity/Thermal Shock)"
+      ],
       "bullets": [
         "Electrical & Electronics safety Testing"
       ],
@@ -49,7 +51,20 @@
       "heading": "Vibration Testing",
       "paragraphs": [],
       "bullets": [
-        "Special purpose testing as per costumer specification or requirements"
+        "Special purpose testing as per costumer specification or requirements",
+        "Corrosive Resistance Test",
+        "Battery Testing & Validations",
+        "Load Testing",
+        "Radiated RF Emissions Test",
+        "Conducted RF Emissions Test",
+        "Harmonics Emission and Voltage Fluctuation Test",
+        "Magnetic Field Emissions Test",
+        "Electrostatic Discharge (ESD) Test",
+        "Radiated RF Immunity Test",
+        "Electrical Fast Transient (EFT)",
+        "Voltage Surge Immunity Test",
+        "Conducted RF Immunity Test",
+        "Magnetic Field Immunity Test"
       ],
       "tables": [],
       "images": []
@@ -205,5 +220,6 @@
   "wpType": "page",
   "datePublished": "2020-11-20T06:55:57+00:00",
   "dateModified": "2020-12-22T05:01:26+00:00",
-  "ogImage": "/wp-content/uploads/2020/04/automobile-parts-photograph.jpg"
+  "ogImage": "/wp-content/uploads/2020/04/automobile-parts-photograph.jpg",
+  "heroAlt": "Automotive electronics test – Electrical Testing for Automotive Components"
 }

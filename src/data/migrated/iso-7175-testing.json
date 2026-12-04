@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-7175-testing.webp",
-  "heroPortrait": "/images/page-heroes/iso-7175-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-7175-testing.webp",
   "generatedIntro": "/images/page-sections/iso-7175-testing-s1.webp",
   "generatedMid": "/images/page-sections/iso-7175-testing-s2.webp",
   "generatedSections": [
@@ -216,7 +216,10 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Test equipment"
+      ]
     },
     {
       "heading": "Measurements/ Testing",
@@ -269,5 +272,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2019-06-19T11:06:23+00:00",
-  "ogImage": "/wp-content/uploads/2019/06/ISO-7175-Testing.webp"
+  "ogImage": "/wp-content/uploads/2019/06/ISO-7175-Testing.webp",
+  "heroAlt": "Safety test of a baby cot – ISO 7175 Testing"
 }

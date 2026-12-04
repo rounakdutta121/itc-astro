@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/power-supply-equipment-testing.webp",
-  "heroPortrait": "/images/page-heroes/power-supply-equipment-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/power-supply-equipment-testing.webp",
   "generatedIntro": "/images/page-sections/power-supply-equipment-testing-s1.webp",
   "generatedMid": "/images/page-sections/power-supply-equipment-testing-s2.webp",
   "generatedSections": [
@@ -22,6 +22,13 @@
   "h1": "Power Supply Equipment Testing",
   "description": "Power supply equipment testing like charger testing, adaptor testing etc. are done under IEC 60950 standard. Major tests conducted under this.",
   "sections": [
+    {
+      "heading": "Power Supply Equipment Testing as Per IEC 60950-1:2013",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
     {
       "heading": "Scope of Standard:",
       "paragraphs": [
@@ -75,6 +82,13 @@
       "images": []
     },
     {
+      "heading": "Major Tests as per Standard IEC 60950-1:2013",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Earth Provision",
       "paragraphs": [],
       "bullets": [
@@ -115,10 +129,14 @@
       ],
       "bullets": [
         "components, parts, insulation and plastic materials from exceeding temperatures that may degrade electrical, mechanical, or other properties during normal use over the expected life of the equipment.",
-        "touchable parts from exceeding certain temperatures."
+        "touchable parts from exceeding certain temperatures.",
+        "Marking Test"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Sample Marking"
+      ]
     }
   ],
   "images": [
@@ -264,5 +282,6 @@
   "wpType": "page",
   "datePublished": "2021-12-06T06:08:10+00:00",
   "dateModified": "2021-12-06T08:02:43+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/charger.jpg"
+  "ogImage": "/wp-content/uploads/2021/12/charger.jpg",
+  "heroAlt": "Power supply safety test – Power Supply Equipment Testing"
 }

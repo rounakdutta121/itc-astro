@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/biodegradable-standard.webp",
-  "heroPortrait": "/images/page-heroes/biodegradable-standard-portrait.webp",
+  "heroPortrait": "/images/page-heroes/biodegradable-standard.webp",
   "generatedIntro": "/images/page-sections/biodegradable-standard-s1.webp",
   "generatedMid": "/images/page-sections/biodegradable-standard-s2.webp",
   "generatedSections": [
@@ -49,11 +49,15 @@
       "heading": "ASTM D 5338",
       "paragraphs": [
         "ASTM D 5338 is a standard test method for determining the aerobic biodegradation of plastic materials under controlled composting conditions. This test method can be used to assess the relative biodegradability of a plastic material in a specified composting environment.",
-        "The results of this test method can be used to compare the biodegradability of different plastic materials, or to evaluate the effect of various composting conditions on the biodegradation of a specific plastic material."
+        "The results of this test method can be used to compare the biodegradability of different plastic materials, or to evaluate the effect of various composting conditions on the biodegradation of a specific plastic material.",
+        "Plastic waste"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Plastic waste"
+      ]
     },
     {
       "heading": "ASTM D 6400",
@@ -113,37 +117,37 @@
   "images": [
     {
       "src": "/images/migrated/biodegradable-standard/c55ed9fc18ff.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Beige bamboo jar with lid next to a twine-tied cotton pad, a product tested against a biodegradable standard"
     },
     {
       "src": "/images/migrated/biodegradable-standard/89ff45722b1c.webp",
-      "alt": "beige bamboo jar with lid"
+      "alt": "Bamboo jars with lids and cotton pads as examples of biodegradable products"
     },
     {
       "src": "/images/migrated/biodegradable-standard/28e8b27ff93b.webp",
-      "alt": "clear plastic water bottles"
+      "alt": "Discarded plastic bottles and litter showing waste that biodegradable standards aim to reduce"
     },
     {
       "src": "/images/migrated/biodegradable-standard/9fd4b5820c3e.webp",
-      "alt": "Biodegradable Testing"
+      "alt": "Rows of disposable wooden spoons, a biodegradable alternative to plastic cutlery"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/biodegradable-standard/c55ed9fc18ff.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Beige bamboo jar with lid next to a twine-tied cotton pad, a product tested against a biodegradable standard"
     },
     {
       "src": "/images/migrated/biodegradable-standard/89ff45722b1c.webp",
-      "alt": "beige bamboo jar with lid"
+      "alt": "Bamboo jars with lids and cotton pads as examples of biodegradable products"
     },
     {
       "src": "/images/migrated/biodegradable-standard/28e8b27ff93b.webp",
-      "alt": "clear plastic water bottles"
+      "alt": "Discarded plastic bottles and litter showing waste that biodegradable standards aim to reduce"
     },
     {
       "src": "/images/migrated/biodegradable-standard/9fd4b5820c3e.webp",
-      "alt": "Biodegradable Testing"
+      "alt": "Rows of disposable wooden spoons, a biodegradable alternative to plastic cutlery"
     }
   ],
   "relatedLinks": [
@@ -253,5 +257,6 @@
   "wpType": "page",
   "datePublished": "2022-12-14T08:46:51+00:00",
   "dateModified": "2024-06-07T09:23:01+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/9lpval4mwsg-1024x1024.jpg"
+  "ogImage": "/wp-content/uploads/2022/12/9lpval4mwsg-1024x1024.jpg",
+  "heroAlt": "Biodegradability test reactors – Biodegradable Standard"
 }

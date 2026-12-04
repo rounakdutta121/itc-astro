@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61010-2-101-testing-services.webp",
-  "heroPortrait": "/images/page-heroes/iec-61010-2-101-testing-services-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61010-2-101-testing-services.webp",
   "generatedIntro": "/images/page-sections/iec-61010-2-101-testing-services-s1.webp",
   "generatedMid": "/images/page-sections/iec-61010-2-101-testing-services-s2.webp",
   "generatedSections": [
@@ -340,5 +340,6 @@
   "wpType": "page",
   "datePublished": "2026-07-09T09:50:21+00:00",
   "dateModified": "2026-10-14T04:24:34+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-2-101-IVD-Testing-Guide-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-2-101-IVD-Testing-Guide-1024x578.webp",
+  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-101 Testing for In Vitro Diagnostic (IVD) Equipment"
 }

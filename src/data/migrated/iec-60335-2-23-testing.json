@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-2-23-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-2-23-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-2-23-testing.webp",
   "generatedIntro": "/images/page-sections/iec-60335-2-23-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-2-23-testing-s2.webp",
   "generatedSections": [
@@ -295,5 +295,6 @@
   "wpType": "page",
   "datePublished": "2026-06-03T07:32:43+00:00",
   "dateModified": "2026-10-14T08:27:33+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Hair-Care-Appliance-Safety-Testing-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/Hair-Care-Appliance-Safety-Testing-1024x578.webp",
+  "heroAlt": "Personal care appliance safety test – IEC 60335-2-23 Hair Care Appliance Testing India"
 }

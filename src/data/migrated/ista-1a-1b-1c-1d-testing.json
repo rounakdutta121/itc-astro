@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ista-1a-1b-1c-1d-testing.webp",
-  "heroPortrait": "/images/page-heroes/ista-1a-1b-1c-1d-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ista-1a-1b-1c-1d-testing.webp",
   "generatedIntro": "/images/page-sections/ista-1a-1b-1c-1d-testing-s1.webp",
   "generatedMid": "/images/page-sections/ista-1a-1b-1c-1d-testing-s2.webp",
   "generatedSections": [
@@ -57,7 +57,7 @@
     },
     {
       "src": "/images/migrated/ista-1a-1b-1c-1d-testing/6a4c6132dac1.jpg",
-      "alt": "ISTA 1A/ 1B/ 1C/ 1D TESTING"
+      "alt": "Robot arm with suction gripper lifting a cardboard box on a packing line, illustrating ISTA package handling"
     }
   ],
   "scrapedImages": [
@@ -67,7 +67,7 @@
     },
     {
       "src": "/images/migrated/ista-1a-1b-1c-1d-testing/6a4c6132dac1.jpg",
-      "alt": "ISTA 1A/ 1B/ 1C/ 1D TESTING"
+      "alt": "Robot arm with suction gripper lifting a cardboard box on a packing line, illustrating ISTA package handling"
     }
   ],
   "relatedLinks": [
@@ -177,5 +177,8 @@
   "wpType": "page",
   "datePublished": "2023-08-08T10:45:16+00:00",
   "dateModified": "2023-08-08T10:45:22+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/steptodown.com708908-1-1024x1024.jpg"
+  "ogImage": "/og/ista-1a-1b-1c-1d-testing.jpg",
+  "heroAlt": "Plain carton on a drop tester platen",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

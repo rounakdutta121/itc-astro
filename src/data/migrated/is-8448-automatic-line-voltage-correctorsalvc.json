@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/is-8448-automatic-line-voltage-correctorsalvc.webp",
-  "heroPortrait": "/images/page-heroes/is-8448-automatic-line-voltage-correctorsalvc-portrait.webp",
+  "heroPortrait": "/images/page-heroes/is-8448-automatic-line-voltage-correctorsalvc.webp",
   "generatedIntro": "/images/page-sections/is-8448-automatic-line-voltage-correctorsalvc-s1.webp",
   "generatedMid": "/images/page-sections/is-8448-automatic-line-voltage-correctorsalvc-s2.webp",
   "generatedSections": [
@@ -59,7 +59,13 @@
         "UL 845: Automatic line voltage correctors"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "– improved power quality",
+        "– reduced electricity bills",
+        "– reduced maintenance costs",
+        "– improved safety"
+      ]
     },
     {
       "heading": "Applicability",
@@ -190,5 +196,8 @@
   "wpType": "page",
   "datePublished": "2022-10-22T05:56:35+00:00",
   "dateModified": "2022-10-22T05:56:36+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture1.webp"
+  "ogImage": "/og/is-8448-automatic-line-voltage-correctorsalvc.jpg",
+  "heroAlt": "Automatic voltage corrector cabinet with power cables during a performance test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

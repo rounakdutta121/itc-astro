@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/bs-en-1838-2013-emergency-lighting.webp",
-  "heroPortrait": "/images/page-heroes/bs-en-1838-2013-emergency-lighting-portrait.webp",
+  "heroPortrait": "/images/page-heroes/bs-en-1838-2013-emergency-lighting.webp",
   "generatedIntro": "/images/page-sections/bs-en-1838-2013-emergency-lighting-s1.webp",
   "generatedMid": "/images/page-sections/bs-en-1838-2013-emergency-lighting-s2.webp",
   "generatedSections": [
@@ -258,5 +258,6 @@
   "dateModified": "2018-10-23T09:34:43+00:00",
   "ogImage": "/wp-content/uploads/2018/10/BS-EN-1838-2013.jpg",
   "ogImageWidth": 572,
-  "ogImageHeight": 342
+  "ogImageHeight": 342,
+  "heroAlt": "Photometric test of an LED luminaire – BS EN 1838:2013 Emergency Lighting"
 }

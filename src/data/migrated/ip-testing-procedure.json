@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip-testing-procedure.webp",
-  "heroPortrait": "/images/page-heroes/ip-testing-procedure-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip-testing-procedure.webp",
   "generatedIntro": "/images/page-sections/ip-testing-procedure-s1.webp",
   "generatedMid": "/images/page-sections/ip-testing-procedure-s2.webp",
   "generatedSections": [
@@ -445,7 +445,8 @@
   "wpType": "page",
   "datePublished": "2016-08-23T06:48:46+00:00",
   "dateModified": "2020-11-23T07:25:54+00:00",
-  "ogImage": "/wp-content/uploads/2016/08/IP-Testing.jpg",
-  "ogImageWidth": 1280,
-  "ogImageHeight": 720
+  "ogImage": "/og/ip-testing-procedure.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "heroAlt": "IP ingress protection test chamber – IP Testing Procedure"
 }

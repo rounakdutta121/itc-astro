@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/led-ot-light-testing.webp",
-  "heroPortrait": "/images/page-heroes/led-ot-light-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/led-ot-light-testing.webp",
   "generatedIntro": "/images/page-sections/led-ot-light-testing-s1.webp",
   "generatedMid": "/images/page-sections/led-ot-light-testing-s2.webp",
   "generatedSections": [
@@ -175,5 +175,6 @@
   "contentImportedAt": "2026-11-29T05:46:59.415Z",
   "wpType": "page",
   "datePublished": "2016-11-05T06:36:48+00:00",
-  "dateModified": "2020-11-23T07:37:58+00:00"
+  "dateModified": "2020-11-23T07:37:58+00:00",
+  "heroAlt": "Photometric test of an LED luminaire – LED OT Light Testing"
 }

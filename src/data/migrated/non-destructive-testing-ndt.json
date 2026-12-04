@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/non-destructive-testing-ndt.webp",
-  "heroPortrait": "/images/page-heroes/non-destructive-testing-ndt-portrait.webp",
+  "heroPortrait": "/images/page-heroes/non-destructive-testing-ndt.webp",
   "generatedIntro": "/images/page-sections/non-destructive-testing-ndt-s1.webp",
   "generatedMid": "/images/page-sections/non-destructive-testing-ndt-s2.webp",
   "generatedSections": [
@@ -59,14 +59,35 @@
       "images": []
     },
     {
+      "heading": "Worldwide NDT standards & codes:",
+      "paragraphs": [],
+      "bullets": [
+        "API (American Petroleum Institute)",
+        "ASME (American Society for Mechanical Engineers)",
+        "ASTM (American Society for Testing and Materials)",
+        "ASNT (American Society For Nondestructive Testing)",
+        "COFREND (French Committee for Non-destructive Testing Studies)",
+        "CSA Group (Canadian Standards Association)",
+        "CGSB (Canadian General Standards Board"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Major Industries for Non-Destructive Testing",
       "paragraphs": [
         "Depending on how broadly you define NDT you could say that it’s used in almost every industry in the world, since visual inspections (whether formalized or casual) take place in almost every workplace in some form or other.",
-        "That being said, there are specific industries that require NDT and have formalized processes for its use, as codified by those organizations we listed above like API and ASME."
+        "That being said, there are specific industries that require NDT and have formalized processes for its use, as codified by those organizations we listed above like API and ASME.",
+        "These industries include:"
       ],
-      "bullets": [],
+      "bullets": [
+        "Oil & Gas"
+      ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "These industries include:"
+      ]
     },
     {
       "heading": "Power Generation",
@@ -90,7 +111,8 @@
         "Less Downtime.",
         "Accident Prevention.",
         "Identify Areas of Concern Before Failure.",
-        "Comprehensive Testing."
+        "Comprehensive Testing.",
+        "Increased Product Reliability"
       ],
       "tables": [],
       "images": []
@@ -234,5 +256,6 @@
   "wpType": "page",
   "datePublished": "2021-12-06T04:32:27+00:00",
   "dateModified": "2021-12-06T04:32:28+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/NDT.jpg"
+  "ogImage": "/wp-content/uploads/2021/12/NDT.jpg",
+  "heroAlt": "Mechanical and NDT testing – Non-Destructive Testing (NDT)"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/mil-std-810-g-test-method-505-5-solar-radiation-sunshine.webp",
-  "heroPortrait": "/images/page-heroes/mil-std-810-g-test-method-505-5-solar-radiation-sunshine-portrait.webp",
+  "heroPortrait": "/images/page-heroes/mil-std-810-g-test-method-505-5-solar-radiation-sunshine.webp",
   "generatedIntro": "/images/page-sections/mil-std-810-g-test-method-505-5-solar-radiation-sunshine-s1.webp",
   "generatedMid": "/images/page-sections/mil-std-810-g-test-method-505-5-solar-radiation-sunshine-s2.webp",
   "generatedSections": [
@@ -65,7 +65,7 @@
       "images": []
     },
     {
-      "heading": "Procedure I – Cycling",
+      "heading": "TEST PROCESS: Procedure I – Cycling",
       "paragraphs": [
         "Step 1. Adjust the chamber air temperature to the minimum value of the temperature cycle at which radiation is non existent.",
         "Step 2. Expose the test item to continuous 24-hour cycles of controlled simulated solar radiation and dry-bulb temperature as indicated on Figure 505.5-1 or as identified in the requirements document, measuring and recording test item temperatures throughout the exposure period. For convenience, and if the test facility is unable to perform the continuous curve of Figure 505.5-1, to approximate the curve increase and decrease the solar radiation intensity in a minimum of eight levels (see Annex C, Figures 505.5C-5 and C-6 for the stepped levels) for each side of the cycle, provided the total energy of the cycle as well as the spectral power distribution (above 1000 w/m2 – see Table 505.5-I and Annex B, paragraph 1.4) is maintained. Perform the longer of the following number of cycles, and record the results:",
@@ -80,7 +80,10 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Three continuous cycles, or"
+      ]
     },
     {
       "heading": "Procedure II – Steady State",
@@ -236,5 +239,6 @@
   "wpType": "page",
   "datePublished": "2021-12-14T07:00:58+00:00",
   "dateModified": "2022-07-02T11:43:43+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/solar-radiation-testing.jpg"
+  "ogImage": "/wp-content/uploads/2021/12/solar-radiation-testing.jpg",
+  "heroAlt": "Electrodynamic vibration shaker test – MIL-STD-810 Solar Radiation Testing"
 }

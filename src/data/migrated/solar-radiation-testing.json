@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/solar-radiation-testing.webp",
-  "heroPortrait": "/images/page-heroes/solar-radiation-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/solar-radiation-testing.webp",
   "generatedIntro": "/images/page-sections/solar-radiation-testing-s1.webp",
   "generatedMid": "/images/page-sections/solar-radiation-testing-s2.webp",
   "generatedSections": [
@@ -159,13 +159,13 @@
   "images": [
     {
       "src": "/images/migrated/solar-radiation-testing/497be4957c46.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India solar radiation testing banner with a panel under simulated sunlight per MIL-STD-810H and IEC 60068"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/solar-radiation-testing/497be4957c46.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India solar radiation testing banner with a panel under simulated sunlight per MIL-STD-810H and IEC 60068"
     }
   ],
   "relatedLinks": [
@@ -275,5 +275,8 @@
   "wpType": "page",
   "datePublished": "2021-10-21T08:32:22+00:00",
   "dateModified": "2026-10-14T08:53:50+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Solar-Radiation-Testing-Lab-Banner-1024x576.webp"
+  "ogImage": "/og/solar-radiation-testing.jpg",
+  "heroAlt": "Solar simulator lamps shining on an outdoor electronics sample",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

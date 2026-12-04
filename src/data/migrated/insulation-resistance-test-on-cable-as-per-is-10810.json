@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/insulation-resistance-test-on-cable-as-per-is-10810.webp",
-  "heroPortrait": "/images/page-heroes/insulation-resistance-test-on-cable-as-per-is-10810-portrait.webp",
+  "heroPortrait": "/images/page-heroes/insulation-resistance-test-on-cable-as-per-is-10810.webp",
   "generatedIntro": "/images/page-sections/insulation-resistance-test-on-cable-as-per-is-10810-s1.webp",
   "generatedMid": "/images/page-sections/insulation-resistance-test-on-cable-as-per-is-10810-s2.webp",
   "generatedSections": [
@@ -57,7 +57,11 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Introduction of IS 10810 standard",
+        "Purpose of the standard"
+      ]
     }
   ],
   "images": [],
@@ -168,5 +172,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2022-10-13T06:27:56+00:00",
-  "dateModified": "2022-11-05T10:06:52+00:00"
+  "dateModified": "2022-11-05T10:06:52+00:00",
+  "heroAlt": "Insulation resistance test on a coiled power cable as per IS 10810",
+  "ogImage": "/og/insulation-resistance-test-on-cable-as-per-is-10810.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

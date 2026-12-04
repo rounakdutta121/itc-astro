@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/efficiency-test-method-iec-60034-2-1.webp",
-  "heroPortrait": "/images/page-heroes/efficiency-test-method-iec-60034-2-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/efficiency-test-method-iec-60034-2-1.webp",
   "generatedIntro": "/images/page-sections/efficiency-test-method-iec-60034-2-1-s1.webp",
   "generatedMid": "/images/page-sections/efficiency-test-method-iec-60034-2-1-s2.webp",
   "generatedSections": [
@@ -32,17 +32,24 @@
     {
       "heading": "Applicable to:",
       "paragraphs": [
-        "Rotating Electric Machine: IEC 60034 is introducing to establish methods of determining efficiencies from tests and also to specify methods of obtaining specific losses."
+        "Rotating Electric Machine: IEC 60034 is introducing to establish methods of determining efficiencies from tests and also to specify methods of obtaining specific losses.",
+        "C. Machine"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "C. Machine"
+      ]
     },
     {
       "heading": "C. Synchronous",
       "paragraphs": [],
       "bullets": [
-        "Induction Machine (All Size in scope IEC 60034)"
+        "Induction Machine (All Size in scope IEC 60034)",
+        "Rotary Converters",
+        "AC Commutator Motors",
+        "Single Phase Induction Motor"
       ],
       "tables": [],
       "images": []
@@ -151,5 +158,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2019-07-04T07:29:59+00:00",
-  "ogImage": "/wp-content/uploads/2019/07/Efficiency-Test-Method-IEC-60034-2-1.webp"
+  "ogImage": "/wp-content/uploads/2019/07/Efficiency-Test-Method-IEC-60034-2-1.webp",
+  "heroAlt": "Electric motor test on a dynamometer – Efficiency Test Method IEC 60034-2-1"
 }

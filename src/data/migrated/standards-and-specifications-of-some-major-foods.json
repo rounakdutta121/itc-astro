@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/standards-and-specifications-of-some-major-foods.webp",
-  "heroPortrait": "/images/page-heroes/standards-and-specifications-of-some-major-foods-portrait.webp",
+  "heroPortrait": "/images/page-heroes/standards-and-specifications-of-some-major-foods.webp",
   "generatedIntro": "/images/page-sections/standards-and-specifications-of-some-major-foods-s1.webp",
   "generatedMid": "/images/page-sections/standards-and-specifications-of-some-major-foods-s2.webp",
   "generatedSections": [
@@ -90,20 +90,12 @@
     {
       "src": "/images/migrated/standards-and-specifications-of-some-major-foods/36d515bb81c8.webp",
       "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/c1f3275687d4.webp",
-      "alt": ""
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/standards-and-specifications-of-some-major-foods/36d515bb81c8.webp",
       "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/c1f3275687d4.webp",
-      "alt": ""
     }
   ],
   "relatedLinks": [
@@ -213,5 +205,8 @@
   "wpType": "page",
   "datePublished": "2022-10-13T08:30:54+00:00",
   "dateModified": "2022-11-22T07:35:02+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/p15.webp"
+  "ogImage": "/og/standards-and-specifications-of-some-major-foods.jpg",
+  "heroAlt": "Oil, grain and powder samples beside an analytical balance",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

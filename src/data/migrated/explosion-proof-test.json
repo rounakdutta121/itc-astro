@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/explosion-proof-test.webp",
-  "heroPortrait": "/images/page-heroes/explosion-proof-test-portrait.webp",
+  "heroPortrait": "/images/page-heroes/explosion-proof-test.webp",
   "generatedIntro": "/images/page-sections/explosion-proof-test-s1.webp",
   "generatedMid": "/images/page-sections/explosion-proof-test-s2.webp",
   "generatedSections": [
@@ -207,5 +207,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2022-12-24T09:46:23+00:00",
-  "dateModified": "2024-06-22T06:53:30+00:00"
+  "dateModified": "2024-06-22T06:53:30+00:00",
+  "heroAlt": "Flameproof enclosure inside a pressure test cell seen through a viewing window",
+  "ogImage": "/og/explosion-proof-test.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

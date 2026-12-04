@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/cable-tray-testing-laboratory.webp",
-  "heroPortrait": "/images/page-heroes/cable-tray-testing-laboratory-portrait.webp",
+  "heroPortrait": "/images/page-heroes/cable-tray-testing-laboratory.webp",
   "generatedIntro": "/images/page-sections/cable-tray-testing-laboratory-s1.webp",
   "generatedMid": "/images/page-sections/cable-tray-testing-laboratory-s2.webp",
   "generatedSections": [
@@ -53,7 +53,9 @@
     },
     {
       "heading": "Material Classifications of Cable trays:",
-      "paragraphs": [],
+      "paragraphs": [
+        "Non-Metallic Cable Ladder"
+      ],
       "bullets": [
         "According to material",
         "Metallic system component",
@@ -232,11 +234,11 @@
     },
     {
       "src": "/images/migrated/cable-tray-testing-laboratory/e3f1e30e524d.webp",
-      "alt": ""
+      "alt": "Long cable ladder span on steel stands outside the lab during SWL load testing"
     },
     {
       "src": "/images/migrated/cable-tray-testing-laboratory/0d4c8784ff8f.webp",
-      "alt": ""
+      "alt": "Galvanized cable tray on steel supports set up for a safe working load test"
     }
   ],
   "scrapedImages": [
@@ -262,11 +264,11 @@
     },
     {
       "src": "/images/migrated/cable-tray-testing-laboratory/e3f1e30e524d.webp",
-      "alt": ""
+      "alt": "Long cable ladder span on steel stands outside the lab during SWL load testing"
     },
     {
       "src": "/images/migrated/cable-tray-testing-laboratory/0d4c8784ff8f.webp",
-      "alt": ""
+      "alt": "Galvanized cable tray on steel supports set up for a safe working load test"
     }
   ],
   "relatedLinks": [
@@ -376,7 +378,8 @@
   "wpType": "page",
   "datePublished": "2016-04-21T10:39:08+00:00",
   "dateModified": "2021-04-12T06:29:16+00:00",
-  "ogImage": "/wp-content/uploads/2016/04/Cable-Tray-Testing-laboratory.jpg",
-  "ogImageWidth": 948,
-  "ogImageHeight": 548
+  "ogImage": "/og/cable-tray-testing-laboratory.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "heroAlt": "Loaded cable tray on supports with a deflection gauge"
 }

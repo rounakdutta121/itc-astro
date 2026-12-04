@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/how-can-you-avoid-emc-failure.webp",
-  "heroPortrait": "/images/page-heroes/how-can-you-avoid-emc-failure-portrait.webp",
+  "heroPortrait": "/images/page-heroes/how-can-you-avoid-emc-failure.webp",
   "generatedIntro": "/images/page-sections/how-can-you-avoid-emc-failure-s1.webp",
   "generatedMid": "/images/page-sections/how-can-you-avoid-emc-failure-s2.webp",
   "generatedSections": [
@@ -63,5 +63,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2019-01-09T04:41:24+00:00",
-  "dateModified": "2019-05-29T04:51:31+00:00"
+  "dateModified": "2019-05-29T04:51:31+00:00",
+  "heroAlt": "EMC test chamber at ITC India – How can you avoid EMC Failure?"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60571-testing-services-india.webp",
-  "heroPortrait": "/images/page-heroes/iec-60571-testing-services-india-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60571-testing-services-india.webp",
   "generatedIntro": "/images/page-sections/iec-60571-testing-services-india-s1.webp",
   "generatedMid": "/images/page-sections/iec-60571-testing-services-india-s2.webp",
   "generatedSections": [
@@ -294,5 +294,8 @@
   "wpType": "page",
   "datePublished": "2026-05-01T05:40:48+00:00",
   "dateModified": "2026-10-14T08:52:05+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-60571-Railway-Testing-Solutions-1024x576.webp"
+  "ogImage": "/og/iec-60571-testing-services-india.jpg",
+  "heroAlt": "Railway electronics module mounted on a vibration shaker",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

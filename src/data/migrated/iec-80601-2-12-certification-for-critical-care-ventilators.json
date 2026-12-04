@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-80601-2-12-certification-for-critical-care-ventilators.webp",
-  "heroPortrait": "/images/page-heroes/iec-80601-2-12-certification-for-critical-care-ventilators-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-80601-2-12-certification-for-critical-care-ventilators.webp",
   "generatedIntro": "/images/page-sections/iec-80601-2-12-certification-for-critical-care-ventilators-s1.webp",
   "generatedMid": "/images/page-sections/iec-80601-2-12-certification-for-critical-care-ventilators-s2.webp",
   "generatedSections": [
@@ -314,5 +314,8 @@
   "wpType": "page",
   "datePublished": "2026-02-13T07:57:07+00:00",
   "dateModified": "2026-10-14T09:06:32+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Critical-Care-Ventilator-Testing-Banner-1024x578.webp"
+  "ogImage": "/og/iec-80601-2-12-certification-for-critical-care-ventilators.jpg",
+  "heroAlt": "Ventilator connected to a test lung on a laboratory bench",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

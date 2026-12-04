@@ -24,21 +24,23 @@ const heading = pack.h1
 const model = articleModel(pack)
 const prose = wordCount(pack.contentHtml) >= PROSE_MIN_WORDS ? pack.contentHtml! : null
 const lede = ledeFor(pack)
-const isContact = pack.path === '/contact-us/' || pack.path === '/contact-us'
 
 // Pages without their own hero art fall back to the generic lab banner
 const heroSrc = pack.hero || pack.heroPortrait || '/images/hero-lab.webp'
 const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-portrait.webp'
+const heroAlt = (pack.heroAlt || '').trim()
+// The contact page ends with the quote form (same as the deployed site) instead of the "Book a test" buttons
+const isContact = pack.path === '/contact-us/'
 ---
 
 <div class="migrated-page migrated-page--article">
   <section class="hero migrated-hero" id="top">
-    <div class="hero__media" aria-hidden="true">
+    <div class="hero__media" aria-hidden={heroAlt ? undefined : 'true'}>
       <div class="hero__slides">
         <div class="hero__slide is-active">
           <picture>
             {heroPortrait ? <source media="(max-width: 767px)" srcset={heroPortrait} width={1080} height={1920} /> : null}
-            <img src={heroSrc} alt="" width={1920} height={1080} fetchpriority="high" loading="eager" decoding="async" />
+            <img src={heroSrc} alt={heroAlt} width={1920} height={1080} fetchpriority="high" loading="eager" decoding="async" />
           </picture>
         </div>
       </div>
@@ -49,9 +51,13 @@ const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-p
       <h1 class="display hero__title migrated-hero__title">{heading}</h1>
       {lede ? <p class="hero__lede">{lede}</p> : null}
       <div class="hero__actions">
-        <a class="btn btn-solid" href={isContact ? '#contact-form' : '#page-content'}>
-          {isContact ? 'Send inquiry' : 'Read the guide'}
-        </a>
+        {
+          isContact ? (
+            <a class="btn btn-solid" href="#contact-form">Send inquiry</a>
+          ) : (
+            <a class="btn btn-solid" href="#page-content">Read the guide</a>
+          )
+        }
         <a class="btn btn-line hero__line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
       </div>
     </div>
@@ -64,11 +70,22 @@ const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-p
       <article class="migrated-article__main">
         <div class="migrated-dash-bar" aria-hidden="true">
           <span class="migrated-dash-bar__live"></span>
-          <span>Lab dossier</span>
-          <span class="migrated-dash-bar__sep"></span>
-          <span>{prose ? 'Full text' : `${model.moduleCount} modules`}</span>
-          <span class="migrated-dash-bar__sep"></span>
-          <span>{model.mediaCount} media</span>
+          <span>Testing guide</span>
+          {
+            prose ? (
+              <>
+                <span class="migrated-dash-bar__sep"></span>
+                <span>Full article</span>
+              </>
+            ) : model.moduleCount > 0 ? (
+              <>
+                <span class="migrated-dash-bar__sep"></span>
+                <span>
+                  {model.moduleCount} {model.moduleCount === 1 ? 'section' : 'sections'}
+                </span>
+              </>
+            ) : null
+          }
         </div>
 
         {
@@ -92,6 +109,9 @@ const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-p
                         {item.paragraphs.map((p, pi) => (
                           <p>{pi === 0 ? <strong>Answer: </strong> : null}<LinkedText text={p} /></p>
                         ))}
+                        {item.bullets.length ? (
+                          <ul class="migrated-article__bullets">{item.bullets.map((b) => <li><LinkedText text={b} /></li>)}</ul>
+                        ) : null}
                       </details>
                     ))}
                   </div>
@@ -105,25 +125,19 @@ const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-p
           isContact ? (
             <section class="migrated-article__cta migrated-article__cta--form" id="contact-form">
               <header class="migrated-article__block-head">
-                <span class="migrated-article__index" aria-hidden="true">FORM</span>
+                <span class="migrated-article__index" aria-hidden="true">Form</span>
                 <h2 class="migrated-article__heading">Send your inquiry</h2>
               </header>
-              <p>
-                Share your specimen details, target standard and timeline — we will confirm scope and
-                turnaround.
-              </p>
+              <p>Share your specimen details, target standard and timeline — we will confirm scope and turnaround.</p>
               <ContactForm client:idle />
             </section>
           ) : (
             <section class="migrated-article__cta">
               <header class="migrated-article__block-head">
-                <span class="migrated-article__index" aria-hidden="true">CTA</span>
-                <h2 class="migrated-article__heading">Book an appointment now</h2>
+                <span class="migrated-article__index" aria-hidden="true">Quote</span>
+                <h2 class="migrated-article__heading">Book a test</h2>
               </header>
-              <p>
-                Share your specimen details, target standard and timeline — we will confirm scope and
-                turnaround.
-              </p>
+              <p>Share the product, the target standard and your timeline. We will confirm the scope and the turnaround.</p>
               <div class="migrated-article__cta-actions">
                 <SiteLink class="btn btn-solid" href="/contact-us/">Get a Quote</SiteLink>
                 <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
@@ -133,20 +147,20 @@ const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-p
         }
       </article>
 
-      <aside class="migrated-article__side" aria-label="Other testing services">
+      <aside class="migrated-article__side" aria-label={model.sidebar.heading}>
         <div class="migrated-side">
           <header class="migrated-side__head">
             <div class="migrated-side__status">
               <span class="migrated-side__pulse" aria-hidden="true"></span>
-              <span>Live index</span>
+              <span>From the lab</span>
             </div>
-            <h2>Other Testing Services</h2>
-            <p>{model.sidebar.length} suggestions · related standards &amp; articles</p>
+            <h2>{model.sidebar.heading}</h2>
+            <p>{model.sidebar.note}</p>
           </header>
           <nav class="migrated-side__nav" data-lenis-prevent="true">
             <ul>
               {
-                model.sidebar.map((item, i) => (
+                model.sidebar.links.map((item, i) => (
                   <li>
                     <SiteLink href={item.href}><span class="migrated-side__num">{String(i + 1).padStart(2, '0')}</span><span class="migrated-side__label">{item.label}</span></SiteLink>
                   </li>

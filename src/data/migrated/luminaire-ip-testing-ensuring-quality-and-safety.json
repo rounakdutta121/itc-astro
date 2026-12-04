@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/luminaire-ip-testing-ensuring-quality-and-safety.webp",
-  "heroPortrait": "/images/page-heroes/luminaire-ip-testing-ensuring-quality-and-safety-portrait.webp",
+  "heroPortrait": "/images/page-heroes/luminaire-ip-testing-ensuring-quality-and-safety.webp",
   "generatedIntro": "/images/page-sections/luminaire-ip-testing-ensuring-quality-and-safety-s1.webp",
   "generatedMid": "/images/page-sections/luminaire-ip-testing-ensuring-quality-and-safety-s2.webp",
   "generatedSections": [
@@ -42,8 +42,9 @@
       "images": []
     },
     {
-      "heading": "It is important for several reasons",
+      "heading": "Why is Luminaire IP Testing Important?",
       "paragraphs": [
+        "It is important for several reasons",
         "Safety: Luminaires that are not properly sealed against moisture can pose a safety hazard. Moisture can cause electrical shocks and short circuits, leading to fires or other accidents.",
         "Performance: Improperly sealed luminaires can also experience reduced performance and efficiency, thereby impacting their overall effectiveness and lifespan.",
         "Compliance: It is often required by industry standards and regulations. Compliance with these standards is essential to ensure that the luminaires are safe and effective."
@@ -202,5 +203,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-05-23T10:19:39+00:00",
-  "ogImage": "/wp-content/uploads/2023/05/image-1.webp"
+  "ogImage": "/wp-content/uploads/2023/05/image-1.webp",
+  "heroAlt": "IP66 water jet test on an outdoor luminaire – Luminaire IP Testing: Ensuring Quality and Safety"
 }

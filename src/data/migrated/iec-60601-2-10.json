@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60601-2-10.webp",
-  "heroPortrait": "/images/page-heroes/iec-60601-2-10-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-2-10.webp",
   "generatedIntro": "/images/page-sections/iec-60601-2-10-s1.webp",
   "generatedMid": "/images/page-sections/iec-60601-2-10-s2.webp",
   "generatedSections": [
@@ -307,5 +307,6 @@
   "wpType": "page",
   "datePublished": "2026-02-14T11:08:53+00:00",
   "dateModified": "2026-10-13T10:46:10+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-60601-2-10-TENS-EMS-Testing-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-60601-2-10-TENS-EMS-Testing-1024x576.webp",
+  "heroAlt": "Electrical stimulator output test – IEC 60601-2-10 Testing Lab for TENS & EMS | ITC India"
 }

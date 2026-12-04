@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/batteries-for-portable-products-testing-lab-is-16046-iec-62133.webp",
-  "heroPortrait": "/images/page-heroes/batteries-for-portable-products-testing-lab-is-16046-iec-62133-portrait.webp",
+  "heroPortrait": "/images/page-heroes/batteries-for-portable-products-testing-lab-is-16046-iec-62133.webp",
   "generatedIntro": "/images/page-sections/batteries-for-portable-products-testing-lab-is-16046-iec-62133-s1.webp",
   "generatedMid": "/images/page-sections/batteries-for-portable-products-testing-lab-is-16046-iec-62133-s2.webp",
   "generatedSections": [
@@ -236,5 +236,6 @@
   "wpType": "page",
   "datePublished": "2020-11-17T08:10:29+00:00",
   "dateModified": "2022-03-09T12:21:50+00:00",
-  "ogImage": "/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IEC-62133.jpg"
+  "ogImage": "/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IEC-62133.jpg",
+  "heroAlt": "Lithium-ion battery pack under charge-discharge test – Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133)"
 }

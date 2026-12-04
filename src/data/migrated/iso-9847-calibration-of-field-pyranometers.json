@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-9847-calibration-of-field-pyranometers.webp",
-  "heroPortrait": "/images/page-heroes/iso-9847-calibration-of-field-pyranometers-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-9847-calibration-of-field-pyranometers.webp",
   "generatedIntro": "/images/page-sections/iso-9847-calibration-of-field-pyranometers-s1.webp",
   "generatedMid": "/images/page-sections/iso-9847-calibration-of-field-pyranometers-s2.webp",
   "generatedSections": [
@@ -50,13 +50,13 @@
   "images": [
     {
       "src": "/images/migrated/iso-9847-calibration-of-field-pyranometers/9d290e62bc58.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "White field pyranometer with glass dome sensor and cable, calibrated against a reference pyranometer per ISO 9847"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iso-9847-calibration-of-field-pyranometers/9d290e62bc58.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "White field pyranometer with glass dome sensor and cable, calibrated against a reference pyranometer per ISO 9847"
     }
   ],
   "relatedLinks": [],
@@ -68,5 +68,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2019-01-02T04:59:17+00:00",
-  "ogImage": "/wp-content/uploads/2019/01/ISO-9847-Calibration-of-Field-Pyranometers.webp"
+  "ogImage": "/wp-content/uploads/2019/01/ISO-9847-Calibration-of-Field-Pyranometers.webp",
+  "heroAlt": "Pyranometer calibration rack – ISO 9847 Calibration of Field Pyranometers"
 }

@@ -1,20 +1,50 @@
 /**
- * Home page quote form (React island, client:idle). Same behaviour as the React site: it only
- * shows "Request received". A real form backend (with /thank-you/ and a GA4 conversion) is still to be added.
+ * Home / contact / service quote form. Posts to /api/contact and redirects to /thank-you/
+ * for Google Ads conversion tracking (GO-LIVE check #1 + #2).
  */
 import { useState, type SubmitEvent } from 'react'
 import { company, contactSection, services } from '../../data/content'
+import { goToThankYou, submitEnquiry } from '../../lib/submitEnquiry'
 
 export function ContactForm() {
-  const [sent, setSent] = useState(false)
+  const [pending, setPending] = useState(false)
+  const [error, setError] = useState<string | null>(null)
 
-  const onSubmit = (e: SubmitEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault()
-    setSent(true)
+    setError(null)
+    setPending(true)
+    const form = e.currentTarget
+    const data = new FormData(form)
+    try {
+      await submitEnquiry({
+        type: 'quote',
+        name: String(data.get('name') || ''),
+        company: String(data.get('company') || ''),
+        email: String(data.get('email') || ''),
+        phone: String(data.get('phone') || ''),
+        service: String(data.get('service') || ''),
+        details: String(data.get('details') || ''),
+        website: String(data.get('website') || ''),
+      })
+      goToThankYou()
+    } catch (err) {
+      setPending(false)
+      setError(err instanceof Error ? err.message : 'Could not send. Please email info@itcindia.org.')
+    }
   }
 
   return (
     <form className="contact__form" onSubmit={onSubmit}>
+      {/* honeypot */}
+      <input
+        className="hp"
+        name="website"
+        type="text"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+      />
       <div className="contact__fields">
         <div className="field">
           <label htmlFor="c-name">Name</label>
@@ -55,9 +85,10 @@ export function ContactForm() {
           placeholder="Product type, target standard and market..."
         />
       </div>
-      <button className="btn btn-solid" type="submit">
-        {sent ? contactSection.submitted : contactSection.submit}
+      <button className="btn btn-solid" type="submit" disabled={pending}>
+        {pending ? 'Sending…' : contactSection.submit}
       </button>
+      {error ? <p className="contact__note">{error}</p> : null}
     </form>
   )
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/control-panel-training-program.webp",
-  "heroPortrait": "/images/page-heroes/control-panel-training-program-portrait.webp",
+  "heroPortrait": "/images/page-heroes/control-panel-training-program.webp",
   "generatedIntro": "/images/page-sections/control-panel-training-program-s1.webp",
   "generatedMid": "/images/page-sections/control-panel-training-program-s2.webp",
   "generatedSections": [
@@ -20,28 +20,43 @@
   "ok": true,
   "title": "\"Control Panel Training Program\" - Electrical Safety Testing Laboratory",
   "h1": "Control Panel Training Program",
-  "description": "\"Control Panel Training Program\" Learn how to master the control panel with our training program! Our experts will guide you through the ins and outs of control panel navigation, helping you to streamline your workflow and achieve your goals. Enroll now and take your skills to the next level!",
+  "description": "Hands-on training on the design, wiring, safety and testing of electrical control panels.",
   "sections": [
     {
-      "heading": "Overview",
-      "paragraphs": [],
+      "heading": "Who the programme is for",
+      "paragraphs": [
+        "This is a hands-on programme from ITC India engineers for panel builders, maintenance teams and quality engineers who design, wire or test electrical control panels."
+      ],
       "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What the sessions cover",
+      "paragraphs": [
+        "The sessions follow the work a panel actually goes through: reading the layout, wiring the panel, and the safety checks used for electrical equipment of machines. IEC 60204-1 is the standard most panels are discussed against."
+      ],
+      "bullets": [
+        "<a href=\"/iec-60204-1-testing/\">IEC 60204-1 testing for machinery electrical equipment</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How to book a batch",
+      "paragraphs": [
+        "Tell us how many people will attend and whether you want the session at the Mohali laboratory. We reply with the next date and what to bring."
+      ],
+      "bullets": [
+        "<a href=\"/contact-us/\">Contact the laboratory</a>",
+        "<a href=\"/training/\">All training programmes</a>"
+      ],
       "tables": [],
       "images": []
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/control-panel-training-program/7455581a97e2.jpeg",
-      "alt": ""
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/control-panel-training-program/7455581a97e2.jpeg",
-      "alt": ""
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [
     {
       "href": "/ac-dc-rectifier-testing/",
@@ -149,5 +164,6 @@
   "wpType": "page",
   "datePublished": "2023-03-09T10:32:41+00:00",
   "dateModified": "2023-06-05T05:22:58+00:00",
-  "ogImage": "/wp-content/uploads/2023/03/WhatsApp-Image-2023-03-06-at-12.27.43-PM-1.jpeg"
+  "ogImage": "/wp-content/uploads/2023/03/WhatsApp-Image-2023-03-06-at-12.27.43-PM-1.jpeg",
+  "heroAlt": "Engineers in a technical training session at ITC India – Control Panel Training Program"
 }

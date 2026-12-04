@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/lm-79-testing.webp",
-  "heroPortrait": "/images/page-heroes/lm-79-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/lm-79-testing.webp",
   "generatedIntro": "/images/page-sections/lm-79-testing-s1.webp",
   "generatedMid": "/images/page-sections/lm-79-testing-s2.webp",
   "generatedSections": [
@@ -55,8 +55,9 @@
       "images": []
     },
     {
-      "heading": "What does it cover and what it does not cover?",
+      "heading": "Scope of LM-79 Testing",
       "paragraphs": [
+        "What does it cover and what it does not cover?",
         "It covers the LED based Solid state lighting (SSL) goods with control electronics and heat sinks incorporated, that is, those devices that requires only AC main power or a DC voltage power supply to operate. SSL products in the form of luminaries (fixtures incorporated light source) are covered in LM-79 Testing. This standard describes the test methods for individual SSL products.",
         "It does not cover SSL products that require external operating circuits and external heat sinks such as LED chips, LED packages and LED module. Even this document does not cover the fixtures designed for SSL products sold without a light source and the performance rating of the product."
       ],
@@ -242,5 +243,6 @@
   "dateModified": "2020-12-05T07:25:21+00:00",
   "ogImage": "/wp-content/uploads/2015/05/LM-79-Testing.jpg",
   "ogImageWidth": 2000,
-  "ogImageHeight": 647
+  "ogImageHeight": 647,
+  "heroAlt": "Photometric test of an LED luminaire – LM-79 Testing Laboratory in India"
 }

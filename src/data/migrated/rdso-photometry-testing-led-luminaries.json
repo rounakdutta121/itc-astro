@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/rdso-photometry-testing-led-luminaries.webp",
-  "heroPortrait": "/images/page-heroes/rdso-photometry-testing-led-luminaries-portrait.webp",
+  "heroPortrait": "/images/page-heroes/rdso-photometry-testing-led-luminaries.webp",
   "generatedIntro": "/images/page-sections/rdso-photometry-testing-led-luminaries-s1.webp",
   "generatedMid": "/images/page-sections/rdso-photometry-testing-led-luminaries-s2.webp",
   "generatedSections": [
@@ -191,13 +191,13 @@
   "images": [
     {
       "src": "/images/migrated/rdso-photometry-testing-led-luminaries/e6e6518ad04f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India RDSO photometry testing banner with a goniophotometer measuring a railway LED luminaire"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/rdso-photometry-testing-led-luminaries/e6e6518ad04f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India RDSO photometry testing banner with a goniophotometer measuring a railway LED luminaire"
     }
   ],
   "relatedLinks": [
@@ -307,5 +307,6 @@
   "wpType": "page",
   "datePublished": "2026-05-18T07:26:57+00:00",
   "dateModified": "2026-10-14T05:39:54+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/RDSO-Photometry-Testing-for-Railways-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/RDSO-Photometry-Testing-for-Railways-1024x576.webp",
+  "heroAlt": "Shock and vibration test for railway equipment – RDSO Photometry Testing for Railway LED Luminaires"
 }

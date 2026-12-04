@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/spectroradiometer-wavelength-calibration-services.webp",
-  "heroPortrait": "/images/page-heroes/spectroradiometer-wavelength-calibration-services-portrait.webp",
+  "heroPortrait": "/images/page-heroes/spectroradiometer-wavelength-calibration-services.webp",
   "generatedIntro": "/images/page-sections/spectroradiometer-wavelength-calibration-services-s1.webp",
   "generatedMid": "/images/page-sections/spectroradiometer-wavelength-calibration-services-s2.webp",
   "generatedSections": [
@@ -84,6 +84,18 @@
       "images": []
     },
     {
+      "heading": "Calibration Process at ITC India",
+      "paragraphs": [],
+      "bullets": [
+        "Instrument Evaluation",
+        "Pre-Calibration Verification",
+        "Wavelength Adjustment with Certified Light Sources",
+        "Post-Calibration Testing"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Issuance of NABL-Compliant Certificate",
       "paragraphs": [
         "All processes adhere to ISO/IEC 17025:2017 standards ensuring the highest level of precision and documentation. Spectroradiometer Wavelength Calibration Services."
@@ -97,7 +109,13 @@
       "paragraphs": [
         "We serve diverse industries that depend on accurate light and radiation measurements:"
       ],
-      "bullets": [],
+      "bullets": [
+        "🌿 Agritech & Horticulture",
+        "💡 Lighting & LED Manufacturers",
+        "🧪 Pharmaceutical & Biotech",
+        "🌐 Environmental & Meteorological Studies",
+        "📺 Display & Monitor Testing"
+      ],
       "tables": [],
       "images": []
     },
@@ -116,7 +134,9 @@
       "bullets": [
         "🇮🇳 India’s leading ISO/IEC 17025-accredited calibration provider",
         "🧪 Expert team with deep domain knowledge",
-        "🧾 Detailed, audit-ready calibration certificates"
+        "🧾 Detailed, audit-ready calibration certificates",
+        "🔄 Annual Maintenance Contracts Available",
+        "⚡ Fast TAT & PAN India Pickup Service"
       ],
       "tables": [],
       "images": []
@@ -134,29 +154,29 @@
   "images": [
     {
       "src": "/images/migrated/spectroradiometer-wavelength-calibration-services/f31a9e065b8e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India infographic on spectroradiometer wavelength calibration services with instrument and spectrum graphic"
     },
     {
       "src": "/images/migrated/spectroradiometer-wavelength-calibration-services/79be2b5671e5.webp",
-      "alt": ""
+      "alt": "Table of spectroradiometer wavelength calibration results at 253.65, 435.83 and 546.07 nm before and after calibration"
     },
     {
       "src": "/images/migrated/spectroradiometer-wavelength-calibration-services/fe640c03fd3a.webp",
-      "alt": ""
+      "alt": "Infographic listing benefits of wavelength calibration such as accuracy and traceability, with handheld spectroradiometer"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/spectroradiometer-wavelength-calibration-services/f31a9e065b8e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India infographic on spectroradiometer wavelength calibration services with instrument and spectrum graphic"
     },
     {
       "src": "/images/migrated/spectroradiometer-wavelength-calibration-services/79be2b5671e5.webp",
-      "alt": ""
+      "alt": "Table of spectroradiometer wavelength calibration results at 253.65, 435.83 and 546.07 nm before and after calibration"
     },
     {
       "src": "/images/migrated/spectroradiometer-wavelength-calibration-services/fe640c03fd3a.webp",
-      "alt": ""
+      "alt": "Infographic listing benefits of wavelength calibration such as accuracy and traceability, with handheld spectroradiometer"
     }
   ],
   "relatedLinks": [],
@@ -169,5 +189,6 @@
   "wpType": "post",
   "datePublished": "2025-05-23T06:10:32+00:00",
   "dateModified": "2025-05-29T05:15:07+00:00",
-  "ogImage": "/wp-content/uploads/2025/05/May-23-2025-11_30_45-AM-683x1024.webp"
+  "ogImage": "/wp-content/uploads/2025/05/May-23-2025-11_30_45-AM-683x1024.webp",
+  "heroAlt": "Spectroradiometer wavelength calibration"
 }

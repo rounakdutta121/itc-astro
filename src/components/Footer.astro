@@ -37,6 +37,8 @@ import { FooterInquiryForm, FooterSubscribeForm } from './islands/FooterForms'
       <nav class="footer__menu" aria-label="Footer">
         {siteFooter.footerMenu.map((link) => (<SiteLink href={link.href}>{link.label}</SiteLink>))}
       </nav>
+      <!-- migration audit (READ ME → Footer): copyright line as on the live site, year updates automatically -->
+      <p class="footer__copy">© 2015–{new Date().getFullYear()} ITC India Pvt Ltd</p>
     </div>
   </div>
 </footer>

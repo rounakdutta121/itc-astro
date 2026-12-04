@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-of-packing-for-transportations-lithium-ion-batteries.webp",
-  "heroPortrait": "/images/page-heroes/testing-of-packing-for-transportations-lithium-ion-batteries-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-of-packing-for-transportations-lithium-ion-batteries.webp",
   "generatedIntro": "/images/page-sections/testing-of-packing-for-transportations-lithium-ion-batteries-s1.webp",
   "generatedMid": "/images/page-sections/testing-of-packing-for-transportations-lithium-ion-batteries-s2.webp",
   "generatedSections": [
@@ -185,5 +185,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2020-11-25T08:40:28+00:00",
-  "dateModified": "2020-11-25T08:40:29+00:00"
+  "dateModified": "2020-11-25T08:40:29+00:00",
+  "heroAlt": "Lithium cells packed in foam inside a fibreboard carton for transport packaging tests",
+  "ogImage": "/og/testing-of-packing-for-transportations-lithium-ion-batteries.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

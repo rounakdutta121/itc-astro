@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-pressure-gauge.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-pressure-gauge-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-pressure-gauge.webp",
   "generatedIntro": "/images/page-sections/calibration-of-pressure-gauge-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-pressure-gauge-s2.webp",
   "generatedSections": [
@@ -89,7 +89,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-pressure-gauge/6513acebfc26.jpg",
-      "alt": "CALIBRATION OF PRESSURE GAUGE"
+      "alt": "Analogue pressure gauges and a red valve wheel on an industrial control panel"
     }
   ],
   "scrapedImages": [
@@ -103,7 +103,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-pressure-gauge/6513acebfc26.jpg",
-      "alt": "CALIBRATION OF PRESSURE GAUGE"
+      "alt": "Analogue pressure gauges and a red valve wheel on an industrial control panel"
     }
   ],
   "relatedLinks": [
@@ -213,5 +213,6 @@
   "wpType": "page",
   "datePublished": "2023-07-25T10:39:27+00:00",
   "dateModified": "2023-07-25T10:39:34+00:00",
-  "ogImage": "/wp-content/uploads/2023/07/hwhjrwih5sm-683x1024.jpg"
+  "ogImage": "/wp-content/uploads/2023/07/hwhjrwih5sm-683x1024.jpg",
+  "heroAlt": "Pressure gauge calibration – Calibration of Pressure Gauge"
 }

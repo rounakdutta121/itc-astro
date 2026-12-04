@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/medical-electrical-equipment.webp",
-  "heroPortrait": "/images/page-heroes/medical-electrical-equipment-portrait.webp",
+  "heroPortrait": "/images/page-heroes/medical-electrical-equipment.webp",
   "generatedIntro": "/images/page-sections/medical-electrical-equipment-s1.webp",
   "generatedMid": "/images/page-sections/medical-electrical-equipment-s2.webp",
   "generatedSections": [
@@ -35,8 +35,10 @@
       "images": []
     },
     {
-      "heading": "High Frequency Surgical Equipment",
-      "paragraphs": [],
+      "heading": "This includes a wide range of medical devices, for example:",
+      "paragraphs": [
+        "High Frequency Surgical Equipment"
+      ],
       "bullets": [],
       "tables": [],
       "images": []
@@ -196,5 +198,8 @@
   "wpType": "post",
   "datePublished": "2019-04-23T08:58:32+00:00",
   "dateModified": "2019-05-24T08:40:34+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/High-Frequency-Surgical-Equipment.webp"
+  "ogImage": "/og/medical-electrical-equipment.jpg",
+  "heroAlt": "Medical device electrical safety test – What is Medical Electrical Equipment?",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

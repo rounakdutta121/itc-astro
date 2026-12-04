@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/emi-emc-for-medical-devices.webp",
-  "heroPortrait": "/images/page-heroes/emi-emc-for-medical-devices-portrait.webp",
+  "heroPortrait": "/images/page-heroes/emi-emc-for-medical-devices.webp",
   "generatedIntro": "/images/page-sections/emi-emc-for-medical-devices-s1.webp",
   "generatedMid": "/images/page-sections/emi-emc-for-medical-devices-s2.webp",
   "generatedSections": [
@@ -105,5 +105,6 @@
   "wpType": "post",
   "datePublished": "2025-05-14T04:29:54+00:00",
   "dateModified": "2025-05-14T04:29:56+00:00",
-  "ogImage": "/wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp-1024x1024.webp"
+  "ogImage": "/wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp-1024x1024.webp",
+  "heroAlt": "EMC test of a medical device – EMI/EMC for Medical Devices"
 }

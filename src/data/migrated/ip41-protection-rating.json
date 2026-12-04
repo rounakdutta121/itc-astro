@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip41-protection-rating.webp",
-  "heroPortrait": "/images/page-heroes/ip41-protection-rating-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip41-protection-rating.webp",
   "generatedIntro": "/images/page-sections/ip41-protection-rating-s1.webp",
   "generatedMid": "/images/page-sections/ip41-protection-rating-s2.webp",
   "generatedSections": [
@@ -131,7 +131,11 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Contact our testing experts",
+        "www.itcindia.org/contact-us"
+      ]
     },
     {
       "heading": "What does IP41 protect against?",
@@ -289,5 +293,6 @@
   "wpType": "page",
   "datePublished": "2026-02-15T06:25:37+00:00",
   "dateModified": "2026-02-15T09:44:50+00:00",
-  "ogImage": "/wp-content/uploads/2026/02/ChatGPT-Image-Feb-15-2026-03_00_34-PM-1-1024x746.webp"
+  "ogImage": "/wp-content/uploads/2026/02/ip41-protection-rating-share-image.webp",
+  "heroAlt": "IP ingress protection test chamber – IP41 Protection Rating – Testing Guide"
 }

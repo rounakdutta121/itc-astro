@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/jss-50101-testing.webp",
-  "heroPortrait": "/images/page-heroes/jss-50101-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/jss-50101-testing.webp",
   "generatedIntro": "/images/page-sections/jss-50101-testing-s1.webp",
   "generatedMid": "/images/page-sections/jss-50101-testing-s2.webp",
   "generatedSections": [
@@ -177,13 +177,13 @@
   "images": [
     {
       "src": "/images/migrated/jss-50101-testing/a6bdb6912a5e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 50101 environmental testing banner showing electronic components on a test chamber shaker"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/jss-50101-testing/a6bdb6912a5e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 50101 environmental testing banner showing electronic components on a test chamber shaker"
     }
   ],
   "relatedLinks": [
@@ -293,5 +293,6 @@
   "wpType": "page",
   "datePublished": "2026-04-22T10:44:15+00:00",
   "dateModified": "2026-10-13T11:33:35+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/JSS-50101-Environmental-Testing-Banner-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/JSS-50101-Environmental-Testing-Banner-1024x576.webp",
+  "heroAlt": "Electrodynamic vibration shaker test – JSS 50101 Environmental Testing for Electronic Components"
 }

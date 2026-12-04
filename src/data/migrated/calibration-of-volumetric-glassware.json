@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-volumetric-glassware.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-volumetric-glassware-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-volumetric-glassware.webp",
   "generatedIntro": "/images/page-sections/calibration-of-volumetric-glassware-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-volumetric-glassware-s2.webp",
   "generatedSections": [
@@ -221,5 +221,8 @@
   "wpType": "page",
   "datePublished": "2023-07-29T07:33:23+00:00",
   "dateModified": "2023-07-29T07:33:29+00:00",
-  "ogImage": "/wp-content/uploads/2023/07/volumetric-glassware.webp"
+  "ogImage": "/og/calibration-of-volumetric-glassware.jpg",
+  "heroAlt": "Volumetric glassware calibration – Calibration of Volumetric Glassware",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

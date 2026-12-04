@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61010-testing-lab.webp",
-  "heroPortrait": "/images/page-heroes/iec-61010-testing-lab-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61010-testing-lab.webp",
   "generatedIntro": "/images/page-sections/iec-61010-testing-lab-s1.webp",
   "generatedMid": "/images/page-sections/iec-61010-testing-lab-s2.webp",
   "generatedSections": [
@@ -258,5 +258,6 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:17:14+00:00",
   "dateModified": "2026-10-13T10:19:58+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-Laboratory-Safety-Testing-1024x683.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-Laboratory-Safety-Testing-1024x683.webp",
+  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010 Testing Lab in India | ITC India"
 }

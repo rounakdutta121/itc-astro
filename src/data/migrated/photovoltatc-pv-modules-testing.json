@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/photovoltatc-pv-modules-testing.webp",
-  "heroPortrait": "/images/page-heroes/photovoltatc-pv-modules-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/photovoltatc-pv-modules-testing.webp",
   "generatedIntro": "/images/page-sections/photovoltatc-pv-modules-testing-s1.webp",
   "generatedMid": "/images/page-sections/photovoltatc-pv-modules-testing-s2.webp",
   "generatedSections": [
@@ -26,6 +26,7 @@
       "heading": "Overview",
       "paragraphs": [
         "ITC can do Electrical Safety testing against Photovoltaic (PV) Modules equipment for following types of products/standards:",
+        "(Photovoltaic modules, Sun cubes, etc.)",
         "Popular standards for Photovoltaic (PV) Modules Product testing are IEC 61215 & IEC 62108."
       ],
       "bullets": [
@@ -34,7 +35,10 @@
         "Related PV module equipment"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "(Photovoltaic modules, Sun cubes, etc.)"
+      ]
     },
     {
       "heading": "General Safety Testing for PV Modules",
@@ -180,5 +184,6 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:19:21+00:00",
   "dateModified": "2020-11-24T05:53:30+00:00",
-  "ogImage": "/wp-content/uploads/2015/03/photovoltaic-module-testing.jpg"
+  "ogImage": "/wp-content/uploads/2015/03/photovoltaic-module-testing.jpg",
+  "heroAlt": "Solar PV module test with solar simulator – Photovoltaic (PV) Modules Testing"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-10218-1-industrial-robots.webp",
-  "heroPortrait": "/images/page-heroes/iso-10218-1-industrial-robots-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-10218-1-industrial-robots.webp",
   "generatedIntro": "/images/page-sections/iso-10218-1-industrial-robots-s1.webp",
   "generatedMid": "/images/page-sections/iso-10218-1-industrial-robots-s2.webp",
   "generatedSections": [
@@ -68,7 +68,23 @@
       "paragraphs": [
         "There are many standard symbols and abbreviated terms used in industrial robotics. Below is a list of some of the most common ones:"
       ],
-      "bullets": [],
+      "bullets": [
+        "-AOI: Airborne Obstacle Identification",
+        "-AP: Approach Point",
+        "-BOT: Back-Of-The-Envelope Tradeoff",
+        "-CAD: Computer Aided Design",
+        "-CAM: Computer Aided Manufacturing",
+        "-CAPEX: Capital Expenditure",
+        "-CCD: Charge Coupled Device",
+        "-CEO: Chief Executive Officer",
+        "-CFRP: Carbon Fiber Reinforced Polymer",
+        "-CNC: Computer Numerical Control",
+        "-CTO: Chief Technology Officer",
+        "-DoF: Degrees Of Freedom",
+        "-ECR: Engineering Change Request",
+        "-EDM: Electrical Discharge Machining",
+        "-EOD: End Of Day -EOL: End Of Life –"
+      ],
       "tables": [],
       "images": []
     },
@@ -77,7 +93,9 @@
       "paragraphs": [],
       "bullets": [
         "-FAI or FPQA : First Article Inspection or Final Product Quality Assurance -FHSS : Frequency Hopping Spread Spectrum",
-        "-Gantt Chart : A bar chart that shows planned versus actual progress over time"
+        "-Gantt Chart : A bar chart that shows planned versus actual progress over time",
+        "-HCM : Human Collaborative Motion",
+        "-I/O : Input/Output"
       ],
       "tables": [],
       "images": []
@@ -134,15 +152,15 @@
   "images": [
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/1ee0c90635de.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Orange industrial robot arms on an automated production line, covered by ISO 10218-1"
     },
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/8d3cbcc6d104.jpg",
-      "alt": "black and yellow corded power tool"
+      "alt": "Yellow and black multi-joint robotic arm with gripper"
     },
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/8ca64f2dcd6c.jpg",
-      "alt": "black and white industrial machine"
+      "alt": "Collaborative robot arms with grippers picking items at a conveyor station"
     },
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/5df8d5ff9fa1.jpg",
@@ -152,15 +170,15 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/1ee0c90635de.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Orange industrial robot arms on an automated production line, covered by ISO 10218-1"
     },
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/8d3cbcc6d104.jpg",
-      "alt": "black and yellow corded power tool"
+      "alt": "Yellow and black multi-joint robotic arm with gripper"
     },
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/8ca64f2dcd6c.jpg",
-      "alt": "black and white industrial machine"
+      "alt": "Collaborative robot arms with grippers picking items at a conveyor station"
     },
     {
       "src": "/images/migrated/iso-10218-1-industrial-robots/5df8d5ff9fa1.jpg",
@@ -274,5 +292,6 @@
   "wpType": "page",
   "datePublished": "2022-12-13T08:17:15+00:00",
   "dateModified": "2022-12-13T10:50:26+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/8gr6bobqloi-1024x683.jpg"
+  "ogImage": "/wp-content/uploads/2022/12/8gr6bobqloi-1024x683.jpg",
+  "heroAlt": "Industrial robot safety test cell – ISO 10218-1 Industrial Robots"
 }

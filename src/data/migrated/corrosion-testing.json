@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/corrosion-testing.webp",
-  "heroPortrait": "/images/page-heroes/corrosion-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/corrosion-testing.webp",
   "generatedIntro": "/images/page-sections/corrosion-testing-s1.webp",
   "generatedMid": "/images/page-sections/corrosion-testing-s2.webp",
   "generatedSections": [
@@ -26,15 +26,26 @@
       "heading": "Salt Spray Testing",
       "paragraphs": [
         "Salt Spray Test Method is widely used method to determine and evaluate the strength of corrosion resistance of metals and coated surface. This test has gained worldwide popularity due to low cost and quick results. The Test is conducted as its name indicate with salt. A Standardize Test Chamber is used to produce the corrosion environment with the help of temperature and humidity. 5% of Nacl is Used to Produce this corrosive environment as per standard.",
-        "Typical coatings that can be evaluated with this method are:"
+        "Typical coatings that can be evaluated with this method are:",
+        "Standard for salt spray Test:"
       ],
       "bullets": [
         "Phosphated (pre-treated) surfaces (with subsequent paint/primer/lacquer/rust preventive)",
         "Zinc and zinc-alloy plating Electroplated chromium, nickel, copper, tin",
-        "Organic coatings, such as rust preventives"
+        "Organic coatings, such as rust preventives",
+        "Paint Coating",
+        "ASTM B117",
+        "ISO 9227",
+        "IEC 60068-2-10",
+        "IEC 60068-2-11",
+        "IEC 60068-2-52",
+        "IEC 60512-11-6"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Standard for salt spray Test:"
+      ]
     },
     {
       "heading": "ASTM G85",
@@ -173,5 +184,6 @@
   "wpType": "page",
   "datePublished": "2020-11-18T07:42:52+00:00",
   "dateModified": "2024-03-05T07:06:21+00:00",
-  "ogImage": "/wp-content/uploads/2020/04/Test-Equipment-for-Salt-Spray-Test.jpg"
+  "ogImage": "/wp-content/uploads/2020/04/Test-Equipment-for-Salt-Spray-Test.jpg",
+  "heroAlt": "Salt spray corrosion test chamber – Corrosion Testing"
 }

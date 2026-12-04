@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/measuring-uv-intensity.webp",
-  "heroPortrait": "/images/page-heroes/measuring-uv-intensity-portrait.webp",
+  "heroPortrait": "/images/page-heroes/measuring-uv-intensity.webp",
   "generatedIntro": "/images/page-sections/measuring-uv-intensity-s1.webp",
   "generatedMid": "/images/page-sections/measuring-uv-intensity-s2.webp",
   "generatedSections": [
@@ -62,7 +62,8 @@
       "heading": "What Factors Cause",
       "paragraphs": [],
       "bullets": [
-        "Potential confusion"
+        "Potential confusion",
+        "Measurement Errors"
       ],
       "tables": [],
       "images": []
@@ -199,5 +200,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2020-11-23T08:16:03+00:00",
-  "ogImage": "/wp-content/uploads/2020/08/STE-T10GS7.1-LA9.webp"
+  "ogImage": "/wp-content/uploads/2020/08/STE-T10GS7.1-LA9.webp",
+  "heroAlt": "UV lamp irradiance measurement – Measuring UV Intensity"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/switch-test-as-per-iec-60669-1.webp",
-  "heroPortrait": "/images/page-heroes/switch-test-as-per-iec-60669-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/switch-test-as-per-iec-60669-1.webp",
   "generatedIntro": "/images/page-sections/switch-test-as-per-iec-60669-1-s1.webp",
   "generatedMid": "/images/page-sections/switch-test-as-per-iec-60669-1-s2.webp",
   "generatedSections": [
@@ -50,7 +50,8 @@
         "There are two main types of switch tests: functional and dielectric. Functional testing assesses the working of the switch, while dielectric testing assesses the insulation of the switch.",
         "The most common type of switch test is the functional test. This test is conducted by applying a voltage to the terminals of the switch and then checking to see if the current flows through the switch as it should.",
         "Dielectric testing is conducted by applying a high voltage to the terminals of the switch and then checking for any leaks in the insulation. This type of test is important because it ensures that the switch can safely control the flow of electricity.",
-        "Both functional and dielectric testing are important for ensuring that switches are safe and reliable. When choosing a switch, it is important to consider both types of tests."
+        "Both functional and dielectric testing are important for ensuring that switches are safe and reliable. When choosing a switch, it is important to consider both types of tests.",
+        "switch testing: mechanical and electrical"
       ],
       "bullets": [],
       "tables": [],
@@ -203,5 +204,6 @@
   "wpType": "post",
   "datePublished": "2022-10-13T06:48:10+00:00",
   "dateModified": "2022-11-24T11:37:51+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/switch-1.webp"
+  "ogImage": "/wp-content/uploads/2022/10/switch-1.webp",
+  "heroAlt": "Switch and socket endurance test – Switch test as per IEC 60669-1"
 }

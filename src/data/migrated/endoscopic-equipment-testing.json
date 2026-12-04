@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/endoscopic-equipment-testing.webp",
-  "heroPortrait": "/images/page-heroes/endoscopic-equipment-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/endoscopic-equipment-testing.webp",
   "generatedIntro": "/images/page-sections/endoscopic-equipment-testing-s1.webp",
   "generatedMid": "/images/page-sections/endoscopic-equipment-testing-s2.webp",
   "generatedSections": [
@@ -33,8 +33,9 @@
       "images": []
     },
     {
-      "heading": "Scope of IEC 60601-2-18",
+      "heading": "Electrical safety standard for Endoscopy is IEC 60601-2-18",
       "paragraphs": [
+        "Scope of IEC 60601-2-18",
         "This International Standard applies to the BASIC SAFETY and ESSENTIAL PERFORMANCE of ENDOSCOPIC EQUIPMENT together with its INTERCONNECTION CONDITIONS and INTERFACE CONDITIONS."
       ],
       "bullets": [],
@@ -66,7 +67,7 @@
     },
     {
       "src": "/images/migrated/endoscopic-equipment-testing/badbeb3f39ee.jpg",
-      "alt": ""
+      "alt": "Doctor viewing through a flexible endoscope during a procedure on a patient"
     }
   ],
   "scrapedImages": [
@@ -76,7 +77,7 @@
     },
     {
       "src": "/images/migrated/endoscopic-equipment-testing/badbeb3f39ee.jpg",
-      "alt": ""
+      "alt": "Doctor viewing through a flexible endoscope during a procedure on a patient"
     }
   ],
   "relatedLinks": [
@@ -186,5 +187,6 @@
   "wpType": "page",
   "datePublished": "2021-12-14T06:43:24+00:00",
   "dateModified": "2021-12-14T06:43:26+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/endoscopy-equipment.jpg"
+  "ogImage": "/wp-content/uploads/2021/12/endoscopy-equipment.jpg",
+  "heroAlt": "Endoscopic equipment safety test"
 }

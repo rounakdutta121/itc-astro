@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60269-general-rules-low-voltage-power-fuses.webp",
-  "heroPortrait": "/images/page-heroes/iec-60269-general-rules-low-voltage-power-fuses-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60269-general-rules-low-voltage-power-fuses.webp",
   "generatedIntro": "/images/page-sections/iec-60269-general-rules-low-voltage-power-fuses-s1.webp",
   "generatedMid": "/images/page-sections/iec-60269-general-rules-low-voltage-power-fuses-s2.webp",
   "generatedSections": [
@@ -164,7 +164,10 @@
         "NH Fuses: They have blade style terminals with oblong body. They are generally used in electrical substations , junction box and distribution board."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Types of fuses"
+      ]
     }
   ],
   "images": [
@@ -204,5 +207,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-08-02T05:29:38+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/IEC-60269-General-Rules-Low-voltage-power-fuses-300x72.webp"
+  "ogImage": "/wp-content/uploads/2017/08/IEC-60269-General-Rules-Low-voltage-power-fuses-300x72.webp",
+  "heroAlt": "Fuse testing in high-current test bay – IEC 60269 General Rules Low-voltage power fuses"
 }

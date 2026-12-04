@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/power-inverter-testing.webp",
-  "heroPortrait": "/images/page-heroes/power-inverter-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/power-inverter-testing.webp",
   "generatedIntro": "/images/page-sections/power-inverter-testing-s1.webp",
   "generatedMid": "/images/page-sections/power-inverter-testing-s2.webp",
   "generatedSections": [
@@ -33,8 +33,10 @@
       "images": []
     },
     {
-      "heading": "Power Interface,",
-      "paragraphs": [],
+      "heading": "Main Tests",
+      "paragraphs": [
+        "Power Interface,"
+      ],
       "bullets": [
         "Protection from electric shock and energy Hazards,"
       ],
@@ -188,5 +190,8 @@
   "wpType": "page",
   "datePublished": "2021-12-04T08:14:34+00:00",
   "dateModified": "2021-12-04T08:14:35+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/power-inverter-testing-1024x562.jpg"
+  "ogImage": "/og/power-inverter-testing.jpg",
+  "heroAlt": "Power inverter with DC and AC leads on a test bench",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

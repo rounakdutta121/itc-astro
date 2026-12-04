@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61010-2-011-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-61010-2-011-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61010-2-011-testing.webp",
   "generatedIntro": "/images/page-sections/iec-61010-2-011-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-61010-2-011-testing-s2.webp",
   "generatedSections": [
@@ -310,5 +310,6 @@
   "wpType": "page",
   "datePublished": "2026-07-06T06:47:12+00:00",
   "dateModified": "2026-10-14T08:22:52+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Laboratory-Refrigeration-Equipment-Testing-Banner-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/Laboratory-Refrigeration-Equipment-Testing-Banner-1024x578.webp",
+  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-011 Testing for Laboratory Refrigerating Equipment"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electrical-surgical-unit-esu.webp",
-  "heroPortrait": "/images/page-heroes/electrical-surgical-unit-esu-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electrical-surgical-unit-esu.webp",
   "generatedIntro": "/images/page-sections/electrical-surgical-unit-esu-s1.webp",
   "generatedMid": "/images/page-sections/electrical-surgical-unit-esu-s2.webp",
   "generatedSections": [
@@ -44,7 +44,9 @@
         "An Electrosurgical Unit (ESU) is a critical device used in modern surgeries to cut tissue or coagulate bleeding using high-frequency electric currents. Proper testing of these units is vital for clinical safety, regulatory compliance, and device performance.",
         "At ITC India, we offer comprehensive ESU in accordance with IEC 60601-2-2, ensuring that each device meets international safety and performance standards. Electrical Surgical Unit (ESU) Testing Services"
       ],
-      "bullets": [],
+      "bullets": [
+        "NABL-Accredited Lab"
+      ],
       "tables": [],
       "images": []
     },
@@ -150,6 +152,28 @@
       "images": []
     },
     {
+      "heading": "🎯 Applications & Beneficiaries",
+      "paragraphs": [],
+      "bullets": [
+        "Hospitals & Surgical Centers",
+        "Medical Device Manufacturers",
+        "Importers & Distributors (CDSCO/CE)",
+        "Clinical Engineers & Technicians"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "🛠️ Standards We Follow",
+      "paragraphs": [],
+      "bullets": [
+        "IEC 60601-1: General Requirements for Medical Electrical Equipment",
+        "IEC 60601-2-2: Particular Requirements for High-Frequency Surgical Equipment"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "ISO 13485 & MDR Guidelines for Quality Compliance",
       "paragraphs": [
         "For detailed information on standards, visit the IEC Standards Portal."
@@ -181,11 +205,11 @@
     },
     {
       "src": "/images/migrated/electrical-surgical-unit-esu/7501183129f7.jpg",
-      "alt": ""
+      "alt": "Technician holding test leads in front of an electrosurgical unit analyser"
     },
     {
       "src": "/images/migrated/electrical-surgical-unit-esu/a0a4a150cb29.jpg",
-      "alt": ""
+      "alt": "Engineer operating an electrosurgical analyser with connected test leads"
     }
   ],
   "scrapedImages": [
@@ -199,11 +223,11 @@
     },
     {
       "src": "/images/migrated/electrical-surgical-unit-esu/7501183129f7.jpg",
-      "alt": ""
+      "alt": "Technician holding test leads in front of an electrosurgical unit analyser"
     },
     {
       "src": "/images/migrated/electrical-surgical-unit-esu/a0a4a150cb29.jpg",
-      "alt": ""
+      "alt": "Engineer operating an electrosurgical analyser with connected test leads"
     }
   ],
   "relatedLinks": [],
@@ -216,5 +240,6 @@
   "wpType": "post",
   "datePublished": "2025-07-04T06:51:58+00:00",
   "dateModified": "2025-07-04T07:02:57+00:00",
-  "ogImage": "/wp-content/uploads/2025/07/4-1024x624.webp"
+  "ogImage": "/wp-content/uploads/2025/07/4-1024x624.webp",
+  "heroAlt": "Electrosurgical unit output test – Electrical Surgical Unit (ESU)"
 }

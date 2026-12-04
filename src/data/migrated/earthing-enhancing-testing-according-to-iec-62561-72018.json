@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/earthing-enhancing-testing-according-to-iec-62561-72018.webp",
-  "heroPortrait": "/images/page-heroes/earthing-enhancing-testing-according-to-iec-62561-72018-portrait.webp",
+  "heroPortrait": "/images/page-heroes/earthing-enhancing-testing-according-to-iec-62561-72018.webp",
   "generatedIntro": "/images/page-sections/earthing-enhancing-testing-according-to-iec-62561-72018-s1.webp",
   "generatedMid": "/images/page-sections/earthing-enhancing-testing-according-to-iec-62561-72018-s2.webp",
   "generatedSections": [
@@ -212,5 +212,6 @@
   "sheetAction": "KEEP",
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
-  "datePublished": "2023-05-18T10:46:57+00:00"
+  "datePublished": "2023-05-18T10:46:57+00:00",
+  "heroAlt": "Switchgear panel temperature-rise test – Earthing Enhancing Testing According to IEC 62561-7:2018"
 }

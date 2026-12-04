@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/stationary-lead-acid-battery.webp",
-  "heroPortrait": "/images/page-heroes/stationary-lead-acid-battery-portrait.webp",
+  "heroPortrait": "/images/page-heroes/stationary-lead-acid-battery.webp",
   "generatedIntro": "/images/page-sections/stationary-lead-acid-battery-s1.webp",
   "generatedMid": "/images/page-sections/stationary-lead-acid-battery-s2.webp",
   "generatedSections": [
@@ -238,5 +238,6 @@
   "dateModified": "2018-01-31T09:58:16+00:00",
   "ogImage": "/wp-content/uploads/2018/01/Stationary-Lead-Acid-Battery.webp",
   "ogImageWidth": 455,
-  "ogImageHeight": 178
+  "ogImageHeight": 178,
+  "heroAlt": "Lead-acid battery capacity test setup – Stationary Lead Acid Battery"
 }

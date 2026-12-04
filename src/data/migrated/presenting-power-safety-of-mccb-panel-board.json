@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/presenting-power-safety-of-mccb-panel-board.webp",
-  "heroPortrait": "/images/page-heroes/presenting-power-safety-of-mccb-panel-board-portrait.webp",
+  "heroPortrait": "/images/page-heroes/presenting-power-safety-of-mccb-panel-board.webp",
   "generatedIntro": "/images/page-sections/presenting-power-safety-of-mccb-panel-board-s1.webp",
   "generatedMid": "/images/page-sections/presenting-power-safety-of-mccb-panel-board-s2.webp",
   "generatedSections": [
@@ -195,10 +195,6 @@
       "alt": "What Is Function of MCCB in electrical Circuit"
     },
     {
-      "src": "/images/migrated/presenting-power-safety-of-mccb-panel-board/308b0399c7a0.webp",
-      "alt": "Applicable Standard For MCCB Panel board"
-    },
-    {
       "src": "/images/migrated/presenting-power-safety-of-mccb-panel-board/83ff7ddb6100.webp",
       "alt": "Presenting Power Safety of MCCB Panel Board"
     }
@@ -211,10 +207,6 @@
     {
       "src": "/images/migrated/presenting-power-safety-of-mccb-panel-board/ef66a9d2aa4c.webp",
       "alt": "What Is Function of MCCB in electrical Circuit"
-    },
-    {
-      "src": "/images/migrated/presenting-power-safety-of-mccb-panel-board/308b0399c7a0.webp",
-      "alt": "Applicable Standard For MCCB Panel board"
     },
     {
       "src": "/images/migrated/presenting-power-safety-of-mccb-panel-board/83ff7ddb6100.webp",
@@ -231,5 +223,6 @@
   "wpType": "post",
   "datePublished": "2019-04-24T05:28:29+00:00",
   "dateModified": "2019-05-24T08:41:58+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/Objectives-of-MCCB-Panel.webp"
+  "ogImage": "/wp-content/uploads/2019/04/Objectives-of-MCCB-Panel.webp",
+  "heroAlt": "Fuse testing in high-current test bay – Presenting Power Safety of MCCB Panel Board"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-surge-generator.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-surge-generator-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-surge-generator.webp",
   "generatedIntro": "/images/page-sections/calibration-of-surge-generator-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-surge-generator-s2.webp",
   "generatedSections": [
@@ -443,5 +443,6 @@
   "wpType": "page",
   "datePublished": "2021-05-26T11:18:59+00:00",
   "dateModified": "2021-10-18T11:32:50+00:00",
-  "ogImage": "/wp-content/uploads/2021/05/test-level.webp"
+  "ogImage": "/wp-content/uploads/2021/05/test-level.webp",
+  "heroAlt": "Calibration of an EMC test generator – Calibration of Surge Generators"
 }

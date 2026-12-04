@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip-68-upto-5bar-testing.webp",
-  "heroPortrait": "/images/page-heroes/ip-68-upto-5bar-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip-68-upto-5bar-testing.webp",
   "generatedIntro": "/images/page-sections/ip-68-upto-5bar-testing-s1.webp",
   "generatedMid": "/images/page-sections/ip-68-upto-5bar-testing-s2.webp",
   "generatedSections": [
@@ -264,5 +264,6 @@
   "wpType": "page",
   "datePublished": "2023-03-10T09:38:35+00:00",
   "dateModified": "2026-10-13T10:17:18+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IP68-Testing-itc-1024x768.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IP68-Testing-itc-1024x768.webp",
+  "heroAlt": "IP68 water immersion test – IP68 Testing Up to 5 Bar | IEC 60529 Lab | ITC India"
 }

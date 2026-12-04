@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electronic-push-button-telephone-testing.webp",
-  "heroPortrait": "/images/page-heroes/electronic-push-button-telephone-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electronic-push-button-telephone-testing.webp",
   "generatedIntro": "/images/page-sections/electronic-push-button-telephone-testing-s1.webp",
   "generatedMid": "/images/page-sections/electronic-push-button-telephone-testing-s2.webp",
   "generatedSections": [
@@ -22,6 +22,20 @@
   "h1": "Electronic Push Button Telephone Testing",
   "description": "IEC 60950-1:2013 is applicable for telephone testing or push button telephone testing. Major tests under this standard are:",
   "sections": [
+    {
+      "heading": "Electronic Push Button Telephone Electrical Safety Testing as Per IEC 60950-1:2013",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Major Tests as per Standard IEC 60950-1:2013",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
     {
       "heading": "Scope of Standard",
       "paragraphs": [
@@ -213,5 +227,8 @@
   "wpType": "page",
   "datePublished": "2021-12-06T04:52:08+00:00",
   "dateModified": "2021-12-06T04:52:09+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/electronic-push-button-telephone.jpg"
+  "ogImage": "/og/electronic-push-button-telephone-testing.jpg",
+  "heroAlt": "Push-button telephone with test leads on an electronics bench",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019.webp",
-  "heroPortrait": "/images/page-heroes/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019-portrait.webp",
+  "heroPortrait": "/images/page-heroes/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019.webp",
   "generatedIntro": "/images/page-sections/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019-s1.webp",
   "generatedMid": "/images/page-sections/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019-s2.webp",
   "generatedSections": [
@@ -86,6 +86,16 @@
       "images": []
     },
     {
+      "heading": "Equipment used for Conducted Emissions Testing",
+      "paragraphs": [],
+      "bullets": [
+        "Line Impedance Stabilization Network (LISN)",
+        "EMI Test Receiver"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "RF Cable",
       "paragraphs": [],
       "bullets": [
@@ -95,7 +105,7 @@
       "images": []
     },
     {
-      "heading": "Separation Into Group",
+      "heading": "Classification of Equipment: Separation Into Group",
       "paragraphs": [
         "Group 1 Equipment: Group 1 contains all equipment in the scope of this standard which is not classified as group 2 equipment",
         "Group 2 Equipment: Group 2 contains all ISM RF equipment in which radio-frequency energy in the frequency range 9 kHz to 400 GHz is intentionally generated and used or only used locally, in the form of electromagnetic radiation, inductive and/or capacitive coupling, for the treatment of material, for inspection/analysis purposes, or for transfer of electromagnetic energy."
@@ -115,13 +125,18 @@
       "images": []
     },
     {
-      "heading": "Electric Power Supply Interface",
+      "heading": "Limits and Methods for the Assessment of Wired Network Ports",
       "paragraphs": [
-        "The limits and measurement method for the assessment of conducted disturbance voltages at the AC or DC electric power supply interface terminals for the frequency range 0.15MHz to 30MHz are given in Table 1."
+        "Electric Power Supply Interface",
+        "The limits and measurement method for the assessment of conducted disturbance voltages at the AC or DC electric power supply interface terminals for the frequency range 0.15MHz to 30MHz are given in Table 1.",
+        "EMI Limits as per CISPR 11"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "EMI Limits as per CISPR 11"
+      ]
     },
     {
       "heading": "Equipment Under Test Configuration",
@@ -147,8 +162,10 @@
       "images": []
     },
     {
-      "heading": "Open Area Test Site (OATS)",
-      "paragraphs": [],
+      "heading": "Types of Radiated Emissions Test Sites",
+      "paragraphs": [
+        "Open Area Test Site (OATS)"
+      ],
       "bullets": [],
       "tables": [],
       "images": []
@@ -186,8 +203,9 @@
       "images": []
     },
     {
-      "heading": "Enclosure Port",
+      "heading": "Limits and Methods for the Assessment of the Enclosure Port",
       "paragraphs": [
+        "Enclosure Port",
         "Radiated-field disturbance limits in the frequency range of 0.15 KHz to 1 GHz."
       ],
       "bullets": [],
@@ -362,5 +380,6 @@
   "wpType": "page",
   "datePublished": "2021-12-14T11:02:19+00:00",
   "dateModified": "2022-07-06T04:29:51+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/electric-power-supply-interface.webp"
+  "ogImage": "/wp-content/uploads/2021/12/electric-power-supply-interface.webp",
+  "heroAlt": "Conducted emission test with LISN – EMC/EMI Testing as per CISPR 11:2019"
 }

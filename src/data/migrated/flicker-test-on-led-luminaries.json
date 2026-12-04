@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/flicker-test-on-led-luminaries.webp",
-  "heroPortrait": "/images/page-heroes/flicker-test-on-led-luminaries-portrait.webp",
+  "heroPortrait": "/images/page-heroes/flicker-test-on-led-luminaries.webp",
   "generatedIntro": "/images/page-sections/flicker-test-on-led-luminaries-s1.webp",
   "generatedMid": "/images/page-sections/flicker-test-on-led-luminaries-s2.webp",
   "generatedSections": [
@@ -126,5 +126,6 @@
   "wpType": "post",
   "datePublished": "2019-04-26T04:23:04+00:00",
   "dateModified": "2019-05-24T08:44:25+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/Flicker-Test-on-LED-Luminaries.webp"
+  "ogImage": "/wp-content/uploads/2019/04/Flicker-Test-on-LED-Luminaries.webp",
+  "heroAlt": "Flicker test on an LED luminaire – Flicker Test on LED Luminaries"
 }

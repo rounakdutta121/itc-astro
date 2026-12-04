@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/geometrical-accuracy-test-as-per-is-14877.webp",
-  "heroPortrait": "/images/page-heroes/geometrical-accuracy-test-as-per-is-14877-portrait.webp",
+  "heroPortrait": "/images/page-heroes/geometrical-accuracy-test-as-per-is-14877.webp",
   "generatedIntro": "/images/page-sections/geometrical-accuracy-test-as-per-is-14877-s1.webp",
   "generatedMid": "/images/page-sections/geometrical-accuracy-test-as-per-is-14877-s2.webp",
   "generatedSections": [
@@ -192,5 +192,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-03-24T10:27:14+00:00",
-  "dateModified": "2023-03-24T10:27:15+00:00"
+  "dateModified": "2023-03-24T10:27:15+00:00",
+  "heroAlt": "Geometrical accuracy test on a machine tool"
 }

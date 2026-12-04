@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/importance-of-emi-emc-proof-pcb-design.webp",
-  "heroPortrait": "/images/page-heroes/importance-of-emi-emc-proof-pcb-design-portrait.webp",
+  "heroPortrait": "/images/page-heroes/importance-of-emi-emc-proof-pcb-design.webp",
   "generatedIntro": "/images/page-sections/importance-of-emi-emc-proof-pcb-design-s1.webp",
   "generatedMid": "/images/page-sections/importance-of-emi-emc-proof-pcb-design-s2.webp",
   "generatedSections": [
@@ -67,6 +67,27 @@
         "Helped numerous organizations achieve EMC/EMI compliance, resulting in improved product performance and reduced market risks.",
         "Published research papers on EMC/EMI in renowned journals, contributing to the advancement of the field.",
         "Received positive feedback and appreciation from students and clients for the ability to simplify complex concepts and provide practical solutions."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Course Outline:",
+      "paragraphs": [
+        "Introduction"
+      ],
+      "keep": [
+        "Introduction"
+      ],
+      "bullets": [
+        "What is EMI/EMC?",
+        "Consequences of EMI/EMC issues in PCBs",
+        "Impact of Layout on Product Compliance and Cost",
+        "Review of EMC Fundamentals",
+        "Regulatory Standards and Compliance",
+        "PCB Layout Considerations for EMI/EMC",
+        "EMI/EMC Design Techniques",
+        "EMI Sources and Mitigation Strategies"
       ],
       "tables": [],
       "images": []
@@ -148,7 +169,7 @@
   "images": [
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/0e17dfa12ae1.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Tweezers placing a chip on a circuit board, illustrating EMI/EMC-proof PCB design"
     },
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/89c621d399cf.webp",
@@ -160,17 +181,17 @@
     },
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/df644044791a.webp",
-      "alt": ""
+      "alt": "Diagram of PCB shielding cans, EMI gasket, ground trace and ground plane for EMI/EMC-proof layout"
     },
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/7b9c05b34e81.webp",
-      "alt": ""
+      "alt": "Diagram of PCB ground plane layout: not recommended versus recommended GND connection"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/0e17dfa12ae1.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Tweezers placing a chip on a circuit board, illustrating EMI/EMC-proof PCB design"
     },
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/89c621d399cf.webp",
@@ -182,11 +203,11 @@
     },
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/df644044791a.webp",
-      "alt": ""
+      "alt": "Diagram of PCB shielding cans, EMI gasket, ground trace and ground plane for EMI/EMC-proof layout"
     },
     {
       "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/7b9c05b34e81.webp",
-      "alt": ""
+      "alt": "Diagram of PCB ground plane layout: not recommended versus recommended GND connection"
     }
   ],
   "relatedLinks": [
@@ -296,5 +317,6 @@
   "wpType": "page",
   "datePublished": "2023-05-26T11:26:38+00:00",
   "dateModified": "2023-06-05T06:52:34+00:00",
-  "ogImage": "/wp-content/uploads/2023/05/2-Why-Its-Important-to-Avoid-Electromagnetic-Interference-1024x379.jpg"
+  "ogImage": "/wp-content/uploads/2023/05/2-Why-Its-Important-to-Avoid-Electromagnetic-Interference-1024x379.jpg",
+  "heroAlt": "EMC test chamber at ITC India – Importance of EMI/EMC-proof PCB Design"
 }

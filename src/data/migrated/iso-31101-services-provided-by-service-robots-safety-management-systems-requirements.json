@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements.webp",
-  "heroPortrait": "/images/page-heroes/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements.webp",
   "generatedIntro": "/images/page-sections/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements-s1.webp",
   "generatedMid": "/images/page-sections/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements-s2.webp",
   "generatedSections": [
@@ -87,11 +87,11 @@
     },
     {
       "src": "/images/migrated/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/ce2cad75c4eb.jpg",
-      "alt": "ISO 31101. Services provided by service robots - Safety management systems requirements"
+      "alt": "Robotic vacuum cleaner on a wooden floor, a service robot subject to ISO 31101 safety management requirements"
     },
     {
       "src": "/images/migrated/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/9f63946e7c93.jpg",
-      "alt": "ISO 31101. Services provided by service robots - Safety management systems requirements"
+      "alt": "Illustration of a delivery drone carrying a parcel over a city skyline, an example of service robots under ISO 31101"
     }
   ],
   "scrapedImages": [
@@ -101,11 +101,11 @@
     },
     {
       "src": "/images/migrated/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/ce2cad75c4eb.jpg",
-      "alt": "ISO 31101. Services provided by service robots - Safety management systems requirements"
+      "alt": "Robotic vacuum cleaner on a wooden floor, a service robot subject to ISO 31101 safety management requirements"
     },
     {
       "src": "/images/migrated/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/9f63946e7c93.jpg",
-      "alt": "ISO 31101. Services provided by service robots - Safety management systems requirements"
+      "alt": "Illustration of a delivery drone carrying a parcel over a city skyline, an example of service robots under ISO 31101"
     }
   ],
   "relatedLinks": [
@@ -215,5 +215,6 @@
   "wpType": "page",
   "datePublished": "2022-12-12T10:25:08+00:00",
   "dateModified": "2022-12-12T10:32:18+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/3936760-1024x594.jpg"
+  "ogImage": "/wp-content/uploads/2022/12/3936760-1024x594.jpg",
+  "heroAlt": "Industrial robot safety test cell – ISO 31101 – Services Provided by Service Robots – Safety Management Systems Requirements"
 }

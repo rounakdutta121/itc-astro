@@ -88,14 +88,17 @@ for (const p of [
   '/xyz-not-real/',
   '/vibration-testing/random-vibration/',
   '/drop-testing/',
-  '/slot-big-bass-bonanza-megaways/',
-  '/founding-of-youtube-a-short-history/',
-  '/digital-marketing-trends-that-still-matter-in-2026/',
   '/wp-content/uploads/not-a-real-file.pdf',
 ]) {
   const r = await expect(p, 404)
   const html = await r.text()
   if (!/<meta name="robots" content="noindex/.test(html)) fail(`${p}: 404 page is not noindex`)
+}
+// spam posts injected into the old WordPress site: 410 Gone from middleware.js (GO-LIVE check #8)
+for (const p of ['/slot-big-bass-bonanza-megaways/', '/founding-of-youtube-a-short-history/', '/digital-marketing-trends-that-still-matter-in-2026/']) {
+  const r = await expect(p, 410)
+  const html = await r.text()
+  if (!/<meta name="robots" content="noindex/.test(html)) fail(`${p}: 410 page is not noindex`)
 }
 const sm = await expect('/sitemap.xml', 200)
 const smText = await sm.text()

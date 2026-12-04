@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/laser-power-meter-calibration.webp",
-  "heroPortrait": "/images/page-heroes/laser-power-meter-calibration-portrait.webp",
+  "heroPortrait": "/images/page-heroes/laser-power-meter-calibration.webp",
   "generatedIntro": "/images/page-sections/laser-power-meter-calibration-s1.webp",
   "generatedMid": "/images/page-sections/laser-power-meter-calibration-s2.webp",
   "generatedSections": [
@@ -45,7 +45,9 @@
     },
     {
       "heading": "🛠️ A Step-by-Step Calibration Flowchart: From Novice to Pro",
-      "paragraphs": [],
+      "paragraphs": [
+        "A Brief Flow of Laser Meter Calibration"
+      ],
       "bullets": [
         "Calculating the Calibration Factor The difference between the reference meter and your power meter is the calibration factor. Some meters allow you to input this factor directly, while others may require you to apply it during data analysis."
       ],
@@ -144,5 +146,6 @@
   "wpType": "post",
   "datePublished": "2025-04-17T04:37:01+00:00",
   "dateModified": "2025-04-17T04:37:03+00:00",
-  "ogImage": "/wp-content/uploads/2025/04/ChatGPT-Image-Apr-17-2025-09_35_51-AM-1-1024x1024.webp"
+  "ogImage": "/wp-content/uploads/2025/04/laser-power-meter-calibration-share-image.webp",
+  "heroAlt": "Optical radiation safety measurement – Laser Power Meter Calibration"
 }

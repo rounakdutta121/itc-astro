@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/secondary-cells-and-batteries.webp",
-  "heroPortrait": "/images/page-heroes/secondary-cells-and-batteries-portrait.webp",
+  "heroPortrait": "/images/page-heroes/secondary-cells-and-batteries.webp",
   "generatedIntro": "/images/page-sections/secondary-cells-and-batteries-s1.webp",
   "generatedMid": "/images/page-sections/secondary-cells-and-batteries-s2.webp",
   "generatedSections": [
@@ -249,5 +249,6 @@
   "wpType": "post",
   "datePublished": "2019-04-23T04:48:38+00:00",
   "dateModified": "2019-05-24T08:37:25+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/Secondary-cells-and-batteries.webp"
+  "ogImage": "/wp-content/uploads/2019/04/Secondary-cells-and-batteries.webp",
+  "heroAlt": "Lead-acid battery capacity test setup – Secondary cells and batteries"
 }

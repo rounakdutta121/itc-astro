@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing.webp",
   "generatedIntro": "/images/page-sections/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing-s2.webp",
   "generatedSections": [
@@ -115,11 +115,11 @@
   "images": [
     {
       "src": "/images/migrated/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/288a81f1bf23.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Technician checking a small electronic device with a digital multimeter"
     },
     {
       "src": "/images/migrated/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/31a108bcf70b.jpg",
-      "alt": "IEC 61326 electromagnetic compatibility (EMC) for electrical equipment testing"
+      "alt": "Gloved hands probing a circuit board, part of IEC 61326 EMC testing of electrical equipment"
     },
     {
       "src": "/images/migrated/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/1be46fa4f458.jpg",
@@ -129,11 +129,11 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/288a81f1bf23.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Technician checking a small electronic device with a digital multimeter"
     },
     {
       "src": "/images/migrated/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/31a108bcf70b.jpg",
-      "alt": "IEC 61326 electromagnetic compatibility (EMC) for electrical equipment testing"
+      "alt": "Gloved hands probing a circuit board, part of IEC 61326 EMC testing of electrical equipment"
     },
     {
       "src": "/images/migrated/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/1be46fa4f458.jpg",
@@ -247,5 +247,6 @@
   "wpType": "page",
   "datePublished": "2023-04-24T10:03:03+00:00",
   "dateModified": "2023-04-24T10:03:04+00:00",
-  "ogImage": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-1024x683.jpg"
+  "ogImage": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-1024x683.jpg",
+  "heroAlt": "EMC test chamber at ITC India – IEC 61326 Electromagnetic Compatibility (EMC) for Electrical Equipment Testing"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61537-testing-ensuring-reliability-in-cable-tray-systems.webp",
-  "heroPortrait": "/images/page-heroes/iec-61537-testing-ensuring-reliability-in-cable-tray-systems-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61537-testing-ensuring-reliability-in-cable-tray-systems.webp",
   "generatedIntro": "/images/page-sections/iec-61537-testing-ensuring-reliability-in-cable-tray-systems-s1.webp",
   "generatedMid": "/images/page-sections/iec-61537-testing-ensuring-reliability-in-cable-tray-systems-s2.webp",
   "generatedSections": [
@@ -165,5 +165,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2025-04-23T07:16:16+00:00",
-  "dateModified": "2025-04-23T07:16:19+00:00"
+  "dateModified": "2025-04-23T07:16:19+00:00",
+  "heroAlt": "Cable tray safe working load test – IEC 61537 Testing: Ensuring Reliability in Cable Tray Systems"
 }

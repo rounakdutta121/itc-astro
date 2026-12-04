@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-en-60073.webp",
-  "heroPortrait": "/images/page-heroes/iec-en-60073-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-en-60073.webp",
   "generatedIntro": "/images/page-sections/iec-en-60073-s1.webp",
   "generatedMid": "/images/page-sections/iec-en-60073-s2.webp",
   "generatedSections": [
@@ -162,7 +162,10 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "keep": [
+        "There are 3 indication modes"
+      ]
     }
   ],
   "images": [
@@ -186,5 +189,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-08-11T11:19:40+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/IEC-EN-60073.webp"
+  "ogImage": "/wp-content/uploads/2017/08/IEC-EN-60073.webp",
+  "heroAlt": "Switchgear panel temperature-rise test – IEC/ EN 60073"
 }

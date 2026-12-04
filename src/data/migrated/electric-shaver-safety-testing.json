@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electric-shaver-safety-testing.webp",
-  "heroPortrait": "/images/page-heroes/electric-shaver-safety-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electric-shaver-safety-testing.webp",
   "generatedIntro": "/images/page-sections/electric-shaver-safety-testing-s1.webp",
   "generatedMid": "/images/page-sections/electric-shaver-safety-testing-s2.webp",
   "generatedSections": [
@@ -359,5 +359,8 @@
   "wpType": "page",
   "datePublished": "2026-05-21T16:52:12+00:00",
   "dateModified": "2026-10-14T05:07:02+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-60335-2-8-Shaver-Safety-Testing-1024x577.webp"
+  "ogImage": "/og/electric-shaver-safety-testing.jpg",
+  "heroAlt": "Electric shaver connected to a meter during a safety test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/emc-emi-testing.webp",
-  "heroPortrait": "/images/page-heroes/emc-emi-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/emc-emi-testing.webp",
   "generatedIntro": "/images/page-sections/emc-emi-testing-s1.webp",
   "generatedMid": "/images/page-sections/emc-emi-testing-s2.webp",
   "generatedSections": [
@@ -82,20 +82,28 @@
     {
       "heading": "What is EMC (Electro Magnetic Compatibility)?",
       "paragraphs": [
-        "EMC: EMC is defined as the ability of electronic and communication equipment to be able to operate satisfactorily in the presence of interference and not be a source of interference to nearby equipment."
+        "EMC: EMC is defined as the ability of electronic and communication equipment to be able to operate satisfactorily in the presence of interference and not be a source of interference to nearby equipment.",
+        "EMI EMC Testing Overview"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "EMI EMC Testing Overview"
+      ]
     },
     {
       "heading": "EMC = EME + EMI",
       "paragraphs": [
-        "EME: Electromagnetic Emission (Interference), EMI: Electromagnetic Immunity."
+        "EME: Electromagnetic Emission (Interference), EMI: Electromagnetic Immunity.",
+        "Effects of EME/EM Interference"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Effects of EME/EM Interference"
+      ]
     },
     {
       "heading": "1. Equipment to equipment",
@@ -138,6 +146,13 @@
       "images": []
     },
     {
+      "heading": "List of EME and EMI Tests",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Electro Static Discharge",
       "paragraphs": [],
       "bullets": [
@@ -158,7 +173,10 @@
       ],
       "bullets": [
         "emissions testing",
-        "susceptibility testing."
+        "susceptibility testing.",
+        "Electromagnetic Coupling",
+        "Radiated Immunity",
+        "Conductive Immunity"
       ],
       "tables": [],
       "images": []
@@ -189,12 +207,15 @@
       "images": []
     },
     {
-      "heading": "EMC Pre-Compliance Testing",
+      "heading": "How to Prepare for EMC Testing? – EMC Pre-Compliance Testing",
       "paragraphs": [
         "To improve your chances of succeeding in an EMC Test, pre-compliance testing is a great approach. It is true that most of the companies don’t do any pre-compliance testing before sending their products to a test lab and some even succeed in clearing the EMC Test in their first go. However, this does not reduce the importance of this step and the fact that, the chances of failing the test can induce additional cost and delays for the company, cannot be ignored.",
         "A few things that one must consider while choosing a pre-compliance option are:"
       ],
-      "bullets": [],
+      "bullets": [
+        "Time: What will be the duration of the pre-compliance test?",
+        "Chances of Failure: What are the likely failure modes of your product?"
+      ],
       "tables": [],
       "images": []
     },
@@ -202,7 +223,8 @@
       "heading": "Expertise: What training you need to be well versed with the technology?",
       "paragraphs": [],
       "bullets": [
-        "Return on Investment: What kind of ROI you seek in terms of money and time you invest in a pre-compliance option?"
+        "Return on Investment: What kind of ROI you seek in terms of money and time you invest in a pre-compliance option?",
+        "Budget: How much will it cost to rent or buy the pre-compliance solution?"
       ],
       "tables": [],
       "images": []
@@ -210,13 +232,18 @@
     {
       "heading": "EMI EMC Pre-Compliance Testing Options available for You:",
       "paragraphs": [
-        "Generally there are 3 types of pre-compliance options which are available to you:"
+        "Generally there are 3 types of pre-compliance options which are available to you:",
+        "EMI Radiated Emission"
       ],
       "bullets": [
-        "A lab"
+        "A lab",
+        "Your Office"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "EMI Radiated Emission"
+      ]
     },
     {
       "heading": "Equipment Co-op",
@@ -246,13 +273,24 @@
     },
     {
       "heading": "EMC EMI testing standard :CISPR 16",
-      "paragraphs": [],
+      "paragraphs": [
+        "CISPR 16- A EMI EMC testing standard"
+      ],
       "bullets": [],
       "tables": [],
       "images": []
     },
     {
       "heading": "EMI EMC standard for testing: IEC 61000",
+      "paragraphs": [
+        "EMI EMC Testing Standard – IEC 61000 series of standards"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Product families of EMC standards (TCs, CISPR, SCs",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
@@ -270,7 +308,7 @@
     },
     {
       "src": "/images/migrated/emc-emi-testing/8ed17f80d364.jpg",
-      "alt": "EMC pre-compliance testing"
+      "alt": "EMC pre-compliance testing setup with laptop spectrum display, analyser and log-periodic antenna"
     },
     {
       "src": "/images/migrated/emc-emi-testing/4d903a8f8cac.webp",
@@ -292,7 +330,7 @@
     },
     {
       "src": "/images/migrated/emc-emi-testing/8ed17f80d364.jpg",
-      "alt": "EMC pre-compliance testing"
+      "alt": "EMC pre-compliance testing setup with laptop spectrum display, analyser and log-periodic antenna"
     },
     {
       "src": "/images/migrated/emc-emi-testing/4d903a8f8cac.webp",
@@ -410,5 +448,8 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:20:33+00:00",
   "dateModified": "2024-09-17T06:50:20+00:00",
-  "ogImage": "/wp-content/uploads/2019/01/emc-testing.webp"
+  "ogImage": "/og/emc-emi-testing.jpg",
+  "heroAlt": "EMC test chamber at ITC India – EMC / EMI Testing Laboratory in India",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

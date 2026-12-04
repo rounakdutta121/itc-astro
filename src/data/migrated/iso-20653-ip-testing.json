@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iso-20653-ip-testing.webp",
-  "heroPortrait": "/images/page-heroes/iso-20653-ip-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iso-20653-ip-testing.webp",
   "generatedIntro": "/images/page-sections/iso-20653-ip-testing-s1.webp",
   "generatedMid": "/images/page-sections/iso-20653-ip-testing-s2.webp",
   "generatedSections": [
@@ -161,8 +161,9 @@
       "images": []
     },
     {
-      "heading": "Before submitting a product, manufacturers should provide",
+      "heading": "Preparing for ISO 20653 IP Testing",
       "paragraphs": [
+        "Before submitting a product, manufacturers should provide",
         "Providing these details helps establish the correct test configuration before laboratory evaluation begins."
       ],
       "bullets": [
@@ -248,13 +249,13 @@
   "images": [
     {
       "src": "/images/migrated/iso-20653-ip-testing/005ea43ef3ae.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India ISO 20653 IP testing banner showing a car under water spray in an automotive ingress protection test chamber"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iso-20653-ip-testing/005ea43ef3ae.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India ISO 20653 IP testing banner showing a car under water spray in an automotive ingress protection test chamber"
     }
   ],
   "relatedLinks": [
@@ -364,5 +365,6 @@
   "wpType": "page",
   "datePublished": "2026-04-30T05:30:28+00:00",
   "dateModified": "2026-10-13T11:35:54+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/ISO-20653-Automotive-Water-Testing-Banner-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/ISO-20653-Automotive-Water-Testing-Banner-1024x576.webp",
+  "heroAlt": "IP ingress protection test chamber – ISO 20653 IP Testing for Automotive Electrical Equipment"
 }

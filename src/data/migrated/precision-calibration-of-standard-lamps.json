@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/precision-calibration-of-standard-lamps.webp",
-  "heroPortrait": "/images/page-heroes/precision-calibration-of-standard-lamps-portrait.webp",
+  "heroPortrait": "/images/page-heroes/precision-calibration-of-standard-lamps.webp",
   "generatedIntro": "/images/page-sections/precision-calibration-of-standard-lamps-s1.webp",
   "generatedMid": "/images/page-sections/precision-calibration-of-standard-lamps-s2.webp",
   "generatedSections": [
@@ -26,7 +26,8 @@
       "heading": "Overview",
       "paragraphs": [
         "Introduction",
-        "Standard lamps serve as essential reference sources for accurate light measurements in scientific, industrial, and commercial applications. To ensure their reliability, precise calibration is required, linking their output to internationally recognized measurement standards. This guide explores the best practices, methodologies, and considerations for calibrating standard lamps with high accuracy."
+        "Standard lamps serve as essential reference sources for accurate light measurements in scientific, industrial, and commercial applications. To ensure their reliability, precise calibration is required, linking their output to internationally recognized measurement standards. This guide explores the best practices, methodologies, and considerations for calibrating standard lamps with high accuracy.",
+        "Why Calibrate Standard Lamps?"
       ],
       "bullets": [],
       "tables": [],
@@ -108,21 +109,21 @@
   "images": [
     {
       "src": "/images/migrated/precision-calibration-of-standard-lamps/7fe66de8d265.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Halogen standard lamp on E27 base with calibration label, used for precision calibration of standard lamps"
     },
     {
       "src": "/images/migrated/precision-calibration-of-standard-lamps/89beccb9992e.webp",
-      "alt": ""
+      "alt": "Integrating sphere and spectroradiometer with spectrum display for standard lamp calibration"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/precision-calibration-of-standard-lamps/7fe66de8d265.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Halogen standard lamp on E27 base with calibration label, used for precision calibration of standard lamps"
     },
     {
       "src": "/images/migrated/precision-calibration-of-standard-lamps/89beccb9992e.webp",
-      "alt": ""
+      "alt": "Integrating sphere and spectroradiometer with spectrum display for standard lamp calibration"
     }
   ],
   "relatedLinks": [],
@@ -135,5 +136,6 @@
   "wpType": "post",
   "datePublished": "2025-04-07T08:17:55+00:00",
   "dateModified": "2025-04-07T08:25:05+00:00",
-  "ogImage": "/wp-content/uploads/2025/04/87391c2a-b3a6-448e-afad-e287c901c882-768x1024.jpg"
+  "ogImage": "/wp-content/uploads/2025/04/87391c2a-b3a6-448e-afad-e287c901c882-768x1024.jpg",
+  "heroAlt": "Standard lamp calibration with an integrating sphere – Precision Calibration of Standard Lamps"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip-67-waterproof-testing.webp",
-  "heroPortrait": "/images/page-heroes/ip-67-waterproof-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip-67-waterproof-testing.webp",
   "generatedIntro": "/images/page-sections/ip-67-waterproof-testing-s1.webp",
   "generatedMid": "/images/page-sections/ip-67-waterproof-testing-s2.webp",
   "generatedSections": [
@@ -46,11 +46,15 @@
       "heading": "Why is it important?",
       "paragraphs": [
         "It is estimated that 60% of Americans own at least one smart device, and that number is only growing. With the increase in popularity of smart devices, there has also been an increase in the number of waterproof cases and accessories available on the market. While many people believe that their smart device is safe from water damage as long as it is in a waterproof case, this is not always the case. Even when a phone or tablet is in a waterproof case, there is still the potential for water damage to occur if the case is not properly sealed. This is where IP 67 waterproof testing comes in. IP waterproof testing, also known as Ingress Protection testing, is a way to test how well a product protects against water and dust ingress.",
-        "This type of testing is important for companies who manufacture waterproof cases and accessories as well as for consumers who want to make sure their investment is protected. IP waterproof testing uses a numeric system to rate the level of protection a product offers against water and dust ingress. The two numbers represent different levels of protection; the first number represents protection against solid objects, while the second number represents protection against liquids. For example:- A product with an IP rating of 67 would offer better protection against dust and water than a product with an IP rating of 65. The higher the number, the better the protection. When choosing a waterproof case or accessory for your smart device, be sure to check the IP rating to"
+        "This type of testing is important for companies who manufacture waterproof cases and accessories as well as for consumers who want to make sure their investment is protected. IP waterproof testing uses a numeric system to rate the level of protection a product offers against water and dust ingress. The two numbers represent different levels of protection; the first number represents protection against solid objects, while the second number represents protection against liquids. For example:- A product with an IP rating of 67 would offer better protection against dust and water than a product with an IP rating of 65. The higher the number, the better the protection. When choosing a waterproof case or accessory for your smart device, be sure to check the IP rating to",
+        "waterproof accessory"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "waterproof accessory"
+      ]
     },
     {
       "heading": "How is it done?",
@@ -234,5 +238,8 @@
   "wpType": "page",
   "datePublished": "2022-12-28T07:53:34+00:00",
   "dateModified": "2022-12-28T07:53:35+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/tznl8vbnuu-683x1024.jpg"
+  "ogImage": "/og/ip-67-waterproof-testing.jpg",
+  "heroAlt": "IP67 immersion test – IP 67 Waterproof Testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

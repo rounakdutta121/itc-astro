@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/is-9537-conduits-testing.webp",
-  "heroPortrait": "/images/page-heroes/is-9537-conduits-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/is-9537-conduits-testing.webp",
   "generatedIntro": "/images/page-sections/is-9537-conduits-testing-s1.webp",
   "generatedMid": "/images/page-sections/is-9537-conduits-testing-s2.webp",
   "generatedSections": [
@@ -83,5 +83,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2019-01-19T05:14:20+00:00",
-  "dateModified": "2019-05-24T08:47:30+00:00"
+  "dateModified": "2019-05-24T08:47:30+00:00",
+  "heroAlt": "Conduit compression test – IS 9537 conduits testing"
 }

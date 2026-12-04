@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ul-50e-testing.webp",
-  "heroPortrait": "/images/page-heroes/ul-50e-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ul-50e-testing.webp",
   "generatedIntro": "/images/page-sections/ul-50e-testing-s1.webp",
   "generatedMid": "/images/page-sections/ul-50e-testing-s2.webp",
   "generatedSections": [
@@ -174,13 +174,13 @@
   "images": [
     {
       "src": "/images/migrated/ul-50e-testing/3e260f36e28f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India UL 50E enclosure testing banner with an electrical enclosure under water spray and test icons"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/ul-50e-testing/3e260f36e28f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India UL 50E enclosure testing banner with an electrical enclosure under water spray and test icons"
     }
   ],
   "relatedLinks": [
@@ -290,5 +290,6 @@
   "wpType": "page",
   "datePublished": "2026-07-14T08:23:02+00:00",
   "dateModified": "2026-10-14T04:22:19+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/UL-50E-Enclosure-Testing-Banner-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/UL-50E-Enclosure-Testing-Banner-1024x578.webp",
+  "heroAlt": "Electrical enclosure test – UL 50E Testing Services for Electrical Enclosures"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/safety-standard-as-per-iec-60335-8.webp",
-  "heroPortrait": "/images/page-heroes/safety-standard-as-per-iec-60335-8-portrait.webp",
+  "heroPortrait": "/images/page-heroes/safety-standard-as-per-iec-60335-8.webp",
   "generatedIntro": "/images/page-sections/safety-standard-as-per-iec-60335-8-s1.webp",
   "generatedMid": "/images/page-sections/safety-standard-as-per-iec-60335-8-s2.webp",
   "generatedSections": [
@@ -63,21 +63,21 @@
   "images": [
     {
       "src": "/images/migrated/safety-standard-as-per-iec-60335-8/3defa5718b5b.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Group of household appliances including refrigerators, washing machine and oven"
     },
     {
       "src": "/images/migrated/safety-standard-as-per-iec-60335-8/001be1300b5c.webp",
-      "alt": "SAFETY STANDARD AS PER IEC 60335-8"
+      "alt": "Espresso machine, toaster, blender, kettle and microwave, household appliances covered by IEC 60335 safety testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/safety-standard-as-per-iec-60335-8/3defa5718b5b.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Group of household appliances including refrigerators, washing machine and oven"
     },
     {
       "src": "/images/migrated/safety-standard-as-per-iec-60335-8/001be1300b5c.webp",
-      "alt": "SAFETY STANDARD AS PER IEC 60335-8"
+      "alt": "Espresso machine, toaster, blender, kettle and microwave, household appliances covered by IEC 60335 safety testing"
     }
   ],
   "relatedLinks": [
@@ -187,5 +187,6 @@
   "wpType": "page",
   "datePublished": "2023-08-18T06:55:54+00:00",
   "dateModified": "2023-08-18T06:56:00+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/Capture-2.webp"
+  "ogImage": "/wp-content/uploads/2023/08/Capture-2.webp",
+  "heroAlt": "Household appliance safety testing – Safety Standard as per IEC 60335-8"
 }

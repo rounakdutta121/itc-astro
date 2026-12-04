@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/sodium-ion-cell-battery-testing.webp",
-  "heroPortrait": "/images/page-heroes/sodium-ion-cell-battery-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/sodium-ion-cell-battery-testing.webp",
   "generatedIntro": "/images/page-sections/sodium-ion-cell-battery-testing-s1.webp",
   "generatedMid": "/images/page-sections/sodium-ion-cell-battery-testing-s2.webp",
   "generatedSections": [
@@ -86,37 +86,37 @@
   "images": [
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/519983492b9d.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Green rechargeable battery with recycling symbol among silver cells, showing benefits of sodium-ion batteries"
     },
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/cc86ff1cdb41.webp",
-      "alt": ""
+      "alt": "Rows of cylindrical sodium-ion cells on a battery production line"
     },
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/86e4ddb1b03e.webp",
-      "alt": ""
+      "alt": "Row of cylindrical cells with a green recyclable battery, representing sodium-ion cell and battery testing"
     },
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/b9d0326a3a6b.webp",
-      "alt": ""
+      "alt": "Large green-wrapped cylindrical battery cell with terminal end and insulating cap"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/519983492b9d.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Green rechargeable battery with recycling symbol among silver cells, showing benefits of sodium-ion batteries"
     },
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/cc86ff1cdb41.webp",
-      "alt": ""
+      "alt": "Rows of cylindrical sodium-ion cells on a battery production line"
     },
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/86e4ddb1b03e.webp",
-      "alt": ""
+      "alt": "Row of cylindrical cells with a green recyclable battery, representing sodium-ion cell and battery testing"
     },
     {
       "src": "/images/migrated/sodium-ion-cell-battery-testing/b9d0326a3a6b.webp",
-      "alt": ""
+      "alt": "Large green-wrapped cylindrical battery cell with terminal end and insulating cap"
     }
   ],
   "relatedLinks": [
@@ -226,5 +226,6 @@
   "wpType": "page",
   "datePublished": "2023-03-31T09:03:30+00:00",
   "dateModified": "2023-03-31T09:03:31+00:00",
-  "ogImage": "/wp-content/uploads/2023/03/3d-recycle-batteries-1024x805.jpg"
+  "ogImage": "/wp-content/uploads/2023/03/3d-recycle-batteries-1024x805.jpg",
+  "heroAlt": "Sodium-ion cells on a battery cycler – Sodium-ion Cell/Battery Testing"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60601-1-2-emc-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-60601-1-2-emc-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-1-2-emc-testing.webp",
   "generatedIntro": "/images/page-sections/iec-60601-1-2-emc-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-60601-1-2-emc-testing-s2.webp",
   "generatedSections": [
@@ -369,5 +369,6 @@
   "wpType": "page",
   "datePublished": "2026-02-18T06:29:39+00:00",
   "dateModified": "2026-10-13T11:10:59+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-60601-1-2-EMC-Medical-Testing-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-60601-1-2-EMC-Medical-Testing-1024x576.webp",
+  "heroAlt": "EMC test of a medical device – IEC 60601-1-2 EMC Testing for Medical Electrical Equipment"
 }

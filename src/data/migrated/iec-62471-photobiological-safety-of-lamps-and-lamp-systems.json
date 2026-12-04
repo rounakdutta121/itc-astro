@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-62471-photobiological-safety-of-lamps-and-lamp-systems.webp",
-  "heroPortrait": "/images/page-heroes/iec-62471-photobiological-safety-of-lamps-and-lamp-systems-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-62471-photobiological-safety-of-lamps-and-lamp-systems.webp",
   "generatedIntro": "/images/page-sections/iec-62471-photobiological-safety-of-lamps-and-lamp-systems-s1.webp",
   "generatedMid": "/images/page-sections/iec-62471-photobiological-safety-of-lamps-and-lamp-systems-s2.webp",
   "generatedSections": [
@@ -91,11 +91,11 @@
   "images": [
     {
       "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/e73294492946.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Pile of compact fluorescent and LED lamps"
     },
     {
       "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/79c69d2d0414.jpg",
-      "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
+      "alt": "Glowing filament lamp, one of the lamp types assessed for IEC 62471 photobiological safety"
     },
     {
       "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/ae5612a37884.jpg",
@@ -105,11 +105,11 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/e73294492946.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Pile of compact fluorescent and LED lamps"
     },
     {
       "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/79c69d2d0414.jpg",
-      "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
+      "alt": "Glowing filament lamp, one of the lamp types assessed for IEC 62471 photobiological safety"
     },
     {
       "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/ae5612a37884.jpg",
@@ -223,5 +223,8 @@
   "wpType": "page",
   "datePublished": "2023-03-15T12:30:36+00:00",
   "dateModified": "2023-03-15T12:30:37+00:00",
-  "ogImage": "/wp-content/uploads/2023/03/7437499-1024x682.jpg"
+  "ogImage": "/og/iec-62471-photobiological-safety-of-lamps-and-lamp-systems.jpg",
+  "heroAlt": "Lamp aimed at an optical detector for photobiological safety measurement",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -31,7 +31,8 @@
       "heading": "Overview",
       "paragraphs": [
         "IEC 60601-2-21:2020 is a key safety standard for infant radiant warmers used in healthcare facilities. The technical committee is responsible for developing these standards and making sure they are in compliance with the latest international regulations.",
-        "As technology advances, so too do the requirements of IEC 60601-2-21:2020. This blog post will explore what this standard entails and how it impacts the safety and essential performance of infant radiant warmers. We’ll also discuss the importance of keeping up with this standard as well as its impact on medical device manufacturers."
+        "As technology advances, so too do the requirements of IEC 60601-2-21:2020. This blog post will explore what this standard entails and how it impacts the safety and essential performance of infant radiant warmers. We’ll also discuss the importance of keeping up with this standard as well as its impact on medical device manufacturers.",
+        "IEC 60601-2-21:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant radiant warmers"
       ],
       "bullets": [],
       "tables": [],
@@ -240,5 +241,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-01-14T06:36:57+00:00",
-  "dateModified": "2023-01-14T06:36:58+00:00"
+  "dateModified": "2023-01-14T06:36:58+00:00",
+  "heroAlt": "Infant radiant warmer set up for an IEC 60601-2-21 safety test"
 }

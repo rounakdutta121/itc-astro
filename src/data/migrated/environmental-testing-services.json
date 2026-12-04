@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/environmental-testing-services.webp",
-  "heroPortrait": "/images/page-heroes/environmental-testing-services-portrait.webp",
+  "heroPortrait": "/images/page-heroes/environmental-testing-services.webp",
   "generatedIntro": "/images/page-sections/environmental-testing-services-s1.webp",
   "generatedMid": "/images/page-sections/environmental-testing-services-s2.webp",
   "generatedSections": [
@@ -24,11 +24,15 @@
   "description": "ITC India provide Environmental Testing like Dry heat ,Dry Cold, Damp heat (Steady state), Damp heat(Cyclic) Damp heat Composite, Temperature cycling/change",
   "sections": [
     {
-      "heading": "JS 55555 Testing",
+      "heading": "JSS 55555 testing",
       "paragraphs": [
         "ITC can do Electrical Safety testing against Environmental Testing equipment against following types of products/standards:"
       ],
-      "bullets": [],
+      "bullets": [
+        "IEC 60068-2-56",
+        "IEC 60068-2-61",
+        "IEC 60068-3-4"
+      ],
       "tables": [
         {
           "headers": [
@@ -116,11 +120,15 @@
     {
       "heading": "Vibration Testing and Product Quality",
       "paragraphs": [
-        "The design weaknesses which can be only known while the product is in transit or use can be easily revealed beforehand with the vibration tests. Tests like BSR (buzz, squeak and rattle) help in detecting the development of unwanted noise in vehicle interiors. For environmental testing like HALT and HASS, it is essential to integrate vibration testing and environmental chambers for additional expansion stresses of rapid cooling and heating."
+        "The design weaknesses which can be only known while the product is in transit or use can be easily revealed beforehand with the vibration tests. Tests like BSR (buzz, squeak and rattle) help in detecting the development of unwanted noise in vehicle interiors. For environmental testing like HALT and HASS, it is essential to integrate vibration testing and environmental chambers for additional expansion stresses of rapid cooling and heating.",
+        "Types of Vibration Testing"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Types of Vibration Testing"
+      ]
     },
     {
       "heading": "Some common vibration tests are",
@@ -148,6 +156,22 @@
         "Standards",
         "The international standards as per which ITC India Lab conducts testing include:"
       ],
+      "bullets": [
+        "IEC 60945, Section 8.3"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Temperature Humidity Testing",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "High Accelerated Stress Testing – HAST Testing",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -169,7 +193,14 @@
         "Energy",
         "Aerospace",
         "Telecommunications",
-        "Defense"
+        "Defense",
+        "Pharmaceutical Containers",
+        "Glazing Products",
+        "Batteries and Solar Panels",
+        "Adhesives and Caulking",
+        "Electrical Components",
+        "Military Munitions and Weapons",
+        "Engine Assemblies"
       ],
       "tables": [],
       "images": []
@@ -209,7 +240,7 @@
       "images": []
     },
     {
-      "heading": "JS 55555 Testing",
+      "heading": "JSS 55555 testing",
       "paragraphs": [
         "Also known as ‘Penta-Five Test’, JS 55555 Testing is a test method which is globally accepted as a performance test in the range of consumer and industrial products market. It is an antifungal product test for electronics and is used to determine the electrical and electronic equipment’s resistance against the growth of mold.",
         "The JS 55555 standard has a total of 31 tests which can be conducted as per requirement to test the electrical and electronic equipment’s resistance against mold growth.",
@@ -232,7 +263,7 @@
   "images": [
     {
       "src": "/images/migrated/environmental-testing-services/4697f30e2c3a.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Walk-in climatic chamber with double doors used for environmental testing of large products"
     },
     {
       "src": "/images/migrated/environmental-testing-services/a415eafbf6e3.webp",
@@ -242,7 +273,7 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/environmental-testing-services/4697f30e2c3a.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Walk-in climatic chamber with double doors used for environmental testing of large products"
     },
     {
       "src": "/images/migrated/environmental-testing-services/a415eafbf6e3.webp",
@@ -356,7 +387,8 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:20:43+00:00",
   "dateModified": "2020-12-05T07:18:18+00:00",
-  "ogImage": "/wp-content/uploads/2015/03/Environmental-Testing-Services-for-Electrical-Products.jpg",
-  "ogImageWidth": 1024,
-  "ogImageHeight": 768
+  "ogImage": "/og/environmental-testing-services.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "heroAlt": "Climatic chamber with a sample inside during environmental testing"
 }

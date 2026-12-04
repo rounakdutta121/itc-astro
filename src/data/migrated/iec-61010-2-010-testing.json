@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61010-2-010-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-61010-2-010-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61010-2-010-testing.webp",
   "generatedIntro": "/images/page-sections/iec-61010-2-010-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-61010-2-010-testing-s2.webp",
   "generatedSections": [
@@ -332,5 +332,6 @@
   "wpType": "page",
   "datePublished": "2026-07-06T05:34:42+00:00",
   "dateModified": "2026-10-14T04:50:02+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-2-010-Laboratory-Equipment-Testing-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-2-010-Laboratory-Equipment-Testing-1024x578.webp",
+  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-010 Testing Laboratory in India"
 }

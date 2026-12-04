@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing.webp",
   "generatedIntro": "/images/page-sections/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing-s2.webp",
   "generatedSections": [
@@ -222,5 +222,6 @@
   "wpType": "page",
   "datePublished": "2023-07-19T09:49:36+00:00",
   "dateModified": "2023-07-19T09:49:42+00:00",
-  "ogImage": "/wp-content/uploads/2023/07/ice-cube-maker.webp"
+  "ogImage": "/wp-content/uploads/2023/07/ice-cube-maker.webp",
+  "heroAlt": "Refrigerator performance and safety test – IEC 60335-2-89 Commercial Refrigerating Appliances and Ice-Makers Testing"
 }

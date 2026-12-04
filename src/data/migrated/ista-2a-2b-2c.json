@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ista-2a-2b-2c.webp",
-  "heroPortrait": "/images/page-heroes/ista-2a-2b-2c-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ista-2a-2b-2c.webp",
   "generatedIntro": "/images/page-sections/ista-2a-2b-2c-s1.webp",
   "generatedMid": "/images/page-sections/ista-2a-2b-2c-s2.webp",
   "generatedSections": [
@@ -25,11 +25,15 @@
     {
       "heading": "Overview",
       "paragraphs": [
-        "ISTA stands for International Safe Transit Association, an organization dedicated to developing standards and guidelines for packaging and shipping. ISTA has established a series of protocols known as test procedures to evaluate the performance of various packaging systems under different transportation conditions. The numbers following “ISTA” represent different levels of severity, with higher numbers indicating more rigorous testing requirements. In the case of ISTA 2A/ 2B/ 2C, these are simulation-based tests designed to assess package integrity under typical shipping conditions. ISTA 2A represents a moderate testing level conducted on individual packaged-products using a compression test machine. This simulates stacking forces during transport and storage. On the other hand, ISTA 2B involves performing tests on unitized loads or pallets rather than individual products. This addresses potential damages caused by handling equipment or improper loading techniques. ISTA 2C focuses specifically on packages containing electronics or fragile items sensitive to vibrations commonly encountered during transportation. By subjecting packages to these rigorous tests, companies can identify vulnerabilities in their packaging designs and make necessary adjustments before shipment – ultimately ensuring that your products arrive intact at their destination!"
+        "ISTA stands for International Safe Transit Association, an organization dedicated to developing standards and guidelines for packaging and shipping. ISTA has established a series of protocols known as test procedures to evaluate the performance of various packaging systems under different transportation conditions. The numbers following “ISTA” represent different levels of severity, with higher numbers indicating more rigorous testing requirements. In the case of ISTA 2A/ 2B/ 2C, these are simulation-based tests designed to assess package integrity under typical shipping conditions. ISTA 2A represents a moderate testing level conducted on individual packaged-products using a compression test machine. This simulates stacking forces during transport and storage. On the other hand, ISTA 2B involves performing tests on unitized loads or pallets rather than individual products. This addresses potential damages caused by handling equipment or improper loading techniques. ISTA 2C focuses specifically on packages containing electronics or fragile items sensitive to vibrations commonly encountered during transportation. By subjecting packages to these rigorous tests, companies can identify vulnerabilities in their packaging designs and make necessary adjustments before shipment – ultimately ensuring that your products arrive intact at their destination!",
+        "COMPILED BOXES"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "COMPILED BOXES"
+      ]
     },
     {
       "heading": "What are the benefits of ISTA 2A/ 2B/ 2C?",
@@ -178,5 +182,8 @@
   "wpType": "page",
   "datePublished": "2023-08-17T08:32:18+00:00",
   "dateModified": "2023-08-17T08:32:24+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/e_drkdbhxk4-683x1024.jpg"
+  "ogImage": "/og/ista-2a-2b-2c.jpg",
+  "heroAlt": "Carton under a compression platen for a packaging test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

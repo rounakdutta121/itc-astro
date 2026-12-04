@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/smp-10-calibration-pyranometer.webp",
-  "heroPortrait": "/images/page-heroes/smp-10-calibration-pyranometer-portrait.webp",
+  "heroPortrait": "/images/page-heroes/smp-10-calibration-pyranometer.webp",
   "generatedIntro": "/images/page-sections/smp-10-calibration-pyranometer-s1.webp",
   "generatedMid": "/images/page-sections/smp-10-calibration-pyranometer-s2.webp",
   "generatedSections": [
@@ -101,7 +101,7 @@
     },
     {
       "src": "/images/migrated/smp-10-calibration-pyranometer/444230823608.webp",
-      "alt": "SMP 10 calibration pyranometer"
+      "alt": "Pyranometer mounted on an adjustable metal stand for SMP 10 calibration"
     }
   ],
   "scrapedImages": [
@@ -111,7 +111,7 @@
     },
     {
       "src": "/images/migrated/smp-10-calibration-pyranometer/444230823608.webp",
-      "alt": "SMP 10 calibration pyranometer"
+      "alt": "Pyranometer mounted on an adjustable metal stand for SMP 10 calibration"
     }
   ],
   "relatedLinks": [
@@ -221,5 +221,6 @@
   "wpType": "page",
   "datePublished": "2023-03-22T12:30:05+00:00",
   "dateModified": "2023-03-22T12:30:06+00:00",
-  "ogImage": "/wp-content/uploads/2023/03/image.webp"
+  "ogImage": "/wp-content/uploads/2023/03/image.webp",
+  "heroAlt": "Pyranometer calibration rack – SMP 10 Calibration Pyranometer"
 }

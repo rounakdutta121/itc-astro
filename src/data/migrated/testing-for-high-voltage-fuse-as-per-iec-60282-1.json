@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-for-high-voltage-fuse-as-per-iec-60282-1.webp",
-  "heroPortrait": "/images/page-heroes/testing-for-high-voltage-fuse-as-per-iec-60282-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-for-high-voltage-fuse-as-per-iec-60282-1.webp",
   "generatedIntro": "/images/page-sections/testing-for-high-voltage-fuse-as-per-iec-60282-1-s1.webp",
   "generatedMid": "/images/page-sections/testing-for-high-voltage-fuse-as-per-iec-60282-1-s2.webp",
   "generatedSections": [
@@ -259,5 +259,8 @@
   "wpType": "page",
   "datePublished": "2021-10-18T11:32:02+00:00",
   "dateModified": "2021-10-18T11:32:40+00:00",
-  "ogImage": "/wp-content/uploads/2021/10/fuse-testing.webp"
+  "ogImage": "/og/testing-for-high-voltage-fuse-as-per-iec-60282-1.jpg",
+  "heroAlt": "High-voltage fuse mounted between porcelain insulators",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

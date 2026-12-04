@@ -11,19 +11,20 @@ export function Hero({ h1, primaryHref }: { h1: string; primaryHref: string }) {
   const cut = h1.search(/\sTesting\b/)
   const h1Lines = cut > 0 ? [h1.slice(0, cut), h1.slice(cut + 1)] : [h1, '']
   const [active, setActive] = useState(0)
+  const [paused, setPaused] = useState(false)
   const slides = heroContent.slides
   const slide = slides[active]
 
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (reduced) return
+    if (reduced || paused) return
 
     const id = window.setInterval(() => {
       setActive((i) => (i + 1) % slides.length)
     }, 5500)
 
     return () => window.clearInterval(id)
-  }, [slides.length])
+  }, [paused, slides.length])
 
   const titleBody = (
     <>
@@ -36,7 +37,7 @@ export function Hero({ h1, primaryHref }: { h1: string; primaryHref: string }) {
 
   return (
     <section className="hero" id="top">
-      <div className="hero__media" aria-hidden="true">
+      <div className="hero__media">
         <div className="hero__slides">
           {slides.map((item, i) => (
             <div
@@ -52,7 +53,7 @@ export function Hero({ h1, primaryHref }: { h1: string; primaryHref: string }) {
                 />
                 <img
                   src={item.landscape}
-                  alt=""
+                  alt={i === 0 ? 'Electrical safety testing laboratory at ITC India' : ''}
                   width={1920}
                   height={1080}
                   fetchPriority={i === 0 ? 'high' : 'low'}
@@ -91,17 +92,26 @@ export function Hero({ h1, primaryHref }: { h1: string; primaryHref: string }) {
           </a>
         </div>
 
-        <div className="hero__dots" aria-hidden="true">
+        <div className="hero__dots">
           {slides.map((item, i) => (
             <button
               key={item.landscape}
               type="button"
               className={`hero__dot${i === active ? ' is-active' : ''}`}
+              aria-label={`Show slide ${i + 1} of ${slides.length}`}
+              aria-current={i === active ? 'true' : undefined}
               onClick={() => setActive(i)}
-              tabIndex={-1}
             />
           ))}
         </div>
+        <button
+          type="button"
+          className="hero__pause"
+          aria-pressed={paused}
+          onClick={() => setPaused((value) => !value)}
+        >
+          {paused ? 'Play' : 'Pause'}
+        </button>
       </div>
     </section>
   )

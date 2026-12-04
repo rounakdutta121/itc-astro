@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/un-38-3-lithium-ion-batteries-transpotation-testing.webp",
-  "heroPortrait": "/images/page-heroes/un-38-3-lithium-ion-batteries-transpotation-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/un-38-3-lithium-ion-batteries-transpotation-testing.webp",
   "generatedIntro": "/images/page-sections/un-38-3-lithium-ion-batteries-transpotation-testing-s1.webp",
   "generatedMid": "/images/page-sections/un-38-3-lithium-ion-batteries-transpotation-testing-s2.webp",
   "generatedSections": [
@@ -27,11 +27,15 @@
       "heading": "Overview",
       "paragraphs": [
         "In this blog post, we will be discussing the UN 38.3 lithium-ion batteries transpotation testing and how it helps to ensure that these highly flammable and explosive power sources are transported safely.",
-        "With a growing demand for electric-powered devices such as smartphones, laptops, cars among others in the modern world, there is a need to understand how their components should be handled during transit. So let’s delve into this topic and learn more about it together!"
+        "With a growing demand for electric-powered devices such as smartphones, laptops, cars among others in the modern world, there is a need to understand how their components should be handled during transit. So let’s delve into this topic and learn more about it together!",
+        "lithium-ion batteries testing"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "lithium-ion batteries testing"
+      ]
     },
     {
       "heading": "What is UN 38.3 lithium-ion batteries transpotation testing?",
@@ -114,15 +118,15 @@
     },
     {
       "src": "/images/migrated/un-38-3-lithium-ion-batteries-transpotation-testing/0554fd054a24.webp",
-      "alt": "UN 38.3 lithium-ion batteries transpotation testing"
+      "alt": "Lithium-ion cells moving along a factory conveyor before UN 38.3 transportation testing"
     },
     {
       "src": "/images/migrated/un-38-3-lithium-ion-batteries-transpotation-testing/5a0e0dadc38e.webp",
-      "alt": "UN 38.3 lithium-ion batteries transpotation testing"
+      "alt": "Battery module assembly line where lithium-ion cells are built and checked for safe transport"
     },
     {
       "src": "/images/migrated/un-38-3-lithium-ion-batteries-transpotation-testing/a8742acd5f6f.webp",
-      "alt": "UN 38.3 lithium-ion batteries transpotation testing"
+      "alt": "Rows of cylindrical lithium-ion cells of different chemistries covered under UN 38.3"
     }
   ],
   "scrapedImages": [
@@ -132,15 +136,15 @@
     },
     {
       "src": "/images/migrated/un-38-3-lithium-ion-batteries-transpotation-testing/0554fd054a24.webp",
-      "alt": "UN 38.3 lithium-ion batteries transpotation testing"
+      "alt": "Lithium-ion cells moving along a factory conveyor before UN 38.3 transportation testing"
     },
     {
       "src": "/images/migrated/un-38-3-lithium-ion-batteries-transpotation-testing/5a0e0dadc38e.webp",
-      "alt": "UN 38.3 lithium-ion batteries transpotation testing"
+      "alt": "Battery module assembly line where lithium-ion cells are built and checked for safe transport"
     },
     {
       "src": "/images/migrated/un-38-3-lithium-ion-batteries-transpotation-testing/a8742acd5f6f.webp",
-      "alt": "UN 38.3 lithium-ion batteries transpotation testing"
+      "alt": "Rows of cylindrical lithium-ion cells of different chemistries covered under UN 38.3"
     }
   ],
   "relatedLinks": [
@@ -250,5 +254,6 @@
   "wpType": "page",
   "datePublished": "2023-03-17T10:17:53+00:00",
   "dateModified": "2023-03-17T10:17:55+00:00",
-  "ogImage": "/wp-content/uploads/2023/03/Untitled.webp"
+  "ogImage": "/wp-content/uploads/2023/03/Untitled.webp",
+  "heroAlt": "Lithium battery prepared for UN 38.3 transport testing – UN 38.3 Lithium-ion Batteries Transportation Testing"
 }

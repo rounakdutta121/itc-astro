@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/recyclability-test.webp",
-  "heroPortrait": "/images/page-heroes/recyclability-test-portrait.webp",
+  "heroPortrait": "/images/page-heroes/recyclability-test.webp",
   "generatedIntro": "/images/page-sections/recyclability-test-s1.webp",
   "generatedMid": "/images/page-sections/recyclability-test-s2.webp",
   "generatedSections": [
@@ -113,19 +113,11 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/recyclability-test/b9ff034ed576.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
       "src": "/images/migrated/recyclability-test/5e2263b6fd71.webp",
       "alt": ""
     }
   ],
   "scrapedImages": [
-    {
-      "src": "/images/migrated/recyclability-test/b9ff034ed576.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
     {
       "src": "/images/migrated/recyclability-test/5e2263b6fd71.webp",
       "alt": ""
@@ -238,5 +230,6 @@
   "wpType": "page",
   "datePublished": "2024-03-28T11:00:37+00:00",
   "dateModified": "2024-04-02T07:27:43+00:00",
-  "ogImage": "/wp-content/uploads/2024/03/image.webp"
+  "ogImage": "/wp-content/uploads/2024/03/image.webp",
+  "heroAlt": "Biodegradability test reactors – Recyclability Test"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/is-7872-testing-deep-freezers.webp",
-  "heroPortrait": "/images/page-heroes/is-7872-testing-deep-freezers-portrait.webp",
+  "heroPortrait": "/images/page-heroes/is-7872-testing-deep-freezers.webp",
   "generatedIntro": "/images/page-sections/is-7872-testing-deep-freezers-s1.webp",
   "generatedMid": "/images/page-sections/is-7872-testing-deep-freezers-s2.webp",
   "generatedSections": [
@@ -72,29 +72,29 @@
   "images": [
     {
       "src": "/images/migrated/is-7872-testing-deep-freezers/49399d1cf230.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "White chest freezer with sliding glass lids"
     },
     {
       "src": "/images/migrated/is-7872-testing-deep-freezers/75da821a60bc.webp",
-      "alt": "IS 7872 Testing-Deep Freezers"
+      "alt": "Stainless steel three-door under-counter commercial freezer"
     },
     {
       "src": "/images/migrated/is-7872-testing-deep-freezers/0a8ccb510736.webp",
-      "alt": "IS 7872 Testing-Deep Freezers"
+      "alt": "Open white chest deep freezer with wire basket, tested to IS 7872"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/is-7872-testing-deep-freezers/49399d1cf230.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "White chest freezer with sliding glass lids"
     },
     {
       "src": "/images/migrated/is-7872-testing-deep-freezers/75da821a60bc.webp",
-      "alt": "IS 7872 Testing-Deep Freezers"
+      "alt": "Stainless steel three-door under-counter commercial freezer"
     },
     {
       "src": "/images/migrated/is-7872-testing-deep-freezers/0a8ccb510736.webp",
-      "alt": "IS 7872 Testing-Deep Freezers"
+      "alt": "Open white chest deep freezer with wire basket, tested to IS 7872"
     }
   ],
   "relatedLinks": [
@@ -204,5 +204,6 @@
   "wpType": "page",
   "datePublished": "2023-08-21T09:42:58+00:00",
   "dateModified": "2023-08-21T09:43:04+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/df.webp"
+  "ogImage": "/wp-content/uploads/2023/08/df.webp",
+  "heroAlt": "Refrigerator performance and safety test – IS 7872 Testing – Deep Freezers"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/photovoltaic-energy-system-iec-61427.webp",
-  "heroPortrait": "/images/page-heroes/photovoltaic-energy-system-iec-61427-portrait.webp",
+  "heroPortrait": "/images/page-heroes/photovoltaic-energy-system-iec-61427.webp",
   "generatedIntro": "/images/page-sections/photovoltaic-energy-system-iec-61427-s1.webp",
   "generatedMid": "/images/page-sections/photovoltaic-energy-system-iec-61427-s2.webp",
   "generatedSections": [
@@ -48,7 +48,7 @@
   "images": [
     {
       "src": "/images/migrated/photovoltaic-energy-system-iec-61427/99b26d513e4a.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Rows of solar panels in a field forming a photovoltaic energy system"
     },
     {
       "src": "/images/migrated/photovoltaic-energy-system-iec-61427/671e1920dd02.webp",
@@ -62,7 +62,7 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/photovoltaic-energy-system-iec-61427/99b26d513e4a.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Rows of solar panels in a field forming a photovoltaic energy system"
     },
     {
       "src": "/images/migrated/photovoltaic-energy-system-iec-61427/671e1920dd02.webp",
@@ -180,5 +180,6 @@
   "wpType": "page",
   "datePublished": "2022-10-26T07:53:28+00:00",
   "dateModified": "2022-10-26T07:53:29+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture2-1.webp"
+  "ogImage": "/wp-content/uploads/2022/10/Picture2-1.webp",
+  "heroAlt": "Solar PV module test with solar simulator – Photovoltaic Energy System IEC 61427"
 }

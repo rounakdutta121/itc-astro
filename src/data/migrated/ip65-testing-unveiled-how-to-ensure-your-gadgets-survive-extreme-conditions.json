@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions.webp",
-  "heroPortrait": "/images/page-heroes/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions.webp",
   "generatedIntro": "/images/page-sections/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions-s1.webp",
   "generatedMid": "/images/page-sections/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions-s2.webp",
   "generatedSections": [
@@ -122,7 +122,7 @@
   "images": [
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/d5402e1e3e36.webp",
-      "alt": ""
+      "alt": "IP65 rating explained: IP marking, digit 6 for dust protection and digit 5 for water protection"
     },
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/ebd2b495102d.jpg",
@@ -137,12 +137,8 @@
       "alt": "IP Testing | Ingress Protection | Particle Technology"
     },
     {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/d9c5f60ff53c.png",
+      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/d9c5f60ff53c.webp",
       "alt": "Dust-Resistant? Waterproof? Making Sense of Gadget Ratings | PCMag"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/e72c6a421d97.jpg",
-      "alt": "Aarmee Solar Solor Powered ABS Plastic Street Light 90w Led Power, 15w  Brightness (Two Years Warranty) Auto On Off, with Motion Sensor and IP65  Waterproof for Outdoor Use - Black : Amazon.in:"
     },
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/19276186e853.jpg",
@@ -150,25 +146,13 @@
     },
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/9c79248f3c6c.jpg",
-      "alt": "Test IP 65 Ingress Protection Water Dust IEC 60529 EMCTEST"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/557ad1dbcde1.jpg",
-      "alt": "Conclusion Images - Free Download on Freepik"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/5b13e470514f.jpg",
-      "alt": "Free photo computer graphic urban structure wooden white"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/e44555202cbc.jpg",
-      "alt": "600+ Thank You For Your Time Stock Photos, Pictures & Royalty-Free Images -  iStock | Thanks, Thank you note, Thank you sign"
+      "alt": "Water jet spraying an enclosure during an IP65 ingress protection water test"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/d5402e1e3e36.webp",
-      "alt": ""
+      "alt": "IP65 rating explained: IP marking, digit 6 for dust protection and digit 5 for water protection"
     },
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/ebd2b495102d.jpg",
@@ -183,12 +167,8 @@
       "alt": "IP Testing | Ingress Protection | Particle Technology"
     },
     {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/d9c5f60ff53c.png",
+      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/d9c5f60ff53c.webp",
       "alt": "Dust-Resistant? Waterproof? Making Sense of Gadget Ratings | PCMag"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/e72c6a421d97.jpg",
-      "alt": "Aarmee Solar Solor Powered ABS Plastic Street Light 90w Led Power, 15w  Brightness (Two Years Warranty) Auto On Off, with Motion Sensor and IP65  Waterproof for Outdoor Use - Black : Amazon.in:"
     },
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/19276186e853.jpg",
@@ -196,19 +176,7 @@
     },
     {
       "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/9c79248f3c6c.jpg",
-      "alt": "Test IP 65 Ingress Protection Water Dust IEC 60529 EMCTEST"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/557ad1dbcde1.jpg",
-      "alt": "Conclusion Images - Free Download on Freepik"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/5b13e470514f.jpg",
-      "alt": "Free photo computer graphic urban structure wooden white"
-    },
-    {
-      "src": "/images/migrated/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/e44555202cbc.jpg",
-      "alt": "600+ Thank You For Your Time Stock Photos, Pictures & Royalty-Free Images -  iStock | Thanks, Thank you note, Thank you sign"
+      "alt": "Water jet spraying an enclosure during an IP65 ingress protection water test"
     }
   ],
   "relatedLinks": [],
@@ -220,5 +188,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2023-07-18T07:00:07+00:00",
-  "dateModified": "2023-07-18T11:35:57+00:00"
+  "dateModified": "2023-07-18T11:35:57+00:00",
+  "heroAlt": "IP66 water jet test on an outdoor luminaire – IP65 Testing: What It Means and How It Is Done"
 }

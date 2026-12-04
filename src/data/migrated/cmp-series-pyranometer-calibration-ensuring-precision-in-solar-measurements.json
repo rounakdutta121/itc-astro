@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements.webp",
-  "heroPortrait": "/images/page-heroes/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements-portrait.webp",
+  "heroPortrait": "/images/page-heroes/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements.webp",
   "generatedIntro": "/images/page-sections/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements-s1.webp",
   "generatedMid": "/images/page-sections/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements-s2.webp",
   "generatedSections": [
@@ -45,7 +45,8 @@
       "heading": "Recommended Calibration Frequency",
       "paragraphs": [
         "Would you like guidance on a specific pyranometer model calibration (e.g., CMP6, CMP11, CMP21)?",
-        "Contact ITC India Pvt Ltd: 📞 9316473033 | ✉️ info@itcindia.org"
+        "Contact ITC India Pvt Ltd: 📞 9316473033 | ✉️ info@itcindia.org",
+        "Calibration Methods: Choosing the Right Approach"
       ],
       "bullets": [
         "Every 2 years (per ISO 9847 recommendations).",
@@ -78,7 +79,9 @@
     },
     {
       "heading": "3. Lamp-Based Calibration (Laboratory Alternative)",
-      "paragraphs": [],
+      "paragraphs": [
+        "Step-by-Step Calibration Process"
+      ],
       "bullets": [
         "Uses a high-stability tungsten-halogen lamp as a controlled light source.",
         "Suitable for relative comparisons but lacks the accuracy of outdoor solar-based methods.",
@@ -100,7 +103,9 @@
     },
     {
       "heading": "2. Reference Measurement",
-      "paragraphs": [],
+      "paragraphs": [
+        "3. Calibration Factor Calculation"
+      ],
       "bullets": [
         "Position the CMP pyranometer next to a recently calibrated reference pyranometer.",
         "Align both sensors to capture identical solar radiation exposure.",
@@ -168,7 +173,7 @@
     },
     {
       "src": "/images/migrated/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/222b24a23d60.jpg",
-      "alt": ""
+      "alt": "Two CMP series pyranometers under a lamp during side-by-side calibration"
     }
   ],
   "scrapedImages": [
@@ -182,7 +187,7 @@
     },
     {
       "src": "/images/migrated/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/222b24a23d60.jpg",
-      "alt": ""
+      "alt": "Two CMP series pyranometers under a lamp during side-by-side calibration"
     }
   ],
   "relatedLinks": [],
@@ -195,5 +200,6 @@
   "wpType": "post",
   "datePublished": "2025-04-07T07:03:08+00:00",
   "dateModified": "2025-04-07T08:09:39+00:00",
-  "ogImage": "/wp-content/uploads/2025/04/Picture3-1.webp"
+  "ogImage": "/wp-content/uploads/2025/04/Picture3-1.webp",
+  "heroAlt": "Pyranometer calibration rack – CMP Series Pyranometer Calibration: Ensuring Precision in Solar Measurements"
 }

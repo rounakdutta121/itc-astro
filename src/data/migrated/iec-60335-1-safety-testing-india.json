@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-1-safety-testing-india.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-1-safety-testing-india-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-1-safety-testing-india.webp",
   "generatedIntro": "/images/page-sections/iec-60335-1-safety-testing-india-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-1-safety-testing-india-s2.webp",
   "generatedSections": [
@@ -347,5 +347,8 @@
   "wpType": "page",
   "datePublished": "2023-07-13T10:07:58+00:00",
   "dateModified": "2026-10-14T08:34:07+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-60335-1-Appliance-Safety-Testing-1024x578.webp"
+  "ogImage": "/og/iec-60335-1-safety-testing-india.jpg",
+  "heroAlt": "Kettle, toaster and fan connected for household appliance safety testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

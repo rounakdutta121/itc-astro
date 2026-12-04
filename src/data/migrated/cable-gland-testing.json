@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/cable-gland-testing.webp",
-  "heroPortrait": "/images/page-heroes/cable-gland-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/cable-gland-testing.webp",
   "generatedIntro": "/images/page-sections/cable-gland-testing-s1.webp",
   "generatedMid": "/images/page-sections/cable-gland-testing-s2.webp",
   "generatedSections": [
@@ -73,7 +73,10 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "No. of samples =5"
+      ]
     }
   ],
   "images": [],
@@ -185,5 +188,8 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:19:59+00:00",
   "dateModified": "2024-09-26T11:24:41+00:00",
-  "ogImage": "/wp-content/uploads/2015/03/cable-gland-testing-2-300x133.webp"
+  "ogImage": "/og/cable-gland-testing.jpg",
+  "heroAlt": "Brass cable gland clamped in a mechanical test fixture",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

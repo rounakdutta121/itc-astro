@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electrical-safety-testing-for-medical-device.webp",
-  "heroPortrait": "/images/page-heroes/electrical-safety-testing-for-medical-device-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electrical-safety-testing-for-medical-device.webp",
   "generatedIntro": "/images/page-sections/electrical-safety-testing-for-medical-device-s1.webp",
   "generatedMid": "/images/page-sections/electrical-safety-testing-for-medical-device-s2.webp",
   "generatedSections": [
@@ -611,5 +611,9 @@
   "contentImportedAt": "2026-11-29T05:46:51.775Z",
   "wpType": "page",
   "datePublished": "2020-11-19T07:36:42+00:00",
-  "dateModified": "2020-11-19T07:59:58+00:00"
+  "dateModified": "2020-11-19T07:59:58+00:00",
+  "heroAlt": "Medical device electrical safety test",
+  "ogImage": "/og/electrical-safety-testing-for-medical-device.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

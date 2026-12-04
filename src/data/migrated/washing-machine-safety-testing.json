@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/washing-machine-safety-testing.webp",
-  "heroPortrait": "/images/page-heroes/washing-machine-safety-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/washing-machine-safety-testing.webp",
   "generatedIntro": "/images/page-sections/washing-machine-safety-testing-s1.webp",
   "generatedMid": "/images/page-sections/washing-machine-safety-testing-s2.webp",
   "generatedSections": [
@@ -238,13 +238,13 @@
   "images": [
     {
       "src": "/images/migrated/washing-machine-safety-testing/5edf3cd8c819.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Front-load washing machine with icons for IEC 60335-2-7 safety tests such as electrical, temperature rise and fire"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/washing-machine-safety-testing/5edf3cd8c819.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Front-load washing machine with icons for IEC 60335-2-7 safety tests such as electrical, temperature rise and fire"
     }
   ],
   "relatedLinks": [
@@ -354,5 +354,6 @@
   "wpType": "page",
   "datePublished": "2026-05-21T16:29:51+00:00",
   "dateModified": "2026-10-14T08:40:41+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Washing-Machine-Safety-Testing-Banner-1024x577.webp"
+  "ogImage": "/wp-content/uploads/2026/10/Washing-Machine-Safety-Testing-Banner-1024x577.webp",
+  "heroAlt": "Washing machine safety test – IEC 60335-2-7 Washing Machine Safety Testing in India"
 }

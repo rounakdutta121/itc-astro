@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-63356-12022-prv-led-light-source-characteristics.webp",
-  "heroPortrait": "/images/page-heroes/iec-63356-12022-prv-led-light-source-characteristics-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-63356-12022-prv-led-light-source-characteristics.webp",
   "generatedIntro": "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s1.webp",
   "generatedMid": "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s2.webp",
   "generatedSections": [
@@ -36,19 +36,11 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/2a856c3e3b4f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
       "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/0044c2ca13cd.webp",
       "alt": ""
     }
   ],
   "scrapedImages": [
-    {
-      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/2a856c3e3b4f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
     {
       "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/0044c2ca13cd.webp",
       "alt": ""
@@ -161,5 +153,6 @@
   "wpType": "page",
   "datePublished": "2022-10-27T06:34:19+00:00",
   "dateModified": "2022-10-27T06:34:20+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture7.webp"
+  "ogImage": "/wp-content/uploads/2022/10/Picture7.webp",
+  "heroAlt": "Photometric test of an LED luminaire – IEC 63356-1:2022 PRV-LED light source characteristics"
 }

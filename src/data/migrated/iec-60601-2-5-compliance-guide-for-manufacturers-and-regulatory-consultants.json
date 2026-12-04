@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants.webp",
-  "heroPortrait": "/images/page-heroes/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants.webp",
   "generatedIntro": "/images/page-sections/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants-s1.webp",
   "generatedMid": "/images/page-sections/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants-s2.webp",
   "generatedSections": [
@@ -357,5 +357,6 @@
   "wpType": "page",
   "datePublished": "2026-02-13T05:32:16+00:00",
   "dateModified": "2026-10-13T11:01:44+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-60601-2-5-Ultrasonic-Testing-Banner-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-60601-2-5-Ultrasonic-Testing-Banner-1024x578.webp",
+  "heroAlt": "Electrical stimulator output test – IEC 60601-2-5 Testing for Ultrasonic Physiotherapy Equipment"
 }

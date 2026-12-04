@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/packaging.webp",
-  "heroPortrait": "/images/page-heroes/packaging-portrait.webp",
+  "heroPortrait": "/images/page-heroes/packaging.webp",
   "generatedIntro": "/images/page-sections/packaging-s1.webp",
   "generatedMid": "/images/page-sections/packaging-s2.webp",
   "generatedSections": [
@@ -203,13 +203,13 @@
   "images": [
     {
       "src": "/images/migrated/packaging/ae74f6dffded.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India packaging testing banner showing shipping cartons on a test rig with vibration, drop and ISTA test icons"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/packaging/ae74f6dffded.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India packaging testing banner showing shipping cartons on a test rig with vibration, drop and ISTA test icons"
     }
   ],
   "relatedLinks": [
@@ -319,5 +319,8 @@
   "wpType": "page",
   "datePublished": "2023-08-08T10:42:32+00:00",
   "dateModified": "2026-10-13T10:10:25+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/ITC-India-Packaging-Testing-Infographic-1-1024x683.webp"
+  "ogImage": "/og/packaging.jpg",
+  "heroAlt": "Cartons strapped to a vibration table for packaging tests",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

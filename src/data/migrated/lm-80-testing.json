@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/lm-80-testing.webp",
-  "heroPortrait": "/images/page-heroes/lm-80-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/lm-80-testing.webp",
   "generatedIntro": "/images/page-sections/lm-80-testing-s1.webp",
   "generatedMid": "/images/page-sections/lm-80-testing-s2.webp",
   "generatedSections": [
@@ -253,5 +253,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2016-08-09T09:19:43+00:00",
-  "dateModified": "2020-11-23T07:41:23+00:00"
+  "dateModified": "2020-11-23T07:41:23+00:00",
+  "heroAlt": "LED lumen maintenance (LM-80) test racks – LM 80 Testing"
 }

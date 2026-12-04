@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/laptop-and-monitor-testing.webp",
-  "heroPortrait": "/images/page-heroes/laptop-and-monitor-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/laptop-and-monitor-testing.webp",
   "generatedIntro": "/images/page-sections/laptop-and-monitor-testing-s1.webp",
   "generatedMid": "/images/page-sections/laptop-and-monitor-testing-s2.webp",
   "generatedSections": [
@@ -47,10 +47,26 @@
       "images": []
     },
     {
+      "heading": "Critical Tests as per IEC 60950-1 and IS 13252 part 1:",
+      "paragraphs": [
+        "Note Book Monitor Testing"
+      ],
+      "bullets": [
+        "Protection From Electric Shock And Energy Hazards"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Earth Provision",
       "paragraphs": [],
       "bullets": [
-        "Stability"
+        "Stability",
+        "Protection Against Hazards",
+        "Resistance To Fire",
+        "Touch Current And Protective Conductor Current",
+        "Electric Strength",
+        "Protection Of Overheating"
       ],
       "tables": [],
       "images": []
@@ -183,5 +199,6 @@
   "wpType": "page",
   "datePublished": "2021-12-04T08:35:39+00:00",
   "dateModified": "2021-12-04T08:35:41+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/laptop-testing-1024x576.jpg"
+  "ogImage": "/wp-content/uploads/2021/12/laptop-testing-1024x576.jpg",
+  "heroAlt": "IT equipment safety test – Laptop and Monitor Testing"
 }

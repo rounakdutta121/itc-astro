@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-of-sensors-as-per-standard-iec-60751.webp",
-  "heroPortrait": "/images/page-heroes/testing-of-sensors-as-per-standard-iec-60751-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-of-sensors-as-per-standard-iec-60751.webp",
   "generatedIntro": "/images/page-sections/testing-of-sensors-as-per-standard-iec-60751-s1.webp",
   "generatedMid": "/images/page-sections/testing-of-sensors-as-per-standard-iec-60751-s2.webp",
   "generatedSections": [
@@ -229,5 +229,6 @@
   "contentSource": "https://www.itcindia.org/testing-of-sensors-as-per-standard-iec-60751/",
   "contentImportedAt": "2026-11-29T05:47:01.801Z",
   "wpType": "page",
-  "datePublished": "2020-11-25T08:52:48+00:00"
+  "datePublished": "2020-11-25T08:52:48+00:00",
+  "heroAlt": "Temperature sensor calibration bath – Sensor Testing as per Standard IEC 60751"
 }

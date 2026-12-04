@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60068-environmental-conditioning.webp",
-  "heroPortrait": "/images/page-heroes/iec-60068-environmental-conditioning-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60068-environmental-conditioning.webp",
   "generatedIntro": "/images/page-sections/iec-60068-environmental-conditioning-s1.webp",
   "generatedMid": "/images/page-sections/iec-60068-environmental-conditioning-s2.webp",
   "generatedSections": [
@@ -37,6 +37,40 @@
       "images": []
     },
     {
+      "heading": "IEC 60068-2-1 Testing Lab",
+      "paragraphs": [
+        "The purpose of this testing is to ascertain a product’s suitability for usage, storage, or transportation at low temperatures. This technique makes use of ongoing frigid temperatures."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "The following categories apply to the tests in IEC 60068-2-1:",
+      "paragraphs": [
+        "Cold tests for non-heat-dissipating specimens are performed with a gradual temperature shift (Ab); cold tests for heat-dissipating specimens are performed with a gradual temperature change (Ad); and cold tests for continuously powered specimens are performed with a gradual temperature change (Ae)."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Our variety of testing ambient temperature to -40°C degrees with a 3°C ramp rate",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IEC 60068-2-2 Dry Heat Test",
+      "paragraphs": [
+        "This test examines how well machinery or goods operate when they are used, moved, or kept at high temperatures. This technique makes use of dry heat and continuously heated temperatures. The following categories apply to the tests in IEC 60068-2-2:"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Dry heat test with moderate temperature change for non-heat-dissipating specimens, Bb.",
       "paragraphs": [
         "Our variety of testing ambient temperature to +140°C degrees with a 3°C Ramp rate"
@@ -47,7 +81,9 @@
     },
     {
       "heading": "Dry heat tests for heat-dissipating specimens are performed with a progressive increase in temperature, Bd; a constant increase in temperature, specimen.",
-      "paragraphs": [],
+      "paragraphs": [
+        "Walk In Chamber-Inner Size – 2100 mmX1500 mmX1950 mm Temperature range -40 to +140 C"
+      ],
       "bullets": [],
       "tables": [],
       "images": []
@@ -56,7 +92,8 @@
       "heading": "IEC 60068-2-14 Testing – Change of temperature testing",
       "paragraphs": [
         "This technique is intended to ascertain whether machinery or goods can resist sudden temperature changes. Due to how frequently rapid temperature changes might take place due to exposure to weather or transportation from warm outside temps to chilly indoor conditions or vice versa.",
-        "it is an important test. It is advised to use IEC 60068-2-14 when assessing a product’s electrical and mechanical performance, the adaptability of its components, materials, and material combinations to survive sudden changes in temperature, and the strength of its structure under artificial stress."
+        "it is an important test. It is advised to use IEC 60068-2-14 when assessing a product’s electrical and mechanical performance, the adaptability of its components, materials, and material combinations to survive sudden changes in temperature, and the strength of its structure under artificial stress.",
+        "Climatic Chamber for testing sudden Temperature changes as per IEC 60068-2-14"
       ],
       "bullets": [],
       "tables": [],
@@ -117,7 +154,8 @@
       "paragraphs": [
         "This test is to find out whether parts, machinery, or other items can be utilized, stored, or transported under low air pressure will deteriorate or not. IEC-60068-2-13 requires that all testing be done at room temperature.",
         "The air pressure must stay within a tolerance of plus or minus 5% of the necessary limits for the testing defined in the IEC 60068-2-13. The testing lab should have a equipment which includes a chart that lists the approximate altitude above sea level, the kPa (which varies from 1 to 84), and the mbar (which ranges from 10 to 840). (ranges from 31,200 to 3,000).",
-        "IEC 60068-2-13 describes the duration of the test in addition to the pressure. Five minutes, thirty minutes, two hours, four hours, and sixteen hours are the available durations."
+        "IEC 60068-2-13 describes the duration of the test in addition to the pressure. Five minutes, thirty minutes, two hours, four hours, and sixteen hours are the available durations.",
+        "Low pressure simulation chamber upto 0.5kPa"
       ],
       "bullets": [],
       "tables": [],
@@ -127,15 +165,15 @@
   "images": [
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/c6b2f8a94a26.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Walk-in environmental chamber with open door for dry heat tests on large specimens"
     },
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/cca15c84079a.webp",
-      "alt": ""
+      "alt": "Front view of an open walk-in test chamber for IEC 60068 dry heat and humidity conditioning"
     },
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/a7e2f8ae4264.webp",
-      "alt": ""
+      "alt": "Climatic chamber with viewing window and touchscreen controller for temperature cycling tests"
     },
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/7f9a7bf45ff0.webp",
@@ -145,15 +183,15 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/c6b2f8a94a26.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Walk-in environmental chamber with open door for dry heat tests on large specimens"
     },
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/cca15c84079a.webp",
-      "alt": ""
+      "alt": "Front view of an open walk-in test chamber for IEC 60068 dry heat and humidity conditioning"
     },
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/a7e2f8ae4264.webp",
-      "alt": ""
+      "alt": "Climatic chamber with viewing window and touchscreen controller for temperature cycling tests"
     },
     {
       "src": "/images/migrated/iec-60068-environmental-conditioning/7f9a7bf45ff0.webp",
@@ -267,5 +305,6 @@
   "wpType": "page",
   "datePublished": "2022-07-19T13:32:31+00:00",
   "dateModified": "2022-07-22T14:08:06+00:00",
-  "ogImage": "/wp-content/uploads/2022/07/iec-60068-walkin-chamber.jpg"
+  "ogImage": "/wp-content/uploads/2022/07/iec-60068-walkin-chamber.jpg",
+  "heroAlt": "Climatic chamber for environmental testing – IEC 60068- Environmental Conditioning"
 }

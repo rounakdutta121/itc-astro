@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/solar-fence-energizer-testing.webp",
-  "heroPortrait": "/images/page-heroes/solar-fence-energizer-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/solar-fence-energizer-testing.webp",
   "generatedIntro": "/images/page-sections/solar-fence-energizer-testing-s1.webp",
   "generatedMid": "/images/page-sections/solar-fence-energizer-testing-s2.webp",
   "generatedSections": [
@@ -27,7 +27,9 @@
       "paragraphs": [
         "If you are looking for Solar Fence Energizer Testing, ITC India Can Help You! ITC India NABL Accredited Laboratory one of the best Solar Fence Energizer Testing Service Provider in India."
       ],
-      "bullets": [],
+      "bullets": [
+        "IS 302-2-76"
+      ],
       "tables": [],
       "images": []
     },
@@ -171,5 +173,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2016-11-04T10:36:58+00:00",
-  "dateModified": "2020-11-24T07:13:05+00:00"
+  "dateModified": "2020-11-24T07:13:05+00:00",
+  "heroAlt": "Electric fence energizer output test – Solar Fence Energizer Testing"
 }

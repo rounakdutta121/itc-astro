@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/rohs-testing.webp",
-  "heroPortrait": "/images/page-heroes/rohs-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/rohs-testing.webp",
   "generatedIntro": "/images/page-sections/rohs-testing-s1.webp",
   "generatedMid": "/images/page-sections/rohs-testing-s2.webp",
   "generatedSections": [
@@ -131,7 +131,7 @@
   "images": [
     {
       "src": "/images/migrated/rohs-testing/93d9710d8276.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Timeline of RoHS standard scope extensions from 2014 to 2019 covering medical devices, monitoring instruments and all EEE"
     },
     {
       "src": "/images/migrated/rohs-testing/7a258d59f744.jpg",
@@ -141,7 +141,7 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/rohs-testing/93d9710d8276.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Timeline of RoHS standard scope extensions from 2014 to 2019 covering medical devices, monitoring instruments and all EEE"
     },
     {
       "src": "/images/migrated/rohs-testing/7a258d59f744.jpg",
@@ -255,5 +255,6 @@
   "wpType": "page",
   "datePublished": "2017-01-23T09:55:31+00:00",
   "dateModified": "2024-09-17T07:03:33+00:00",
-  "ogImage": "/wp-content/uploads/2017/01/What-is-RoHS-standard.webp"
+  "ogImage": "/wp-content/uploads/2017/01/What-is-RoHS-standard.webp",
+  "heroAlt": "RoHS screening with XRF analyser – RoHS Testing"
 }

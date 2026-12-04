@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-en-60445-1.webp",
-  "heroPortrait": "/images/page-heroes/iec-en-60445-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-en-60445-1.webp",
   "generatedIntro": "/images/page-sections/iec-en-60445-1-s1.webp",
   "generatedMid": "/images/page-sections/iec-en-60445-1-s2.webp",
   "generatedSections": [
@@ -62,5 +62,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-08-16T08:57:10+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/IEC-EN-60445-1.webp"
+  "ogImage": "/wp-content/uploads/2017/08/IEC-EN-60445-1.webp",
+  "heroAlt": "Switchgear panel temperature-rise test – IEC/ EN 60445-1"
 }

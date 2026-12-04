@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-2-9-electrical-cooking-appliances-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-2-9-electrical-cooking-appliances-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-2-9-electrical-cooking-appliances-testing.webp",
   "generatedIntro": "/images/page-sections/iec-60335-2-9-electrical-cooking-appliances-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-2-9-electrical-cooking-appliances-testing-s2.webp",
   "generatedSections": [
@@ -224,5 +224,6 @@
   "wpType": "page",
   "datePublished": "2023-07-04T10:06:22+00:00",
   "dateModified": "2026-05-21T05:16:16+00:00",
-  "ogImage": "/wp-content/uploads/2026/05/ChatGPT-Image-May-21-2026-09_40_30-AM-1-858x1024.webp"
+  "ogImage": "/wp-content/uploads/2026/05/iec-60335-2-9-electrical-cooking-appliances-testing-share-image.webp",
+  "heroAlt": "Kitchen appliance safety test – IEC 60335-2-9 Electrical Cooking Appliances Testing"
 }

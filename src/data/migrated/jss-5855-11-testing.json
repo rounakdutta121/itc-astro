@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/jss-5855-11-testing.webp",
-  "heroPortrait": "/images/page-heroes/jss-5855-11-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/jss-5855-11-testing.webp",
   "generatedIntro": "/images/page-sections/jss-5855-11-testing-s1.webp",
   "generatedMid": "/images/page-sections/jss-5855-11-testing-s2.webp",
   "generatedSections": [
@@ -217,13 +217,13 @@
   "images": [
     {
       "src": "/images/migrated/jss-5855-11-testing/c5731617d55c.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 5855-11 testing banner with an electro-optical sighting system inside an environmental chamber"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/jss-5855-11-testing/c5731617d55c.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India JSS 5855-11 testing banner with an electro-optical sighting system inside an environmental chamber"
     }
   ],
   "relatedLinks": [
@@ -333,5 +333,6 @@
   "wpType": "page",
   "datePublished": "2026-03-06T12:01:43+00:00",
   "dateModified": "2026-10-13T11:24:17+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/JSS-5855-11-Environmental-Testing-Banner-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/JSS-5855-11-Environmental-Testing-Banner-1024x576.webp",
+  "heroAlt": "Electrodynamic vibration shaker test – JSS 5855-11 Testing for Optical & Electro-Optical Equipment"
 }

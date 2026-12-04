@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/electrical-kitchen-machine-testing.webp",
-  "heroPortrait": "/images/page-heroes/electrical-kitchen-machine-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/electrical-kitchen-machine-testing.webp",
   "generatedIntro": "/images/page-sections/electrical-kitchen-machine-testing-s1.webp",
   "generatedMid": "/images/page-sections/electrical-kitchen-machine-testing-s2.webp",
   "generatedSections": [
@@ -357,5 +357,8 @@
   "wpType": "page",
   "datePublished": "2026-05-21T17:38:05+00:00",
   "dateModified": "2026-10-14T08:37:13+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-Kitchen-Appliance-Safety-Testing-1024x576.webp"
+  "ogImage": "/og/electrical-kitchen-machine-testing.jpg",
+  "heroAlt": "Stand mixer on a bench with a temperature probe for a safety test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

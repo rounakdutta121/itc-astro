@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1.webp",
-  "heroPortrait": "/images/page-heroes/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1.webp",
   "generatedIntro": "/images/page-sections/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1-s1.webp",
   "generatedMid": "/images/page-sections/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1-s2.webp",
   "generatedSections": [
@@ -351,5 +351,6 @@
   "contentImportedAt": "2026-11-29T05:47:10.791Z",
   "wpType": "page",
   "datePublished": "2020-11-24T07:22:38+00:00",
-  "ogImage": "/wp-content/uploads/2020/04/Photo-1-Dispenser.jpg"
+  "ogImage": "/wp-content/uploads/2020/04/Photo-1-Dispenser.jpg",
+  "heroAlt": "Automatic dispenser safety test – Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1"
 }

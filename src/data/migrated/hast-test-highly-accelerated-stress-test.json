@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/hast-test-highly-accelerated-stress-test.webp",
-  "heroPortrait": "/images/page-heroes/hast-test-highly-accelerated-stress-test-portrait.webp",
+  "heroPortrait": "/images/page-heroes/hast-test-highly-accelerated-stress-test.webp",
   "generatedIntro": "/images/page-sections/hast-test-highly-accelerated-stress-test-s1.webp",
   "generatedMid": "/images/page-sections/hast-test-highly-accelerated-stress-test-s2.webp",
   "generatedSections": [
@@ -177,5 +177,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-04-14T09:56:53+00:00",
-  "dateModified": "2023-04-14T09:56:54+00:00"
+  "dateModified": "2023-04-14T09:56:54+00:00",
+  "heroAlt": "Circuit board beside an open highly accelerated stress test vessel",
+  "ogImage": "/og/hast-test-highly-accelerated-stress-test.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

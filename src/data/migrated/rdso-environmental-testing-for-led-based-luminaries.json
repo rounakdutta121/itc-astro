@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/rdso-environmental-testing-for-led-based-luminaries.webp",
-  "heroPortrait": "/images/page-heroes/rdso-environmental-testing-for-led-based-luminaries-portrait.webp",
+  "heroPortrait": "/images/page-heroes/rdso-environmental-testing-for-led-based-luminaries.webp",
   "generatedIntro": "/images/page-sections/rdso-environmental-testing-for-led-based-luminaries-s1.webp",
   "generatedMid": "/images/page-sections/rdso-environmental-testing-for-led-based-luminaries-s2.webp",
   "generatedSections": [
@@ -202,13 +202,13 @@
   "images": [
     {
       "src": "/images/migrated/rdso-environmental-testing-for-led-based-luminaries/e00ccfd9627e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India banner on RDSO environmental testing of LED luminaires inside a railway passenger coach"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/rdso-environmental-testing-for-led-based-luminaries/e00ccfd9627e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India banner on RDSO environmental testing of LED luminaires inside a railway passenger coach"
     }
   ],
   "relatedLinks": [
@@ -318,5 +318,6 @@
   "wpType": "page",
   "datePublished": "2026-05-18T07:10:43+00:00",
   "dateModified": "2026-10-14T05:41:16+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/RDSO-TL-0091-Railway-LED-Testing-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/RDSO-TL-0091-Railway-LED-Testing-1024x576.webp",
+  "heroAlt": "Shock and vibration test for railway equipment – RDSO Environmental Testing for Railway LED Luminaires"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation.webp",
-  "heroPortrait": "/images/page-heroes/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation-portrait.webp",
+  "heroPortrait": "/images/page-heroes/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation.webp",
   "generatedIntro": "/images/page-sections/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation-s1.webp",
   "generatedMid": "/images/page-sections/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation-s2.webp",
   "generatedSections": [
@@ -107,10 +107,6 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/e240fb88fe30.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
       "src": "/images/migrated/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/0f2dd3af62dc.webp",
       "alt": "Adaptor"
     },
@@ -120,10 +116,6 @@
     }
   ],
   "scrapedImages": [
-    {
-      "src": "/images/migrated/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/e240fb88fe30.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
     {
       "src": "/images/migrated/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/0f2dd3af62dc.webp",
       "alt": "Adaptor"
@@ -143,5 +135,8 @@
   "wpType": "post",
   "datePublished": "2019-04-25T05:27:02+00:00",
   "dateModified": "2019-05-24T08:42:29+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/Luminaries.webp"
+  "ogImage": "/og/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation.jpg",
+  "heroAlt": "Lamp inside an integrating sphere during luminaire testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60034-5-electrical-machines.webp",
-  "heroPortrait": "/images/page-heroes/iec-60034-5-electrical-machines-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60034-5-electrical-machines.webp",
   "generatedIntro": "/images/page-sections/iec-60034-5-electrical-machines-s1.webp",
   "generatedMid": "/images/page-sections/iec-60034-5-electrical-machines-s2.webp",
   "generatedSections": [
@@ -41,7 +41,11 @@
       "paragraphs": [
         "Part of the IEC 60034 series, IEC 60034-5 defines thermal insulation classes, temperature limits, and protection measures for electrical machines. Following this standard is crucial for safety, longevity, and regulatory approval."
       ],
-      "bullets": [],
+      "bullets": [
+        "IEC 60034-1 – General Requirements",
+        "Regulatory Consulting Services",
+        "IEC Official Standards"
+      ],
       "tables": [],
       "images": []
     },
@@ -66,12 +70,16 @@
     },
     {
       "heading": "Benefits of Compliance",
-      "paragraphs": [],
+      "paragraphs": [
+        "Learn About Testing Services"
+      ],
       "bullets": [
         "Enhanced safety against fire and electrical hazards",
         "Extended equipment life and reduced maintenance costs",
         "Global regulatory approval for international markets",
-        "Improved operational efficiency and reduced downtime"
+        "Improved operational efficiency and reduced downtime",
+        "Electrical Machine Testing Services",
+        "IEC Compliance Consultancy"
       ],
       "tables": [],
       "images": []
@@ -92,11 +100,15 @@
     {
       "heading": "Conclusion",
       "paragraphs": [
-        "Compliance with IEC 60034-5 ensures safety, reliability, and longevity of rotating electrical machines. At ITC India, we provide consultancy and compliance services to help manufacturers and engineers meet international standards efficiently."
+        "Compliance with IEC 60034-5 ensures safety, reliability, and longevity of rotating electrical machines. At ITC India, we provide consultancy and compliance services to help manufacturers and engineers meet international standards efficiently.",
+        "Contact ITC India Today"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Contact ITC India Today"
+      ]
     }
   ],
   "images": [
@@ -234,5 +246,8 @@
   "wpType": "page",
   "datePublished": "2026-02-15T05:53:56+00:00",
   "dateModified": "2026-02-15T09:41:32+00:00",
-  "ogImage": "/wp-content/uploads/2026/02/iec60034-1024x761.webp"
+  "ogImage": "/og/iec-60034-5-electrical-machines.jpg",
+  "heroAlt": "Electric motor under a water spray for an ingress protection test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

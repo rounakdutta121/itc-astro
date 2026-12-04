@@ -4,7 +4,9 @@
  * what these return. Same rules as the React MigratedPage.
  */
 import { stripBoilerplate } from './cleanText'
-import { pageIndex, pages, resolveHref, withSlash } from './site'
+import { popularTests } from '../data/content'
+import { siteNav, type NavItem } from '../data/siteMenu'
+import { pageIndex, withSlash } from './site'
 import type { ContentTable, ImageRef, PagePack, RelatedLink, Section } from './pages'
 
 export function plainText(s: string) {
@@ -80,13 +82,13 @@ function cleanBullets(bullets: string[] | undefined): string[] {
   return out
 }
 
-function cleanParagraphs(paragraphs: string[] | undefined): string[] {
+function cleanParagraphs(paragraphs: string[] | undefined, keep: Set<string> = new Set()): string[] {
   if (!paragraphs?.length) return []
   const out: string[] = []
   for (const raw of paragraphs) {
     const text = plainText(raw).trim()
     if (!text) continue
-    if (text.length < 40 && !/[.!?]$/.test(text) && !text.includes('<a ')) continue
+    if (text.length < 40 && !/[.!?]$/.test(text) && !text.includes('<a ') && !keep.has(text)) continue
     out.push(unglue(raw.trim()))
   }
   return out.length ? out : paragraphs.map((p) => unglue(p.trim())).filter(Boolean)
@@ -175,7 +177,7 @@ function stripAll(items: string[] | undefined) {
 function normalizeSections(sections: Section[], pageH1: string): Section[] {
   return (sections || []).map((sec) => ({
     ...sec,
-    paragraphs: splitReadable(cleanParagraphs(stripAll(sec.paragraphs))),
+    paragraphs: splitReadable(cleanParagraphs(stripAll(sec.paragraphs), new Set((sec.keep || []).map((t) => plainText(t))))),
     bullets: cleanBullets(stripAll(sec.bullets)),
     tables: (sec.tables || []).map((t) => ({
       headers: (t.headers || []).map(stripBoilerplate),
@@ -187,27 +189,81 @@ function normalizeSections(sections: Section[], pageH1: string): Section[] {
   }))
 }
 
-/** Related links first (labels from the target page's H1), then other article pages. */
-function buildSidebarLinks(pack: PagePack, currentPath: string): RelatedLink[] {
+function samePath(href: string, path: string) {
+  if (!href.startsWith('/')) return false
+  return withSlash(href.split(/[?#]/)[0]) === path
+}
+
+function findNavContext(
+  items: NavItem[],
+  path: string,
+  parent: NavItem | null,
+): { node: NavItem; parent: NavItem | null } | null {
+  for (const item of items) {
+    if (samePath(item.href, path)) return { node: item, parent }
+    if (item.children?.length) {
+      const found = findNavContext(item.children, path, item)
+      if (found) return found
+    }
+  }
+  return null
+}
+
+function tidyLabel(label: string) {
+  let text = label.trim()
+  if (text.length > 3 && text === text.toUpperCase()) text = text.charAt(0) + text.slice(1).toLowerCase()
+  return text.charAt(0).toUpperCase() + text.slice(1)
+}
+
+function linksFrom(items: NavItem[] | undefined, currentPath: string): RelatedLink[] {
   const seen = new Set<string>()
   const out: RelatedLink[] = []
-  const push = (href: string, label?: string) => {
-    const r = resolveHref(href)
-    if (r.type !== 'route') return
-    const path = withSlash(r.to.replace(/[?#].*$/, ''))
+  for (const item of items || []) {
+    if (!item.href.startsWith('/')) continue
+    const path = withSlash(item.href.split(/[?#]/)[0])
+    if (path === currentPath || seen.has(path)) continue
     const entry = pageIndex.get(path)
-    if (!entry || entry.kind !== 'article' || entry.noindex) return
-    if (path === currentPath || seen.has(path)) return
+    if (!entry || entry.noindex) continue
     seen.add(path)
-    out.push({ href: path, label: entry.h1 || label?.replace(/^["“]|["”]$/g, '').trim() || '' })
+    out.push({ href: path, label: tidyLabel(item.label) })
+    if (out.length >= 16) break
   }
+  return out
+}
 
-  for (const item of pack.relatedLinks || []) push(item.href, item.label)
-  for (const p of pages) {
-    if (out.length >= 14) break
-    push(p.path)
+export type Sidebar = {
+  links: RelatedLink[]
+  heading: string
+  note: string
+}
+
+/** Menu siblings when this page sits in the service menu. Otherwise the published popular tests. */
+function buildSidebar(currentPath: string): Sidebar {
+  const ctx = findNavContext(siteNav, currentPath, null)
+  if (ctx?.node.children?.length) {
+    const links = linksFrom(ctx.node.children, currentPath)
+    if (links.length) {
+      const label = ctx.node.label
+      if (/^about/i.test(label)) {
+        return { links, heading: 'About the laboratory', note: 'Accreditation, fees and terms.' }
+      }
+      if (/contact/i.test(label)) {
+        return { links, heading: 'Other ways to reach us', note: 'Support and the enquiry form.' }
+      }
+      return { links, heading: 'Tests in this service', note: 'Open a standard to see the scope.' }
+    }
   }
-  return out.slice(0, 14)
+  if (ctx?.parent?.children?.length) {
+    const links = linksFrom(ctx.parent.children, currentPath)
+    if (links.length) {
+      return { links, heading: 'More in this group', note: ctx.parent.label }
+    }
+  }
+  const links = popularTests
+    .map((item) => ({ href: withSlash(item.href.split(/[?#]/)[0]), label: item.label }))
+    .filter((item) => item.href !== currentPath && pageIndex.get(item.href) && !pageIndex.get(item.href)!.noindex)
+    .slice(0, 8)
+  return { links, heading: 'Popular tests', note: 'Standards clients book most often.' }
 }
 
 export type StoryBlock = { sec: Section; index: number; images: Figure[] }
@@ -247,7 +303,7 @@ export function articleModel(pack: PagePack) {
     faqSections,
     mediaCount: Math.min(allImages.length, 8),
     moduleCount: storySections.length,
-    sidebar: buildSidebarLinks(pack, pack.path),
+    sidebar: buildSidebar(pack.path),
   }
 }
 

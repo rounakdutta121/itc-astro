@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/midmeasuring-instrument-directive-instruction.webp",
-  "heroPortrait": "/images/page-heroes/midmeasuring-instrument-directive-instruction-portrait.webp",
+  "heroPortrait": "/images/page-heroes/midmeasuring-instrument-directive-instruction.webp",
   "generatedIntro": "/images/page-sections/midmeasuring-instrument-directive-instruction-s1.webp",
   "generatedMid": "/images/page-sections/midmeasuring-instrument-directive-instruction-s2.webp",
   "generatedSections": [
@@ -186,5 +186,6 @@
   "wpType": "page",
   "datePublished": "2022-10-13T06:32:55+00:00",
   "dateModified": "2022-11-22T11:31:45+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/p9.webp"
+  "ogImage": "/wp-content/uploads/2022/10/p9.webp",
+  "heroAlt": "Measuring instrument testing – MID (Measuring Instrument Directive)"
 }

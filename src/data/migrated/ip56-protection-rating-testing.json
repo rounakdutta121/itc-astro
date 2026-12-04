@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip56-protection-rating-testing.webp",
-  "heroPortrait": "/images/page-heroes/ip56-protection-rating-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip56-protection-rating-testing.webp",
   "generatedIntro": "/images/page-sections/ip56-protection-rating-testing-s1.webp",
   "generatedMid": "/images/page-sections/ip56-protection-rating-testing-s2.webp",
   "generatedSections": [
@@ -319,5 +319,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2026-02-15T08:27:39+00:00",
-  "dateModified": "2026-10-05T09:17:29+00:00"
+  "dateModified": "2026-10-05T09:17:29+00:00",
+  "heroAlt": "IP66 water jet test on an outdoor luminaire – IP56 Testing Lab in India | IEC 60529 | ITC India"
 }

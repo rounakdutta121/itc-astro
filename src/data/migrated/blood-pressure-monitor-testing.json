@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/blood-pressure-monitor-testing.webp",
-  "heroPortrait": "/images/page-heroes/blood-pressure-monitor-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/blood-pressure-monitor-testing.webp",
   "generatedIntro": "/images/page-sections/blood-pressure-monitor-testing-s1.webp",
   "generatedMid": "/images/page-sections/blood-pressure-monitor-testing-s2.webp",
   "generatedSections": [
@@ -188,5 +188,6 @@
   "wpType": "page",
   "datePublished": "2021-12-14T07:14:07+00:00",
   "dateModified": "2021-12-14T07:14:09+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/BP-monitor-Testing.jpg"
+  "ogImage": "/wp-content/uploads/2021/12/BP-monitor-Testing.jpg",
+  "heroAlt": "Blood pressure monitor test with simulator"
 }

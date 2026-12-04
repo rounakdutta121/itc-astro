@@ -14,6 +14,8 @@ export type Section = {
   bullets: string[]
   tables?: ContentTable[]
   images?: ImageRef[]
+  /** Short live lines that must stay visible (migration audit 3 Dec), even under 40 characters. */
+  keep?: string[]
 }
 export type RelatedLink = { href: string; label: string }
 
@@ -26,6 +28,8 @@ export type PagePack = PageSeo & {
   scrapedImages?: ImageRef[]
   hero: string | null
   heroPortrait?: string | null
+  /** Descriptive alt for the hero photograph. Empty means the banner stays decorative. */
+  heroAlt?: string
   relatedLinks?: RelatedLink[]
   /** Page text imported from WordPress by scripts/import-itc-content.mjs */
   contentHtml?: string

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/antenna-and-convertor-testing.webp",
-  "heroPortrait": "/images/page-heroes/antenna-and-convertor-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/antenna-and-convertor-testing.webp",
   "generatedIntro": "/images/page-sections/antenna-and-convertor-testing-s1.webp",
   "generatedMid": "/images/page-sections/antenna-and-convertor-testing-s2.webp",
   "generatedSections": [
@@ -47,10 +47,27 @@
       "images": []
     },
     {
+      "heading": "Critical Tests as perIEC 60950-1 and IS 13252 part 1:",
+      "paragraphs": [
+        "Main Tests"
+      ],
+      "bullets": [
+        "Heating under Normal Operating Condition",
+        "Constructional Requirements",
+        "Protection from Electric Shock"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Earth Provision",
       "paragraphs": [],
       "bullets": [
-        "Stability"
+        "Stability",
+        "Protection Against Hazards",
+        "Resistance to Fire",
+        "Touch Current and Protective Conductor Current",
+        "Electric Strength"
       ],
       "tables": [],
       "images": []
@@ -60,20 +77,12 @@
     {
       "src": "/images/migrated/antenna-and-convertor-testing/059a99bd3052.jpg",
       "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/antenna-and-convertor-testing/2605f2733a1d.jpg",
-      "alt": ""
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/antenna-and-convertor-testing/059a99bd3052.jpg",
       "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/antenna-and-convertor-testing/2605f2733a1d.jpg",
-      "alt": ""
     }
   ],
   "relatedLinks": [
@@ -183,5 +192,6 @@
   "wpType": "page",
   "datePublished": "2021-12-04T08:28:43+00:00",
   "dateModified": "2021-12-04T08:28:44+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/antenna-and-convertor-testing-1.jpg"
+  "ogImage": "/wp-content/uploads/2021/12/antenna-and-convertor-testing-1.jpg",
+  "heroAlt": "Telecom equipment test – Antenna and Convertor Testing"
 }

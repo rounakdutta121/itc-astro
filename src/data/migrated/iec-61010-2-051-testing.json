@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61010-2-051-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-61010-2-051-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61010-2-051-testing.webp",
   "generatedIntro": "/images/page-sections/iec-61010-2-051-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-61010-2-051-testing-s2.webp",
   "generatedSections": [
@@ -331,5 +331,6 @@
   "wpType": "page",
   "datePublished": "2026-07-09T07:05:18+00:00",
   "dateModified": "2026-10-14T04:28:16+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-2-051-Laboratory-Testing-Banner-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IEC-61010-2-051-Laboratory-Testing-Banner-1024x578.webp",
+  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-051 Testing for Laboratory Mixing & Stirring Equipment"
 }

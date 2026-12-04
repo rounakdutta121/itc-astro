@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60601-2-27-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-60601-2-27-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-2-27-testing.webp",
   "generatedIntro": "/images/page-sections/iec-60601-2-27-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-60601-2-27-testing-s2.webp",
   "generatedSections": [
@@ -46,7 +46,8 @@
     {
       "heading": "What is electro cardiographic monitoring equipment?",
       "paragraphs": [
-        "Electrocardiographic (ECG) monitoring equipment is used to measure and record the electrical activity of the heart. This information can be used to diagnose and treat cardiac conditions. ECG equipment typically consists of sensors that are placed on the skin to detect electrical signals from the heart, as well as a recorder that displays and stores the data. The sensors are usually placed on the chest, but may also be placed on the wrists or ankles. ECG data can be used to diagnose a wide variety of cardiac conditions, including arrhythmias, heart attacks, and congenital heart defects. In addition, ECG data is used to monitor effects of medications or devices that are used to treat cardiac conditions."
+        "Electrocardiographic (ECG) monitoring equipment is used to measure and record the electrical activity of the heart. This information can be used to diagnose and treat cardiac conditions. ECG equipment typically consists of sensors that are placed on the skin to detect electrical signals from the heart, as well as a recorder that displays and stores the data. The sensors are usually placed on the chest, but may also be placed on the wrists or ankles. ECG data can be used to diagnose a wide variety of cardiac conditions, including arrhythmias, heart attacks, and congenital heart defects. In addition, ECG data is used to monitor effects of medications or devices that are used to treat cardiac conditions.",
+        "IEC 60601-2-27 electro cardiographic monitoring"
       ],
       "bullets": [],
       "tables": [],
@@ -94,13 +95,13 @@
   "images": [
     {
       "src": "/images/migrated/iec-60601-2-27-testing/fe3f4ff4b7a0.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ECG patient monitor screen with heart rhythm waveforms, tested to IEC 60601-2-27"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-60601-2-27-testing/fe3f4ff4b7a0.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ECG patient monitor screen with heart rhythm waveforms, tested to IEC 60601-2-27"
     }
   ],
   "relatedLinks": [
@@ -210,5 +211,6 @@
   "wpType": "page",
   "datePublished": "2023-01-05T05:44:14+00:00",
   "dateModified": "2026-02-14T06:42:52+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/honemahhcxi-1024x684.jpg"
+  "ogImage": "/wp-content/uploads/2022/12/honemahhcxi-1024x684.jpg",
+  "heroAlt": "Patient monitor ECG test – IEC 60601-2-27 Testing for ECG Monitoring Equipment"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-2-76-safety-of-electric-fence-energizers-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-2-76-safety-of-electric-fence-energizers-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-2-76-safety-of-electric-fence-energizers-testing.webp",
   "generatedIntro": "/images/page-sections/iec-60335-2-76-safety-of-electric-fence-energizers-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-2-76-safety-of-electric-fence-energizers-testing-s2.webp",
   "generatedSections": [
@@ -85,7 +85,7 @@
   "images": [
     {
       "src": "/images/migrated/iec-60335-2-76-safety-of-electric-fence-energizers-testing/7405876850b9.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Electric fence with a warning sign on a wooden post, powered by a fence energizer under IEC 60335-2-76"
     },
     {
       "src": "/images/migrated/iec-60335-2-76-safety-of-electric-fence-energizers-testing/e5900967b503.jpg",
@@ -95,7 +95,7 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-60335-2-76-safety-of-electric-fence-energizers-testing/7405876850b9.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Electric fence with a warning sign on a wooden post, powered by a fence energizer under IEC 60335-2-76"
     },
     {
       "src": "/images/migrated/iec-60335-2-76-safety-of-electric-fence-energizers-testing/e5900967b503.jpg",
@@ -209,5 +209,6 @@
   "wpType": "page",
   "datePublished": "2023-07-21T11:30:13+00:00",
   "dateModified": "2023-07-21T11:30:19+00:00",
-  "ogImage": "/wp-content/uploads/2023/07/evswgv-ps2y-1024x683.jpg"
+  "ogImage": "/wp-content/uploads/2023/07/evswgv-ps2y-1024x683.jpg",
+  "heroAlt": "Washing machine safety test – IEC 60335-2-76 Safety of Electric Fence Energizers Testing"
 }

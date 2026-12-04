@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-pyranometer.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-pyranometer-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-pyranometer.webp",
   "generatedIntro": "/images/page-sections/calibration-of-pyranometer-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-pyranometer-s2.webp",
   "generatedSections": [
@@ -117,7 +117,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-pyranometer/cf64e87b79db.jpg",
-      "alt": ""
+      "alt": "Two pyranometers side by side under a lamp during comparison calibration"
     },
     {
       "src": "/images/migrated/calibration-of-pyranometer/ece55f754b19.webp",
@@ -131,7 +131,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-pyranometer/cf64e87b79db.jpg",
-      "alt": ""
+      "alt": "Two pyranometers side by side under a lamp during comparison calibration"
     },
     {
       "src": "/images/migrated/calibration-of-pyranometer/ece55f754b19.webp",
@@ -148,5 +148,6 @@
   "wpType": "post",
   "datePublished": "2017-10-26T06:20:51+00:00",
   "dateModified": "2021-06-05T04:58:34+00:00",
-  "ogImage": "/wp-content/uploads/2021/06/pyranometer.webp"
+  "ogImage": "/wp-content/uploads/2021/06/pyranometer.webp",
+  "heroAlt": "Pyranometer calibration rack – Calibration of Pyranometer"
 }

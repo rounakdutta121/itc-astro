@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip69k-protection-rating-testing.webp",
-  "heroPortrait": "/images/page-heroes/ip69k-protection-rating-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip69k-protection-rating-testing.webp",
   "generatedIntro": "/images/page-sections/ip69k-protection-rating-testing-s1.webp",
   "generatedMid": "/images/page-sections/ip69k-protection-rating-testing-s2.webp",
   "generatedSections": [
@@ -319,5 +319,6 @@
   "wpType": "page",
   "datePublished": "2026-02-16T07:29:08+00:00",
   "dateModified": "2026-10-13T11:03:45+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IP69K-Testing_-High-Pressure-Protection-1024x576.webp"
+  "ogImage": "/wp-content/uploads/2026/10/IP69K-Testing_-High-Pressure-Protection-1024x576.webp",
+  "heroAlt": "IP69K high-pressure water jet test – IP69K Testing Lab in India | ISO 20653 | ITC India"
 }

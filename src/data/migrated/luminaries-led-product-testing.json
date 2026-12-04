@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/luminaries-led-product-testing.webp",
-  "heroPortrait": "/images/page-heroes/luminaries-led-product-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/luminaries-led-product-testing.webp",
   "generatedIntro": "/images/page-sections/luminaries-led-product-testing-s1.webp",
   "generatedMid": "/images/page-sections/luminaries-led-product-testing-s2.webp",
   "generatedSections": [
@@ -52,7 +52,9 @@
         "Protection against electric c shock",
         "Resistance to Dust, Solid objective and Moisture",
         "Insulation Resistance and electric Strength.",
-        "Creepage and Clearances distances"
+        "Creepage and Clearances distances",
+        "Endurance and Thermal Test",
+        "Resistance to Heat ,Fire and Tracking"
       ],
       "tables": [],
       "images": []
@@ -223,5 +225,6 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:16:53+00:00",
   "dateModified": "2020-11-23T08:07:02+00:00",
-  "ogImage": "/wp-content/uploads/2015/03/21.jpg"
+  "ogImage": "/wp-content/uploads/2015/03/21.jpg",
+  "heroAlt": "Photometric test of an LED luminaire – Luminaires / LED Product Testing"
 }

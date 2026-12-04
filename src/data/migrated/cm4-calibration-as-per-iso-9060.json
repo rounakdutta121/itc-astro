@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/cm4-calibration-as-per-iso-9060.webp",
-  "heroPortrait": "/images/page-heroes/cm4-calibration-as-per-iso-9060-portrait.webp",
+  "heroPortrait": "/images/page-heroes/cm4-calibration-as-per-iso-9060.webp",
   "generatedIntro": "/images/page-sections/cm4-calibration-as-per-iso-9060-s1.webp",
   "generatedMid": "/images/page-sections/cm4-calibration-as-per-iso-9060-s2.webp",
   "generatedSections": [
@@ -74,13 +74,13 @@
   "images": [
     {
       "src": "/images/migrated/cm4-calibration-as-per-iso-9060/32957c989a33.webp",
-      "alt": "CM4 calibration as per ISO 9060"
+      "alt": "Readout unit with display and control knob beside an optical assembly for CM4 calibration to ISO 9060"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/cm4-calibration-as-per-iso-9060/32957c989a33.webp",
-      "alt": "CM4 calibration as per ISO 9060"
+      "alt": "Readout unit with display and control knob beside an optical assembly for CM4 calibration to ISO 9060"
     }
   ],
   "relatedLinks": [
@@ -189,5 +189,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-01-25T06:59:44+00:00",
-  "dateModified": "2023-01-25T06:59:45+00:00"
+  "dateModified": "2023-01-25T06:59:45+00:00",
+  "heroAlt": "Pyranometer calibration rack – CM4 Calibration as per ISO 9060"
 }

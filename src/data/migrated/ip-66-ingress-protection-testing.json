@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/ip-66-ingress-protection-testing.webp",
-  "heroPortrait": "/images/page-heroes/ip-66-ingress-protection-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/ip-66-ingress-protection-testing.webp",
   "generatedIntro": "/images/page-sections/ip-66-ingress-protection-testing-s1.webp",
   "generatedMid": "/images/page-sections/ip-66-ingress-protection-testing-s2.webp",
   "generatedSections": [
@@ -54,11 +54,15 @@
     {
       "heading": "Pros and Cons of IP66-Ingress Protection Testing",
       "paragraphs": [
-        "When it comes to deciding whether or not to have IP66-ingress protection testing done on your products, there are a few things to consider. Here are some of the pros and cons of this type of testing: Pros: -Can ensure that your product is dust-tight and protected against powerful water jets -It give you peace of mind knowing that your product can withstand harsh conditions -Can help you avoid potential problems down the road Cons: -Can be expensive -May not be necessary for all products"
+        "When it comes to deciding whether or not to have IP66-ingress protection testing done on your products, there are a few things to consider. Here are some of the pros and cons of this type of testing: Pros: -Can ensure that your product is dust-tight and protected against powerful water jets -It give you peace of mind knowing that your product can withstand harsh conditions -Can help you avoid potential problems down the road Cons: -Can be expensive -May not be necessary for all products",
+        "IP 66- Testing"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "IP 66- Testing"
+      ]
     },
     {
       "heading": "What Products to Test with IP66-Ingress Protection?",
@@ -189,5 +193,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-03-11T07:32:30+00:00",
-  "dateModified": "2023-03-11T07:32:32+00:00"
+  "dateModified": "2023-03-11T07:32:32+00:00",
+  "heroAlt": "IP66 water jet test on an outdoor luminaire – IP 66 – Ingress Protection Testing",
+  "ogImage": "/og/ip-66-ingress-protection-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

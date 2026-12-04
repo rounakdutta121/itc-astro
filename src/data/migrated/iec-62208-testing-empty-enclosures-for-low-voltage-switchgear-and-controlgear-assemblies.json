@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies.webp",
-  "heroPortrait": "/images/page-heroes/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies.webp",
   "generatedIntro": "/images/page-sections/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies-s1.webp",
   "generatedMid": "/images/page-sections/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies-s2.webp",
   "generatedSections": [
@@ -104,29 +104,29 @@
   "images": [
     {
       "src": "/images/migrated/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/38951f4a37d8.webp",
-      "alt": "IEC 62208 testing empty enclosures for low-voltage switchgear and controlgear assemblies"
+      "alt": "Row of low-voltage switchgear enclosures on test benches for IEC 62208 testing"
     },
     {
       "src": "/images/migrated/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/fc6a2a0179fd.webp",
-      "alt": "IEC 62208 testing empty enclosures for low-voltage switchgear and controlgear assemblies"
+      "alt": "White modular controlgear panel enclosure with compartment doors"
     },
     {
       "src": "/images/migrated/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/42f90c80960e.webp",
-      "alt": "IEC 62208 testing empty enclosures for low-voltage switchgear and controlgear assemblies"
+      "alt": "Switchgear cabinets with open doors on a factory floor"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/38951f4a37d8.webp",
-      "alt": "IEC 62208 testing empty enclosures for low-voltage switchgear and controlgear assemblies"
+      "alt": "Row of low-voltage switchgear enclosures on test benches for IEC 62208 testing"
     },
     {
       "src": "/images/migrated/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/fc6a2a0179fd.webp",
-      "alt": "IEC 62208 testing empty enclosures for low-voltage switchgear and controlgear assemblies"
+      "alt": "White modular controlgear panel enclosure with compartment doors"
     },
     {
       "src": "/images/migrated/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/42f90c80960e.webp",
-      "alt": "IEC 62208 testing empty enclosures for low-voltage switchgear and controlgear assemblies"
+      "alt": "Switchgear cabinets with open doors on a factory floor"
     }
   ],
   "relatedLinks": [
@@ -235,5 +235,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-02-10T09:57:28+00:00",
-  "dateModified": "2023-02-10T10:04:27+00:00"
+  "dateModified": "2023-02-10T10:04:27+00:00",
+  "heroAlt": "Empty steel enclosure with the door open and a bare mounting plate",
+  "ogImage": "/og/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

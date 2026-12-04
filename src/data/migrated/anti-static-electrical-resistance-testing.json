@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/anti-static-electrical-resistance-testing.webp",
-  "heroPortrait": "/images/page-heroes/anti-static-electrical-resistance-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/anti-static-electrical-resistance-testing.webp",
   "generatedIntro": "/images/page-sections/anti-static-electrical-resistance-testing-s1.webp",
   "generatedMid": "/images/page-sections/anti-static-electrical-resistance-testing-s2.webp",
   "generatedSections": [
@@ -98,29 +98,29 @@
   "images": [
     {
       "src": "/images/migrated/anti-static-electrical-resistance-testing/acb51d13536b.webp",
-      "alt": "Anti-static Electrical Resistance Testing"
+      "alt": "Coloured test leads connected to a clamped sample in an anti-static resistance test fixture"
     },
     {
       "src": "/images/migrated/anti-static-electrical-resistance-testing/585558e03657.webp",
-      "alt": "Anti-static Electrical Resistance Testing"
+      "alt": "Hands positioning a cylindrical electrode on a sample to measure surface resistance"
     },
     {
       "src": "/images/migrated/anti-static-electrical-resistance-testing/45779463bb01.webp",
-      "alt": "Anti-static Electrical Resistance Testing"
+      "alt": "Benchtop resistance meter with electrode used for anti-static electrical resistance testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/anti-static-electrical-resistance-testing/acb51d13536b.webp",
-      "alt": "Anti-static Electrical Resistance Testing"
+      "alt": "Coloured test leads connected to a clamped sample in an anti-static resistance test fixture"
     },
     {
       "src": "/images/migrated/anti-static-electrical-resistance-testing/585558e03657.webp",
-      "alt": "Anti-static Electrical Resistance Testing"
+      "alt": "Hands positioning a cylindrical electrode on a sample to measure surface resistance"
     },
     {
       "src": "/images/migrated/anti-static-electrical-resistance-testing/45779463bb01.webp",
-      "alt": "Anti-static Electrical Resistance Testing"
+      "alt": "Benchtop resistance meter with electrode used for anti-static electrical resistance testing"
     }
   ],
   "relatedLinks": [
@@ -229,5 +229,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-02-14T10:40:46+00:00",
-  "dateModified": "2023-02-14T10:40:47+00:00"
+  "dateModified": "2023-02-14T10:40:47+00:00",
+  "heroAlt": "Surface resistance electrodes on a floor tile",
+  "ogImage": "/og/anti-static-electrical-resistance-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

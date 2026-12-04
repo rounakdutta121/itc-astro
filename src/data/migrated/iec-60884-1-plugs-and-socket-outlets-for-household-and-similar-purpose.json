@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose.webp",
-  "heroPortrait": "/images/page-heroes/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose.webp",
   "generatedIntro": "/images/page-sections/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose-s1.webp",
   "generatedMid": "/images/page-sections/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose-s2.webp",
   "generatedSections": [
@@ -193,5 +193,8 @@
   "wpType": "page",
   "datePublished": "2020-11-23T07:00:46+00:00",
   "dateModified": "2020-11-23T07:00:48+00:00",
-  "ogImage": "/wp-content/uploads/2020/04/plug-and-socket-testing-e1606114611107.webp"
+  "ogImage": "/og/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose.jpg",
+  "heroAlt": "Household plug and socket held in a test fixture",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

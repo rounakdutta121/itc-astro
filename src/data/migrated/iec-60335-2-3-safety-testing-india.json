@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-2-3-safety-testing-india.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-2-3-safety-testing-india-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-2-3-safety-testing-india.webp",
   "generatedIntro": "/images/page-sections/iec-60335-2-3-safety-testing-india-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-2-3-safety-testing-india-s2.webp",
   "generatedSections": [
@@ -337,5 +337,8 @@
   "wpType": "page",
   "datePublished": "2026-05-21T15:53:53+00:00",
   "dateModified": "2026-10-14T08:35:45+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/IEC-60335-2-3-Electric-Iron-Testing-1024x577.webp"
+  "ogImage": "/og/iec-60335-2-3-safety-testing-india.jpg",
+  "heroAlt": "Electric iron soleplate fitted with a thermocouple during a safety test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-62444-for-cable-gland-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-62444-for-cable-gland-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-62444-for-cable-gland-testing.webp",
   "generatedIntro": "/images/page-sections/iec-62444-for-cable-gland-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-62444-for-cable-gland-testing-s2.webp",
   "generatedSections": [
@@ -102,13 +102,13 @@
   "images": [
     {
       "src": "/images/migrated/iec-62444-for-cable-gland-testing/d015a8fc63f0.jpg",
-      "alt": "Cable Gland Anchorage Pull Test Apparatus, Packaging Type: Box at Rs 72500  in Vadodara"
+      "alt": "Cable gland anchorage pull test apparatus for IEC 62444 testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-62444-for-cable-gland-testing/d015a8fc63f0.jpg",
-      "alt": "Cable Gland Anchorage Pull Test Apparatus, Packaging Type: Box at Rs 72500  in Vadodara"
+      "alt": "Cable gland anchorage pull test apparatus for IEC 62444 testing"
     }
   ],
   "relatedLinks": [
@@ -217,5 +217,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-05-03T17:53:35+00:00",
-  "dateModified": "2023-05-03T17:53:36+00:00"
+  "dateModified": "2023-05-03T17:53:36+00:00",
+  "heroAlt": "Cable gland in a tensile test frame with a hanging load",
+  "ogImage": "/og/iec-62444-for-cable-gland-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -70,7 +70,7 @@
     ),
     radial-gradient(
       ellipse 70% 55% at 50% 48%,
-      rgba(5, 22, 54, 0.42) 0%,
+      rgba(5, 22, 54, 0.58) 0%,
       rgba(5, 22, 54, 0.12) 70%,
       transparent 100%
     );
@@ -263,6 +263,20 @@
 .hero__dot.is-active {
   background: #fff;
   transform: scale(1.25);
+}
+
+.hero__pause {
+  margin-top: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: rgba(5, 22, 54, 0.35);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  font: inherit;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
 }
 
 @media (prefers-reduced-motion: reduce) {

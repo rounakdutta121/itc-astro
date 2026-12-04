@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/rain-test-services-india.webp",
-  "heroPortrait": "/images/page-heroes/rain-test-services-india-portrait.webp",
+  "heroPortrait": "/images/page-heroes/rain-test-services-india.webp",
   "generatedIntro": "/images/page-sections/rain-test-services-india-s1.webp",
   "generatedMid": "/images/page-sections/rain-test-services-india-s2.webp",
   "generatedSections": [
@@ -180,13 +180,13 @@
   "images": [
     {
       "src": "/images/migrated/rain-test-services-india/771cd4c3d952.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India rain testing services banner with an electrical enclosure under water spray in a water ingress lab"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/rain-test-services-india/771cd4c3d952.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India rain testing services banner with an electrical enclosure under water spray in a water ingress lab"
     }
   ],
   "relatedLinks": [
@@ -296,5 +296,6 @@
   "wpType": "page",
   "datePublished": "2026-02-16T07:58:41+00:00",
   "dateModified": "2026-10-13T11:05:04+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/ITC-India-Rain-Testing-Services-Banner-1024x512.webp"
+  "ogImage": "/wp-content/uploads/2026/10/ITC-India-Rain-Testing-Services-Banner-1024x512.webp",
+  "heroAlt": "IP66 water jet test on an outdoor luminaire – Rain Test Services in India | Water Ingress Lab | ITC India"
 }

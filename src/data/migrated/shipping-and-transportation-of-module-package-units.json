@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/shipping-and-transportation-of-module-package-units.webp",
-  "heroPortrait": "/images/page-heroes/shipping-and-transportation-of-module-package-units-portrait.webp",
+  "heroPortrait": "/images/page-heroes/shipping-and-transportation-of-module-package-units.webp",
   "generatedIntro": "/images/page-sections/shipping-and-transportation-of-module-package-units-s1.webp",
   "generatedMid": "/images/page-sections/shipping-and-transportation-of-module-package-units-s2.webp",
   "generatedSections": [
@@ -178,5 +178,8 @@
   "wpType": "post",
   "datePublished": "2022-10-13T06:56:43+00:00",
   "dateModified": "2022-10-22T05:28:29+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/P8-2.webp"
+  "ogImage": "/og/shipping-and-transportation-of-module-package-units.jpg",
+  "heroAlt": "Unmarked cartons stacked on a pallet for transport testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -101,6 +101,22 @@
   border-color: var(--blue);
 }
 
+.contact__note {
+  margin: 0.85rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+/* Honeypot – hidden from humans, filled by bots */
+.hp {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
 .contact__form .btn:hover {
   background: var(--blue-bright);
   color: #fff;

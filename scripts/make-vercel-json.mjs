@@ -79,7 +79,10 @@ for (const [oldFile, dest] of Object.entries(extra.files || {})) {
 // 3) Pattern rules (/tag/*, /category/*, extra patterns) after the exact ones
 for (const r of [...patternRules, ...(extra.patterns || [])]) {
   checkTarget(r.destination, r.source)
-  redirects.push({ source: r.source, destination: r.destination, statusCode: 301 })
+  // "/tag/:slug*" does not match "/tag/x/" (trailing slash) on Vercel, so old WordPress tag and
+  // category URLs returned 404. A plain regex group matches every depth, with or without the slash.
+  const source = r.source.replace(//:w+*$/, "/(.*)")
+  redirects.push({ source, destination: r.destination, statusCode: 301 })
 }
 
 // 4) One hop to the trailing-slash URL for everything else (files with an extension excluded).

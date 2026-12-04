@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-humidity-sensor.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-humidity-sensor-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-humidity-sensor.webp",
   "generatedIntro": "/images/page-sections/calibration-of-humidity-sensor-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-humidity-sensor-s2.webp",
   "generatedSections": [
@@ -73,21 +73,21 @@
   "images": [
     {
       "src": "/images/migrated/calibration-of-humidity-sensor/b750509d5e94.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Moisture sensor probe wired to a breadboard circuit, a type of humidity sensor"
     },
     {
       "src": "/images/migrated/calibration-of-humidity-sensor/ec244074bdde.webp",
-      "alt": "CALIBRATION OF HUMIDITY SENSOR"
+      "alt": "Digital thermo-hygrometer showing temperature and humidity readings for humidity sensor calibration"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/calibration-of-humidity-sensor/b750509d5e94.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Moisture sensor probe wired to a breadboard circuit, a type of humidity sensor"
     },
     {
       "src": "/images/migrated/calibration-of-humidity-sensor/ec244074bdde.webp",
-      "alt": "CALIBRATION OF HUMIDITY SENSOR"
+      "alt": "Digital thermo-hygrometer showing temperature and humidity readings for humidity sensor calibration"
     }
   ],
   "relatedLinks": [
@@ -197,5 +197,6 @@
   "wpType": "page",
   "datePublished": "2023-08-24T11:43:09+00:00",
   "dateModified": "2023-08-24T11:43:16+00:00",
-  "ogImage": "/wp-content/uploads/2023/08/hc2.webp"
+  "ogImage": "/wp-content/uploads/2023/08/hc2.webp",
+  "heroAlt": "Humidity sensor calibration – Calibration of Humidity Sensor"
 }

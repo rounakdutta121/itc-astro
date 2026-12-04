@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iot-embedded-system-testing-services.webp",
-  "heroPortrait": "/images/page-heroes/iot-embedded-system-testing-services-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iot-embedded-system-testing-services.webp",
   "generatedIntro": "/images/page-sections/iot-embedded-system-testing-services-s1.webp",
   "generatedMid": "/images/page-sections/iot-embedded-system-testing-services-s2.webp",
   "generatedSections": [
@@ -51,8 +51,10 @@
       "images": []
     },
     {
-      "heading": "IoT and embedded systems typically include",
-      "paragraphs": [],
+      "heading": "🔍 Key Components of IoT & Embedded Systems",
+      "paragraphs": [
+        "IoT and embedded systems typically include"
+      ],
       "bullets": [
         "Hardware (microcontrollers, sensors, power units)",
         "Firmware (real-time OS, device drivers)",
@@ -277,5 +279,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2025-07-01T09:11:37+00:00",
-  "dateModified": "2025-09-25T09:45:38+00:00"
+  "dateModified": "2025-09-25T09:45:38+00:00",
+  "heroAlt": "Electronics and IoT device testing – IoT & Embedded System Testing Services"
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/chemical-analysis-testing.webp",
-  "heroPortrait": "/images/page-heroes/chemical-analysis-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/chemical-analysis-testing.webp",
   "generatedIntro": "/images/page-sections/chemical-analysis-testing-s1.webp",
   "generatedMid": "/images/page-sections/chemical-analysis-testing-s2.webp",
   "generatedSections": [
@@ -100,29 +100,29 @@
   "images": [
     {
       "src": "/images/migrated/chemical-analysis-testing/8008f68b8577.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Analyst in safety glasses running an instrument with spectral data on screen for chemical analysis testing"
     },
     {
       "src": "/images/migrated/chemical-analysis-testing/e1360ede57b2.webp",
-      "alt": "Chemical analysis testing"
+      "alt": "Glass vessels of yellow and blue-green solutions in a laboratory apparatus"
     },
     {
       "src": "/images/migrated/chemical-analysis-testing/ab87de540a76.webp",
-      "alt": "Chemical analysis testing"
+      "alt": "Gloved hands holding a test tube sample for chemical analysis"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/chemical-analysis-testing/8008f68b8577.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Analyst in safety glasses running an instrument with spectral data on screen for chemical analysis testing"
     },
     {
       "src": "/images/migrated/chemical-analysis-testing/e1360ede57b2.webp",
-      "alt": "Chemical analysis testing"
+      "alt": "Glass vessels of yellow and blue-green solutions in a laboratory apparatus"
     },
     {
       "src": "/images/migrated/chemical-analysis-testing/ab87de540a76.webp",
-      "alt": "Chemical analysis testing"
+      "alt": "Gloved hands holding a test tube sample for chemical analysis"
     }
   ],
   "relatedLinks": [
@@ -232,5 +232,8 @@
   "wpType": "page",
   "datePublished": "2023-02-23T06:43:35+00:00",
   "dateModified": "2023-02-23T06:43:36+00:00",
-  "ogImage": "/wp-content/uploads/2023/02/ccf83bivy3q-1024x687.jpg"
+  "ogImage": "/og/chemical-analysis-testing.jpg",
+  "heroAlt": "Autosampler vials beside a benchtop analyser for chemical analysis",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

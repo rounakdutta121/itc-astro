@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-electrical-fast-transients.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-electrical-fast-transients-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-electrical-fast-transients.webp",
   "generatedIntro": "/images/page-sections/calibration-of-electrical-fast-transients-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-electrical-fast-transients-s2.webp",
   "generatedSections": [
@@ -90,7 +90,10 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Example: 2000V Burst = 5V on scope"
+      ]
     },
     {
       "heading": "Ratio with KW1000 -> 1:1000",
@@ -464,5 +467,6 @@
   "wpType": "page",
   "datePublished": "2021-06-23T11:31:31+00:00",
   "dateModified": "2021-06-23T11:31:32+00:00",
-  "ogImage": "/wp-content/uploads/2021/06/Block-diagram-of-calibration.webp"
+  "ogImage": "/wp-content/uploads/2021/06/Block-diagram-of-calibration.webp",
+  "heroAlt": "Calibration of an EMC test generator – Calibration of Electrical Fast Transients"
 }

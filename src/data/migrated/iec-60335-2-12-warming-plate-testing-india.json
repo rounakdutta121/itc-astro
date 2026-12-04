@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60335-2-12-warming-plate-testing-india.webp",
-  "heroPortrait": "/images/page-heroes/iec-60335-2-12-warming-plate-testing-india-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60335-2-12-warming-plate-testing-india.webp",
   "generatedIntro": "/images/page-sections/iec-60335-2-12-warming-plate-testing-india-s1.webp",
   "generatedMid": "/images/page-sections/iec-60335-2-12-warming-plate-testing-india-s2.webp",
   "generatedSections": [
@@ -335,5 +335,8 @@
   "wpType": "page",
   "datePublished": "2023-08-22T11:10:22+00:00",
   "dateModified": "2026-10-14T08:42:17+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Warming-Plate-Safety-Testing-Infographic-1024x576.webp"
+  "ogImage": "/og/iec-60335-2-12-warming-plate-testing-india.jpg",
+  "heroAlt": "Warming plate with a thermocouple during a safety test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

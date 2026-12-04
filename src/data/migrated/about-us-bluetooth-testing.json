@@ -46,7 +46,9 @@
       "paragraphs": [
         "ITC India’s Bluetooth testing scope is as follows:"
       ],
-      "bullets": [],
+      "bullets": [
+        "Basic Rate (BR)"
+      ],
       "tables": [],
       "images": []
     },
@@ -246,5 +248,6 @@
       "label": "CALIBRATION OF PROFILE PROJECTORS"
     }
   ],
-  "contentSource": "bluetooth-testing.json (scraped from the live /about-us/bluetooth-testing/ page)"
+  "contentSource": "bluetooth-testing.json (scraped from the live /about-us/bluetooth-testing/ page)",
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber"
 }

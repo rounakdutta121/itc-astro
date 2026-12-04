@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/face-mask-testing-lab.webp",
-  "heroPortrait": "/images/page-heroes/face-mask-testing-lab-portrait.webp",
+  "heroPortrait": "/images/page-heroes/face-mask-testing-lab.webp",
   "generatedIntro": "/images/page-sections/face-mask-testing-lab-s1.webp",
   "generatedMid": "/images/page-sections/face-mask-testing-lab-s2.webp",
   "generatedSections": [
@@ -31,11 +31,15 @@
       "paragraphs": [
         "In the United States, respirator production is regulated by NIOSH. These devices take the place of N95 disposable respirators and are typically reserved for medical and professional personnel.",
         "In Europe, respirators must be of the same mind following EN 149, which outlines the requirements for three types of particle-filtering respirators: FFP1, FFP2 and FFP3, with China and India also having respirator standards and study requirements in place.",
+        "EN 149 N95 Facemask Testing in Lab",
         "Face mask are tested typically for <a href=\"/face-mask-testing-lab/#bfetestinglab\">Bacterial Filter Efficiency</a>"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "EN 149 N95 Facemask Testing in Lab"
+      ]
     },
     {
       "heading": "Difference Between a Respirator and Face mask",
@@ -45,17 +49,31 @@
         "This gives pleasing breathability to use as the tendency part doesn’t fall out after the entryway to the mouth.",
         "It is intended to obtain the entire near-facial fit and not examine the efficient filtration of airborne particles, dust particles, and infectious agents.",
         "Particulate respirator is most commonly used for COVID-19 prevention as it intends to filter out airborne particles.",
-        "Similar to medical masks, respirators that are meant to prevent transmission of disease or topic to strict regulatory standards in oscillate countries by now best made commercially understandable."
+        "Similar to medical masks, respirators that are meant to prevent transmission of disease or topic to strict regulatory standards in oscillate countries by now best made commercially understandable.",
+        "N 95 Face mask",
+        "A Particulate respirator",
+        "ITC India is capable of testing N95 Respirator Masks for safety in accordance with the following standards:"
       ],
-      "bullets": [],
+      "bullets": [
+        "ANSI Z 87.1,"
+      ],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "N 95 Face mask",
+        "A Particulate respirator"
+      ]
     },
     {
       "heading": "ASTM 1862,",
       "paragraphs": [],
       "bullets": [
-        "CPSC-CS-191-53"
+        "CPSC-CS-191-53",
+        "MIL-STD 36954C",
+        "29 CFR 1910.134",
+        "IS 9473/EN 149",
+        "NIOSH TEB-APR-STP-059",
+        "NIOSH TEB-APR-STP-007"
       ],
       "tables": [],
       "images": []
@@ -76,11 +94,15 @@
         "These are the numerous kinds of masks and respirators, as described by the Centres for Disease Control and Prevention for Medical Systems.",
         "Cloth: Cloth masks may be crafted from loads of fabric. Lots of other kinds of material masks are available.",
         "Surgical or Procedure Masks: Disposable technique masks are broadly possible. They are, every now and then, known as surgical masks or clinical technique masks.",
-        "KN95 Respirators (and identical alternatives): A few respirators are supposed to be examined to fulfil global requirements. The most commonly acquired mask assemblies globally are the KN95 respirators."
+        "KN95 Respirators (and identical alternatives): A few respirators are supposed to be examined to fulfil global requirements. The most commonly acquired mask assemblies globally are the KN95 respirators.",
+        "KN 95 Respirator mask Testing"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "KN 95 Respirator mask Testing"
+      ]
     },
     {
       "heading": "The N95 respirator is one of the most distinguished respirators assigned by the NIOSH.",
@@ -114,9 +136,11 @@
       "images": []
     },
     {
-      "heading": "Bacterial Filtration Efficiency (BFE) and Particle Filtration Efficiency (PFE)",
+      "heading": "(BFE & PFE) filtration testing for Face mask",
       "paragraphs": [
-        "Bacterial Filtration Efficiency and Particle Filtration Efficiency are likely the most critical checks to be performed on clinical fabric merchandise, which includes surgical masks, robes, or caps, in addition to on air filters."
+        "Bacterial Filtration Efficiency (BFE) and Particle Filtration Efficiency (PFE)",
+        "Bacterial Filtration Efficiency and Particle Filtration Efficiency are likely the most critical checks to be performed on clinical fabric merchandise, which includes surgical masks, robes, or caps, in addition to on air filters.",
+        "Bacterial filter efficiency(BFE) testing"
       ],
       "bullets": [],
       "tables": [],
@@ -137,7 +161,8 @@
       "heading": "Bacterial Filtration Efficiency (BFE) Testing Methods for Face Mask",
       "paragraphs": [
         "According to Annex B of EN 14683:2019, BFE is examined as follows:",
-        "1. A specimen of the masks fabric is clamped among a six-degree cascade impactor and an aerosol chamber."
+        "1. A specimen of the masks fabric is clamped among a six-degree cascade impactor and an aerosol chamber.",
+        "Bacterial Filter Efficiency(BFE) as per EN 14683"
       ],
       "bullets": [
         "An aerosol of staphylococcus aureus is added into the aerosol chamber and drawn thru the masks fabric and the impactor beneathneath vacuum.",
@@ -154,7 +179,8 @@
         "The Particle Filtration Efficiency (PFE) check evaluates the non-viable particle retention or filtration performance of clear out out media and different filtration gadgets at sub-micron levels. This check is done on face mask and all clear out out fabric that lets in for filtration at one cubic foot in step with minute (1 cfm) flow.",
         "Particle Filtration Efficiency (PFE) is aimed to decide the up-or downstream performance of clear out out substances and gadgets to maintain sub-micron stage debris.",
         "Also known as the Latex Particle Challenge, this check is done on substances permitting one cubic meter in step with minute (1 cfm) flow.",
-        "The check is done in line with ASTM F2100, for which it’s miles required, and it follows the primary ideas defined in ASTM F2299."
+        "The check is done in line with ASTM F2100, for which it’s miles required, and it follows the primary ideas defined in ASTM F2299.",
+        "particle filter efficiency testing of face mask"
       ],
       "bullets": [],
       "tables": [],
@@ -164,11 +190,15 @@
       "heading": "ASTM F2100 Face mask Testing method",
       "paragraphs": [
         "Filtration performance of the clear out media towards sub-micron debris entails the advent of a particle aerosol. Particles are then detected and counted with a sub-micron particle counter.",
-        "While the ASTM F2100 well known specifies a particle length of zero.1 µm, ITC INDIA have the functionality to check at zero.1 µm, zero.three µm, zero.five µm and 1.zero µm, three µm and five µm"
+        "While the ASTM F2100 well known specifies a particle length of zero.1 µm, ITC INDIA have the functionality to check at zero.1 µm, zero.three µm, zero.five µm and 1.zero µm, three µm and five µm",
+        "Applicable Standards"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Applicable Standards"
+      ]
     },
     {
       "heading": "ASTM F2100",
@@ -371,5 +401,8 @@
   "wpType": "page",
   "datePublished": "2022-07-25T13:04:10+00:00",
   "dateModified": "2022-08-25T07:47:58+00:00",
-  "ogImage": "/wp-content/uploads/2022/07/N95-EN-149-Testing-lab.webp"
+  "ogImage": "/og/face-mask-testing-lab.jpg",
+  "heroAlt": "Respirator on a head-form connected to a filtration test instrument",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

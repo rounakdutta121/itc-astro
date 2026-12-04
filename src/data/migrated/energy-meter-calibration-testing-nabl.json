@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/energy-meter-calibration-testing-nabl.webp",
-  "heroPortrait": "/images/page-heroes/energy-meter-calibration-testing-nabl-portrait.webp",
+  "heroPortrait": "/images/page-heroes/energy-meter-calibration-testing-nabl.webp",
   "generatedIntro": "/images/page-sections/energy-meter-calibration-testing-nabl-s1.webp",
   "generatedMid": "/images/page-sections/energy-meter-calibration-testing-nabl-s2.webp",
   "generatedSections": [
@@ -105,22 +105,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/energy-meter-calibration-testing-nabl/8012d075e0ac.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/content/energy-meter-calibration-testing-nabl-1.webp",
+      "alt": "Portable reference test set with voltage leads and current clamps for energy meter calibration"
     },
     {
       "src": "/images/migrated/energy-meter-calibration-testing-nabl/c1a5b4a6e01d.jpg",
-      "alt": "Digital Energy Meter Calibration Services at Rs 1500/instrument | एनर्जी  मीटर कैलिब्रेशन सर्विसेज, एनर्जी मीटर कैलिब्रेशन सर्विस, एनर्जी मीटर  कैलिब्रेशन की सेवाएं | meter ..."
+      "alt": "Digital multimeter measuring voltage inside an electrical panel during energy meter testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/energy-meter-calibration-testing-nabl/8012d075e0ac.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/content/energy-meter-calibration-testing-nabl-1.webp",
+      "alt": "Portable reference test set with voltage leads and current clamps for energy meter calibration"
     },
     {
       "src": "/images/migrated/energy-meter-calibration-testing-nabl/c1a5b4a6e01d.jpg",
-      "alt": "Digital Energy Meter Calibration Services at Rs 1500/instrument | एनर्जी  मीटर कैलिब्रेशन सर्विसेज, एनर्जी मीटर कैलिब्रेशन सर्विस, एनर्जी मीटर  कैलिब्रेशन की सेवाएं | meter ..."
+      "alt": "Digital multimeter measuring voltage inside an electrical panel during energy meter testing"
     }
   ],
   "relatedLinks": [
@@ -229,5 +229,9 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-02-23T09:43:55+00:00",
-  "dateModified": "2023-02-23T09:43:56+00:00"
+  "dateModified": "2023-02-23T09:43:56+00:00",
+  "heroAlt": "Energy meter calibration bench",
+  "ogImage": "/og/energy-meter-calibration-testing-nabl.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/bs-en-iec-60947-1.webp",
-  "heroPortrait": "/images/page-heroes/bs-en-iec-60947-1-portrait.webp",
+  "heroPortrait": "/images/page-heroes/bs-en-iec-60947-1.webp",
   "generatedIntro": "/images/page-sections/bs-en-iec-60947-1-s1.webp",
   "generatedMid": "/images/page-sections/bs-en-iec-60947-1-s2.webp",
   "generatedSections": [
@@ -172,5 +172,8 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-08-01T09:01:43+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/BS-EN-IEC-60947-1-General-Rules.webp"
+  "ogImage": "/og/bs-en-iec-60947-1.jpg",
+  "heroAlt": "Open switchgear cabinet wired with thermocouples for a temperature-rise test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

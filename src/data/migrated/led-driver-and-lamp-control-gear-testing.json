@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/led-driver-and-lamp-control-gear-testing.webp",
-  "heroPortrait": "/images/page-heroes/led-driver-and-lamp-control-gear-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/led-driver-and-lamp-control-gear-testing.webp",
   "generatedIntro": "/images/page-sections/led-driver-and-lamp-control-gear-testing-s1.webp",
   "generatedMid": "/images/page-sections/led-driver-and-lamp-control-gear-testing-s2.webp",
   "generatedSections": [
@@ -238,5 +238,6 @@
   "contentImportedAt": "2026-11-29T05:46:58.938Z",
   "wpType": "page",
   "datePublished": "2016-12-02T05:53:38+00:00",
-  "dateModified": "2020-11-23T07:31:56+00:00"
+  "dateModified": "2020-11-23T07:31:56+00:00",
+  "heroAlt": "Photometric test of an LED luminaire – LED Driver and Lamp Control Gear Testing"
 }

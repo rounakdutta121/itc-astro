@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/camera-ip-testing.webp",
-  "heroPortrait": "/images/page-heroes/camera-ip-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/camera-ip-testing.webp",
   "generatedIntro": "/images/page-sections/camera-ip-testing-s1.webp",
   "generatedMid": "/images/page-sections/camera-ip-testing-s2.webp",
   "generatedSections": [
@@ -92,15 +92,15 @@
   "images": [
     {
       "src": "/images/migrated/camera-ip-testing/869d91137f44.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Compact digital camera with strap on a table beside printed photos"
     },
     {
       "src": "/images/migrated/camera-ip-testing/e59ef2a89366.webp",
-      "alt": "Camera IP Testing"
+      "alt": "Camera connected by cables to a network unit on a test bench for camera IP testing"
     },
     {
       "src": "/images/migrated/camera-ip-testing/6826129ff28c.webp",
-      "alt": "Camera IP Testing"
+      "alt": "Handheld CCTV tester displaying a live video feed during camera IP testing"
     },
     {
       "src": "/images/migrated/camera-ip-testing/c5cc369e51fc.webp",
@@ -110,15 +110,15 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/camera-ip-testing/869d91137f44.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Compact digital camera with strap on a table beside printed photos"
     },
     {
       "src": "/images/migrated/camera-ip-testing/e59ef2a89366.webp",
-      "alt": "Camera IP Testing"
+      "alt": "Camera connected by cables to a network unit on a test bench for camera IP testing"
     },
     {
       "src": "/images/migrated/camera-ip-testing/6826129ff28c.webp",
-      "alt": "Camera IP Testing"
+      "alt": "Handheld CCTV tester displaying a live video feed during camera IP testing"
     },
     {
       "src": "/images/migrated/camera-ip-testing/c5cc369e51fc.webp",
@@ -231,5 +231,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-01-19T09:09:24+00:00",
-  "ogImage": "/wp-content/uploads/2023/01/nordwood-themes-F3Dde_9thd8-unsplash-1024x683.jpg"
+  "ogImage": "/wp-content/uploads/2023/01/nordwood-themes-F3Dde_9thd8-unsplash-1024x683.jpg",
+  "heroAlt": "IP66 water jet test on an outdoor luminaire – Camera IP Testing"
 }

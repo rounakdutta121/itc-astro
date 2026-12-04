@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/metal-iso-9227-salt-spray-test.webp",
-  "heroPortrait": "/images/page-heroes/metal-iso-9227-salt-spray-test-portrait.webp",
+  "heroPortrait": "/images/page-heroes/metal-iso-9227-salt-spray-test.webp",
   "generatedIntro": "/images/page-sections/metal-iso-9227-salt-spray-test-s1.webp",
   "generatedMid": "/images/page-sections/metal-iso-9227-salt-spray-test-s2.webp",
   "generatedSections": [
@@ -78,7 +78,7 @@
     },
     {
       "src": "/images/migrated/metal-iso-9227-salt-spray-test/7c1f9e9c58c7.jpg",
-      "alt": "Metal - ISO 9227 - Salt spray test"
+      "alt": "Rusted metal beam with peeling paint, the kind of corrosion the ISO 9227 salt spray test predicts"
     },
     {
       "src": "/images/migrated/metal-iso-9227-salt-spray-test/07a06b09d494.webp",
@@ -96,7 +96,7 @@
     },
     {
       "src": "/images/migrated/metal-iso-9227-salt-spray-test/7c1f9e9c58c7.jpg",
-      "alt": "Metal - ISO 9227 - Salt spray test"
+      "alt": "Rusted metal beam with peeling paint, the kind of corrosion the ISO 9227 salt spray test predicts"
     },
     {
       "src": "/images/migrated/metal-iso-9227-salt-spray-test/07a06b09d494.webp",
@@ -214,5 +214,6 @@
   "wpType": "page",
   "datePublished": "2023-09-22T10:03:15+00:00",
   "dateModified": "2023-09-22T10:03:22+00:00",
-  "ogImage": "/wp-content/uploads/2023/09/ss-7.webp"
+  "ogImage": "/wp-content/uploads/2023/09/ss-7.webp",
+  "heroAlt": "Salt spray corrosion test chamber – Metal – ISO 9227 – Salt Spray Test"
 }

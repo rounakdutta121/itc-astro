@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/what-is-infant-incubator.webp",
-  "heroPortrait": "/images/page-heroes/what-is-infant-incubator-portrait.webp",
+  "heroPortrait": "/images/page-heroes/what-is-infant-incubator.webp",
   "generatedIntro": "/images/page-sections/what-is-infant-incubator-s1.webp",
   "generatedMid": "/images/page-sections/what-is-infant-incubator-s2.webp",
   "generatedSections": [
@@ -92,5 +92,6 @@
   "wpType": "post",
   "datePublished": "2019-05-09T04:47:04+00:00",
   "dateModified": "2019-05-24T07:38:49+00:00",
-  "ogImage": "/wp-content/uploads/2019/05/What-is-Infant-Incubator.webp"
+  "ogImage": "/wp-content/uploads/2019/05/What-is-Infant-Incubator.webp",
+  "heroAlt": "Infant incubator under electrical safety test – What is Infant Incubator?"
 }

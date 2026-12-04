@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-for-impulse-measuring-system.webp",
-  "heroPortrait": "/images/page-heroes/calibration-for-impulse-measuring-system-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-for-impulse-measuring-system.webp",
   "generatedIntro": "/images/page-sections/calibration-for-impulse-measuring-system-s1.webp",
   "generatedMid": "/images/page-sections/calibration-for-impulse-measuring-system-s2.webp",
   "generatedSections": [
@@ -86,21 +86,21 @@
   "images": [
     {
       "src": "/images/migrated/calibration-for-impulse-measuring-system/ac7903f50462.webp",
-      "alt": "Calibration for Impulse Measuring System"
+      "alt": "Handheld measuring instrument with test leads connected during impulse measuring system calibration"
     },
     {
       "src": "/images/migrated/calibration-for-impulse-measuring-system/13f32bee2db4.webp",
-      "alt": "Calibration for Impulse Measuring System"
+      "alt": "Benchtop impulse measuring instrument with display screen and control buttons for calibration"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/calibration-for-impulse-measuring-system/ac7903f50462.webp",
-      "alt": "Calibration for Impulse Measuring System"
+      "alt": "Handheld measuring instrument with test leads connected during impulse measuring system calibration"
     },
     {
       "src": "/images/migrated/calibration-for-impulse-measuring-system/13f32bee2db4.webp",
-      "alt": "Calibration for Impulse Measuring System"
+      "alt": "Benchtop impulse measuring instrument with display screen and control buttons for calibration"
     }
   ],
   "relatedLinks": [
@@ -209,5 +209,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-01-23T12:02:53+00:00",
-  "dateModified": "2023-01-23T12:02:54+00:00"
+  "dateModified": "2023-01-23T12:02:54+00:00",
+  "heroAlt": "Calibration of an EMC test generator – Calibration for Impulse Measuring System"
 }

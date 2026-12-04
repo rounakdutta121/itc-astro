@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-60601-1-defibrillation-proof-applied-parts.webp",
-  "heroPortrait": "/images/page-heroes/iec-60601-1-defibrillation-proof-applied-parts-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-1-defibrillation-proof-applied-parts.webp",
   "generatedIntro": "/images/page-sections/iec-60601-1-defibrillation-proof-applied-parts-s1.webp",
   "generatedMid": "/images/page-sections/iec-60601-1-defibrillation-proof-applied-parts-s2.webp",
   "generatedSections": [
@@ -37,6 +37,13 @@
         "During Direct Cardiac application a Defibrillation voltages caused by a defibrillator shown above can create electric hazard if equipment is not isolated properly. So, CF Type applied Parts are isolated from these defibrillator voltages to be able to use them for direct cardiac application.",
         "These Equipment needed to satisfy the requirements given in IEC 60601-1. so it has become important that your Medical electrical Equipment is defibrillation proof against defibrillation voltages. This is one of the most critical test in Medical Standard IEC 60601-1 which ensure that the product is compliant for direct cardiac application or not. As Per IEC 60601-1, a defibrillation voltage is applied to CF Type Applied Parts of Medical Electrical Equipment and its effects are checked on different applied parts, input/output ports & different locations of Equipment."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Some example of Medical Equipment with Type-CF Applied Parts:",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -126,5 +133,6 @@
   "wpType": "post",
   "datePublished": "2019-04-23T07:22:12+00:00",
   "dateModified": "2019-05-24T08:39:27+00:00",
-  "ogImage": "/wp-content/uploads/2019/04/IEC-60601-1-Defibrillation-Proof-Applied-Parts.webp"
+  "ogImage": "/wp-content/uploads/2019/04/IEC-60601-1-Defibrillation-Proof-Applied-Parts.webp",
+  "heroAlt": "Medical device electrical safety test – IEC 60601-1 Defibrillation Proof Applied Parts"
 }

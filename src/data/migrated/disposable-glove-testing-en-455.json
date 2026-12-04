@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/disposable-glove-testing-en-455.webp",
-  "heroPortrait": "/images/page-heroes/disposable-glove-testing-en-455-portrait.webp",
+  "heroPortrait": "/images/page-heroes/disposable-glove-testing-en-455.webp",
   "generatedIntro": "/images/page-sections/disposable-glove-testing-en-455-s1.webp",
   "generatedMid": "/images/page-sections/disposable-glove-testing-en-455-s2.webp",
   "generatedSections": [
@@ -77,7 +77,8 @@
     {
       "heading": "The standard specifies requirements for",
       "paragraphs": [
-        "Also standard EN 374 testing covers protective gloves against dangerous chemicals and microorganisms."
+        "Also standard EN 374 testing covers protective gloves against dangerous chemicals and microorganisms.",
+        "standard EN 455 testing for Disposable gloves"
       ],
       "bullets": [
         "Liquid tightness",
@@ -105,13 +106,13 @@
   "images": [
     {
       "src": "/images/migrated/disposable-glove-testing-en-455/55d5095f8c80.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Hand in a blue nitrile disposable glove for glove testing to EN 455"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/disposable-glove-testing-en-455/55d5095f8c80.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Hand in a blue nitrile disposable glove for glove testing to EN 455"
     }
   ],
   "relatedLinks": [
@@ -221,5 +222,6 @@
   "wpType": "page",
   "datePublished": "2022-10-27T07:13:12+00:00",
   "dateModified": "2022-11-21T12:27:34+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/Picture9-1024x768.webp"
+  "ogImage": "/wp-content/uploads/2022/10/Picture9-1024x768.webp",
+  "heroAlt": "Disposable glove testing"
 }

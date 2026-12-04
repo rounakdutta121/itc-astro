@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/anti-rodent-test-for-cables.webp",
-  "heroPortrait": "/images/page-heroes/anti-rodent-test-for-cables-portrait.webp",
+  "heroPortrait": "/images/page-heroes/anti-rodent-test-for-cables.webp",
   "generatedIntro": "/images/page-sections/anti-rodent-test-for-cables-s1.webp",
   "generatedMid": "/images/page-sections/anti-rodent-test-for-cables-s2.webp",
   "generatedSections": [
@@ -181,5 +181,6 @@
   "wpType": "post",
   "datePublished": "2025-05-13T07:50:56+00:00",
   "dateModified": "2025-05-13T07:50:59+00:00",
-  "ogImage": "/wp-content/uploads/2025/05/images-2.jpg"
+  "ogImage": "/wp-content/uploads/2025/05/images-2.jpg",
+  "heroAlt": "Anti-rodent cable test setup – Anti Rodent Test for Cables"
 }

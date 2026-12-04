@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/rr-index.webp",
-  "heroPortrait": "/images/page-heroes/rr-index-portrait.webp",
+  "heroPortrait": "/images/page-heroes/rr-index.webp",
   "generatedIntro": "/images/page-sections/rr-index-s1.webp",
   "generatedMid": "/images/page-sections/rr-index-s2.webp",
   "generatedSections": [
@@ -174,5 +174,6 @@
   "wpType": "page",
   "datePublished": "2022-10-13T08:07:23+00:00",
   "dateModified": "2022-11-05T07:42:55+00:00",
-  "ogImage": "/wp-content/uploads/2022/10/p12.webp"
+  "ogImage": "/wp-content/uploads/2022/10/p12.webp",
+  "heroAlt": "Testing laboratory documentation desk – RRI (Recycle Reuse Index)"
 }

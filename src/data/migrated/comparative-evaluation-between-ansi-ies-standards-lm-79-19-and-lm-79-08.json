@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08.webp",
-  "heroPortrait": "/images/page-heroes/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08-portrait.webp",
+  "heroPortrait": "/images/page-heroes/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08.webp",
   "generatedIntro": "/images/page-sections/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08-s1.webp",
   "generatedMid": "/images/page-sections/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08-s2.webp",
   "generatedSections": [
@@ -79,26 +79,8 @@
       "images": []
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/a605dcba2f3f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/a52392cbb25d.webp",
-      "alt": ""
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/a605dcba2f3f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/a52392cbb25d.webp",
-      "alt": ""
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [
     {
       "href": "/control-panel-training-program/",
@@ -206,5 +188,6 @@
   "wpType": "page",
   "datePublished": "2021-12-18T06:25:49+00:00",
   "dateModified": "2021-12-18T06:25:50+00:00",
-  "ogImage": "/wp-content/uploads/2021/12/Comparative-Evaluation-between-ANSI-IES-Standards.webp"
+  "ogImage": "/wp-content/uploads/2021/12/Comparative-Evaluation-between-ANSI-IES-Standards.webp",
+  "heroAlt": "Photometric test of an LED luminaire – Comparative Evaluation between ANSI/IES Standards LM-79-19 and LM-79-08"
 }

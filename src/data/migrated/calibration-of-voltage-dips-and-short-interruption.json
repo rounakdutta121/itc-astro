@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-voltage-dips-and-short-interruption.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-voltage-dips-and-short-interruption-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-voltage-dips-and-short-interruption.webp",
   "generatedIntro": "/images/page-sections/calibration-of-voltage-dips-and-short-interruption-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-voltage-dips-and-short-interruption-s2.webp",
   "generatedSections": [
@@ -62,12 +62,18 @@
       "paragraphs": [
         "The change between UT and the changed voltage is abrupt. The step can start and stop at any phase angle on the mains voltage. The following test voltage levels (in % UT) are used: 0%, 40%, 70% and 80%, corresponding to dips with residual voltages of 0%, 40%, 70% and 80%.",
         "For voltage dips, the preferred test levels and duration are given in Table 1, and an example is shown in Figure 1a) and Figure 1b).",
+        "Figure 1(a)",
+        "Figure 1(b)",
         "For short interruptions, the preferred test levels and duration are given in Table 2, and an example is shown in Figure 2.",
         "The rise and fall time are detailed in Figure 3."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Figure 1(a)",
+        "Figure 1(b)"
+      ]
     },
     {
       "heading": "Specification of Calibration",
@@ -179,7 +185,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/09f569b61c7b.jpg",
-      "alt": ""
+      "alt": "Voltage dip generator and oscilloscope setup for calibration of voltage dips and short interruption"
     },
     {
       "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/b4c2ab4dc7e1.webp",
@@ -213,7 +219,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/09f569b61c7b.jpg",
-      "alt": ""
+      "alt": "Voltage dip generator and oscilloscope setup for calibration of voltage dips and short interruption"
     },
     {
       "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/b4c2ab4dc7e1.webp",
@@ -327,5 +333,6 @@
   "wpType": "page",
   "datePublished": "2021-06-23T10:52:29+00:00",
   "dateModified": "2021-06-23T10:52:30+00:00",
-  "ogImage": "/wp-content/uploads/2021/06/Table-1.webp"
+  "ogImage": "/wp-content/uploads/2021/06/Table-1.webp",
+  "heroAlt": "Calibration of an EMC test generator – Calibration of Voltage Dips and Short Interruption"
 }

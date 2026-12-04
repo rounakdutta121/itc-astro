@@ -75,11 +75,15 @@
         "In order to be ethical and responsible, clinical investigations must be designed and conducted in accordance with internationally recognized standards. The ISO (International Organization for Standardization) is an international body that develops and maintains standards for a wide range of industries, including healthcare.",
         "The ISO 14155 standard provides guidance on the design, conduct, reporting, and ethical review of clinical investigations. This standard is important for ensuring the safety of patients and research participants, as well as the quality of data collected during a clinical investigation. Pulse oximeter equipment must meet certain essential performance requirements in order to be safe and effective. These requirements are detailed in the ISO 80601-2-61:2017 standard.",
         "This standard covers pulse oximeters used for measuring arterial oxygen saturation (SpO2) and heart rate. The requirements apply to both stand-alone devices and those that are integrated into other medical devices or systems. In order to ensure that pulse oximeter equipment meets these requirements, manufacturers must conduct clinical investigations. These investigations must be designed in accordance with the ISO 14155 standard and approved by an ethics committee before they can begin.",
-        "Once approved, manufacturers must follow strict protocols during the conduct of the investigation, including regular monitoring of patients and data collection. After the investigation is complete, manufacturers must submit a report detailing their findings too."
+        "Once approved, manufacturers must follow strict protocols during the conduct of the investigation, including regular monitoring of patients and data collection. After the investigation is complete, manufacturers must submit a report detailing their findings too.",
+        "pulse oximeter monitor"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "pulse oximeter monitor"
+      ]
     },
     {
       "heading": "Information for use",
@@ -144,11 +148,11 @@
   "images": [
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/370cccd5beab.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Fingertip pulse oximeter on a finger showing SpO2 and pulse rate, equipment covered by ISO 80601-2-61:2017"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/cd9e0f8fa139.jpg",
-      "alt": "ISO 80601-2-61:2017"
+      "alt": "Bedside patient monitor displaying SpO2 98 and pulse waveforms in a hospital, as used in pulse oximetry clinical studies"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/9e8245b5b5b3.jpg",
@@ -158,11 +162,11 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/370cccd5beab.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Fingertip pulse oximeter on a finger showing SpO2 and pulse rate, equipment covered by ISO 80601-2-61:2017"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/cd9e0f8fa139.jpg",
-      "alt": "ISO 80601-2-61:2017"
+      "alt": "Bedside patient monitor displaying SpO2 98 and pulse waveforms in a hospital, as used in pulse oximetry clinical studies"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/9e8245b5b5b3.jpg",
@@ -276,5 +280,6 @@
   "wpType": "page",
   "datePublished": "2022-12-31T10:01:03+00:00",
   "dateModified": "2022-12-31T10:01:04+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/mstezgwkjs-1024x576.jpg"
+  "ogImage": "/wp-content/uploads/2022/12/mstezgwkjs-1024x576.jpg",
+  "heroAlt": "Pulse oximeter test with SpO2 simulator"
 }

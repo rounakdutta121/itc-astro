@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-62304-medical-device-software-system-testing.webp",
-  "heroPortrait": "/images/page-heroes/iec-62304-medical-device-software-system-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-62304-medical-device-software-system-testing.webp",
   "generatedIntro": "/images/page-sections/iec-62304-medical-device-software-system-testing-s1.webp",
   "generatedMid": "/images/page-sections/iec-62304-medical-device-software-system-testing-s2.webp",
   "generatedSections": [
@@ -89,29 +89,29 @@
   "images": [
     {
       "src": "/images/migrated/iec-62304-medical-device-software-system-testing/912dd9eb8e81.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Bedside patient monitor screen displaying vital sign readings"
     },
     {
       "src": "/images/migrated/iec-62304-medical-device-software-system-testing/97abca924830.jpg",
-      "alt": "IEC 62304 medical device software System Testing"
+      "alt": "Software-controlled medical device display in an operating theatre during surgery"
     },
     {
       "src": "/images/migrated/iec-62304-medical-device-software-system-testing/2f961e6ef739.jpg",
-      "alt": "IEC 62304 medical device software System Testing"
+      "alt": "Clinical laboratory with automated analysers that run on IEC 62304 medical device software"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/iec-62304-medical-device-software-system-testing/912dd9eb8e81.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Bedside patient monitor screen displaying vital sign readings"
     },
     {
       "src": "/images/migrated/iec-62304-medical-device-software-system-testing/97abca924830.jpg",
-      "alt": "IEC 62304 medical device software System Testing"
+      "alt": "Software-controlled medical device display in an operating theatre during surgery"
     },
     {
       "src": "/images/migrated/iec-62304-medical-device-software-system-testing/2f961e6ef739.jpg",
-      "alt": "IEC 62304 medical device software System Testing"
+      "alt": "Clinical laboratory with automated analysers that run on IEC 62304 medical device software"
     }
   ],
   "relatedLinks": [
@@ -221,5 +221,8 @@
   "wpType": "page",
   "datePublished": "2022-12-16T07:51:55+00:00",
   "dateModified": "2022-12-16T07:51:56+00:00",
-  "ogImage": "/wp-content/uploads/2022/12/0lrjo37r6nk-1024x576.jpg"
+  "ogImage": "/og/iec-62304-medical-device-software-system-testing.jpg",
+  "heroAlt": "Medical device module wired to a software test interface for IEC 62304 system testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
 }

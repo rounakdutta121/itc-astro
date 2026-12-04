@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/testing-of-uv-light-bulbs.webp",
-  "heroPortrait": "/images/page-heroes/testing-of-uv-light-bulbs-portrait.webp",
+  "heroPortrait": "/images/page-heroes/testing-of-uv-light-bulbs.webp",
   "generatedIntro": "/images/page-sections/testing-of-uv-light-bulbs-s1.webp",
   "generatedMid": "/images/page-sections/testing-of-uv-light-bulbs-s2.webp",
   "generatedSections": [
@@ -22,6 +22,15 @@
   "h1": "UV Testing: Testing of UV Light Bulbs",
   "description": "ITC India ia a testing lab that conduct UV Testing for UV lights and UV light bulbs. The tests conducted under UV light testing are...",
   "sections": [
+    {
+      "heading": "UV testing of lamps, UV-C bulbs and UV devices",
+      "paragraphs": [
+        "ITC India tests UV light bulbs, UV-C disinfection lamps and UV devices at our laboratory in Mohali, Punjab. A UV test shows whether a lamp gives the UV output it claims, whether it is safe for people nearby, and whether it is electrically safe."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
     {
       "heading": "What is UV?",
       "paragraphs": [
@@ -91,6 +100,115 @@
         "Calibration of UV intensity meters",
         "Validation of UV chambers"
       ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What a UV lamp test measures",
+      "paragraphs": [
+        "Depending on the product and standard, UV testing can include:"
+      ],
+      "bullets": [
+        "UV irradiance at set distances, measured with a calibrated UV meter",
+        "Spectral output and peak wavelength (for example 254 nm for UV-C germicidal lamps)",
+        "UV output after burn-in and over the lamp life",
+        "Photobiological safety risk group (IEC 62471)",
+        "Electrical safety of the lamp, ballast or fixture"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "UV-A, UV-B and UV-C",
+      "paragraphs": [
+        "Ultraviolet light is split into three bands. UV disinfection lamps use UV-C."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Band",
+            "Wavelength",
+            "Typical uses"
+          ],
+          "rows": [
+            [
+              "UV-A",
+              "315 to 400 nm",
+              "Curing, black lights, insect traps"
+            ],
+            [
+              "UV-B",
+              "280 to 315 nm",
+              "Phototherapy, plant growth"
+            ],
+            [
+              "UV-C",
+              "100 to 280 nm",
+              "Germicidal disinfection of air, water and surfaces"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "How to check whether a UV light is working",
+      "paragraphs": [
+        "A visible blue or violet glow does not prove that a lamp gives UV, and UV-C cannot be seen at all. The reliable way is to measure the UV irradiance with a calibrated UV meter at a set distance and compare it with the rated value. UV-C lamps lose output with use, so older lamps should be checked regularly.",
+        "For a test report, the measurement is done in a laboratory with a calibrated meter. See <a href=\"/measuring-uv-intensity/\">measuring UV intensity</a> and <a href=\"/calibrating-a-uv-intensity-meter/\">UV intensity meter calibration</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related testing services",
+      "paragraphs": [
+        "Other tests we offer for lamps and UV products:"
+      ],
+      "bullets": [
+        "<a href=\"/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/\">Photobiological safety, IEC 62471</a>",
+        "<a href=\"/photometry-testing/\">Photometry testing lab</a>",
+        "<a href=\"/electrical-safety-testing-for-lighting-products/\">Electrical safety testing for lighting products</a>",
+        "<a href=\"/spectroradiometer-wavelength-calibration-services/\">Spectroradiometer wavelength calibration</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is UV testing?",
+      "paragraphs": [
+        "UV testing measures the ultraviolet output of a lamp or device and checks that it is safe. For UV lamps it usually means UV irradiance and spectrum measurement, a photobiological safety assessment to IEC 62471 and electrical safety testing."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How do you test a UV light bulb?",
+      "paragraphs": [
+        "The bulb is run until its output is stable, then the UV irradiance is measured with a calibrated UV meter or spectroradiometer at set distances. The results are compared with the rated output and the safety limits."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Is UV-C light safe for people?",
+      "paragraphs": [
+        "Direct exposure to UV-C can harm the eyes and skin, which is why UV-C devices need guards, interlocks or warnings. IEC 62471 testing gives the lamp a photobiological risk group so the right warnings can be used."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What do I need to send for UV lamp testing?",
+      "paragraphs": [
+        "Send the lamp or device type, its rated UV output and wavelength, the electrical rating and the target market. We confirm the tests, samples, cost and timeline."
+      ],
+      "bullets": [],
       "tables": [],
       "images": []
     }
@@ -205,7 +323,7 @@
       "label": "CALIBRATION OF PROFILE PROJECTORS"
     }
   ],
-  "seoTitle": "UV Testing: Testing of UV light Bulbs | ITC India",
+  "seoTitle": "UV Testing Lab | UV Lamp & UV-C Bulb Testing | ITC India",
   "metaDescription": "UV testing for UV lamps, UV-C disinfection bulbs and devices: UV irradiance, photobiological safety (IEC 62471) and electrical safety. Get a quote.",
   "canonical": "https://www.itcindia.org/testing-of-uv-light-bulbs/",
   "robots": "index, follow",
@@ -214,5 +332,7 @@
   "wpType": "page",
   "datePublished": "2020-11-25T09:11:31+00:00",
   "dateModified": "2020-11-25T09:11:33+00:00",
-  "ogImage": "/wp-content/uploads/2020/08/UV-Spectrogram-1-1024x498.webp"
+  "ogImage": "/wp-content/uploads/2020/08/UV-Spectrogram-1-1024x498.webp",
+  "heroAlt": "UV lamp irradiance measurement – UV Testing: Testing of UV Light Bulbs",
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
 }

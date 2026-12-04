@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/household.webp",
-  "heroPortrait": "/images/page-heroes/household-portrait.webp",
+  "heroPortrait": "/images/page-heroes/household.webp",
   "generatedIntro": "/images/page-sections/household-s1.webp",
   "generatedMid": "/images/page-sections/household-s2.webp",
   "generatedSections": [
@@ -335,5 +335,6 @@
   "wpType": "page",
   "datePublished": "2023-06-20T10:01:13+00:00",
   "dateModified": "2026-10-13T10:13:49+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/Household-Appliance-Testing-Infographic-1024x768.webp"
+  "ogImage": "/wp-content/uploads/2026/10/Household-Appliance-Testing-Infographic-1024x768.webp",
+  "heroAlt": "Household appliance safety testing"
 }

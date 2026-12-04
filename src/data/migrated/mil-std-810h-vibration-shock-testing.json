@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/mil-std-810h-vibration-shock-testing.webp",
-  "heroPortrait": "/images/page-heroes/mil-std-810h-vibration-shock-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/mil-std-810h-vibration-shock-testing.webp",
   "generatedIntro": "/images/page-sections/mil-std-810h-vibration-shock-testing-s1.webp",
   "generatedMid": "/images/page-sections/mil-std-810h-vibration-shock-testing-s2.webp",
   "generatedSections": [
@@ -200,13 +200,13 @@
   "images": [
     {
       "src": "/images/migrated/mil-std-810h-vibration-shock-testing/f71fa8cbcee6.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India MIL-STD-810H vibration and shock testing banner with rugged equipment on a shaker table"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/mil-std-810h-vibration-shock-testing/f71fa8cbcee6.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "ITC India MIL-STD-810H vibration and shock testing banner with rugged equipment on a shaker table"
     }
   ],
   "relatedLinks": [
@@ -316,5 +316,6 @@
   "wpType": "page",
   "datePublished": "2026-05-01T06:10:45+00:00",
   "dateModified": "2026-10-14T04:15:55+00:00",
-  "ogImage": "/wp-content/uploads/2026/10/MIL-STD-810H-Vibration-and-Shock-Testing-1024x578.webp"
+  "ogImage": "/wp-content/uploads/2026/10/MIL-STD-810H-Vibration-and-Shock-Testing-1024x578.webp",
+  "heroAlt": "Electrodynamic vibration shaker test – MIL-STD-810H Vibration & Shock Testing Laboratory in India"
 }

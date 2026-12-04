@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies.webp",
-  "heroPortrait": "/images/page-heroes/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies-portrait.webp",
+  "heroPortrait": "/images/page-heroes/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies.webp",
   "generatedIntro": "/images/page-sections/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies-s1.webp",
   "generatedMid": "/images/page-sections/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies-s2.webp",
   "generatedSections": [
@@ -32,7 +32,10 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Applicable standards"
+      ]
     },
     {
       "heading": "BS EN 61439-1 IEC 61439-1 IS 8623-1 Scope",
@@ -186,5 +189,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-08-05T05:17:46+00:00",
-  "ogImage": "/wp-content/uploads/2017/08/IEC-61439-1-Low-voltage-switchgear-and-controlgear-assemblies-Part-1-General-rules-300x156.webp"
+  "ogImage": "/wp-content/uploads/2017/08/IEC-61439-1-Low-voltage-switchgear-and-controlgear-assemblies-Part-1-General-rules-300x156.webp",
+  "heroAlt": "Switchgear panel temperature-rise test – IEC 61439-1 Low-voltage switchgear and controlgear assemblies"
 }

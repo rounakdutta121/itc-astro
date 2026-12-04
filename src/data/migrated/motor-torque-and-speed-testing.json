@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/motor-torque-and-speed-testing.webp",
-  "heroPortrait": "/images/page-heroes/motor-torque-and-speed-testing-portrait.webp",
+  "heroPortrait": "/images/page-heroes/motor-torque-and-speed-testing.webp",
   "generatedIntro": "/images/page-sections/motor-torque-and-speed-testing-s1.webp",
   "generatedMid": "/images/page-sections/motor-torque-and-speed-testing-s2.webp",
   "generatedSections": [
@@ -82,13 +82,13 @@
   "images": [
     {
       "src": "/images/migrated/motor-torque-and-speed-testing/9afe24ebf03a.jpg",
-      "alt": "Application Systems Torque Analyser, Testing Dynamometers, Torque Loading  Dynamometers,, test bed , for Load testing at best price in Thane"
+      "alt": "Electric motor coupled to a dynamometer on a test bench for motor torque and speed testing"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/motor-torque-and-speed-testing/9afe24ebf03a.jpg",
-      "alt": "Application Systems Torque Analyser, Testing Dynamometers, Torque Loading  Dynamometers,, test bed , for Load testing at best price in Thane"
+      "alt": "Electric motor coupled to a dynamometer on a test bench for motor torque and speed testing"
     }
   ],
   "relatedLinks": [
@@ -196,5 +196,6 @@
   "sheetAction": "KEEP",
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
-  "datePublished": "2023-05-04T16:54:13+00:00"
+  "datePublished": "2023-05-04T16:54:13+00:00",
+  "heroAlt": "Electric motor test on a dynamometer – Motor Torque and Speed Testing"
 }

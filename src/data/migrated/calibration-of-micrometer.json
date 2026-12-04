@@ -1,6 +1,6 @@
 {
   "hero": "/images/page-heroes/calibration-of-micrometer.webp",
-  "heroPortrait": "/images/page-heroes/calibration-of-micrometer-portrait.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-micrometer.webp",
   "generatedIntro": "/images/page-sections/calibration-of-micrometer-s1.webp",
   "generatedMid": "/images/page-sections/calibration-of-micrometer-s2.webp",
   "generatedSections": [
@@ -44,11 +44,15 @@
     {
       "heading": "How to calibrate a micrometer?",
       "paragraphs": [
-        "Calibrating a micrometer is a crucial step in ensuring accurate measurements. To calibrate a micrometer, follow these simple steps: 1. Start by cleaning the measuring surfaces of the micrometer thoroughly. Use a clean cloth or tissue to remove any dirt, oil, or debris that may affect the accuracy of your measurements. 2. Next, set the spindle and anvil of the micrometer to zero position by closing them completely together. Make sure there is no gap between them before proceeding. 3. Locate the calibration standard with a known dimension that matches the range you want to calibrate your micrometer for. This could be a calibrated gauge block or another precision instrument. 4. Gently place the calibration standard between the spindle and anvil of your micrometre without applying excessive force that may damage either component. 5. Slowly rotate the thimble until it makes contact with both sides of the calibration standard. 6. Once contact is made, carefully read and record measurement shown on thimble scale as well as main scale reading. 7. Repeat this process multiple times using different points on your calibration standard to ensure accuracy across its entire range Remember always consult manufacturer’s guidelines when performing specific calibration procedures for particular models!"
+        "Calibrating a micrometer is a crucial step in ensuring accurate measurements. To calibrate a micrometer, follow these simple steps: 1. Start by cleaning the measuring surfaces of the micrometer thoroughly. Use a clean cloth or tissue to remove any dirt, oil, or debris that may affect the accuracy of your measurements. 2. Next, set the spindle and anvil of the micrometer to zero position by closing them completely together. Make sure there is no gap between them before proceeding. 3. Locate the calibration standard with a known dimension that matches the range you want to calibrate your micrometer for. This could be a calibrated gauge block or another precision instrument. 4. Gently place the calibration standard between the spindle and anvil of your micrometre without applying excessive force that may damage either component. 5. Slowly rotate the thimble until it makes contact with both sides of the calibration standard. 6. Once contact is made, carefully read and record measurement shown on thimble scale as well as main scale reading. 7. Repeat this process multiple times using different points on your calibration standard to ensure accuracy across its entire range Remember always consult manufacturer’s guidelines when performing specific calibration procedures for particular models!",
+        "Digital micrometer"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "keep": [
+        "Digital micrometer"
+      ]
     },
     {
       "heading": "Why is it important to calibrate a micrometer?",
@@ -72,7 +76,7 @@
   "images": [
     {
       "src": "/images/migrated/calibration-of-micrometer/0bb11050f8be.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Close-up of a micrometer thimble scale and spindle measuring a thin cord"
     },
     {
       "src": "/images/migrated/calibration-of-micrometer/8e2e38fb8958.webp",
@@ -80,13 +84,13 @@
     },
     {
       "src": "/images/migrated/calibration-of-micrometer/f8d4b5f6c82c.jpg",
-      "alt": "calibration of micrometer"
+      "alt": "Analogue 0-25 mm outside micrometer in its foam storage case"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/calibration-of-micrometer/0bb11050f8be.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "alt": "Close-up of a micrometer thimble scale and spindle measuring a thin cord"
     },
     {
       "src": "/images/migrated/calibration-of-micrometer/8e2e38fb8958.webp",
@@ -94,7 +98,7 @@
     },
     {
       "src": "/images/migrated/calibration-of-micrometer/f8d4b5f6c82c.jpg",
-      "alt": "calibration of micrometer"
+      "alt": "Analogue 0-25 mm outside micrometer in its foam storage case"
     }
   ],
   "relatedLinks": [
@@ -204,5 +208,6 @@
   "wpType": "page",
   "datePublished": "2023-07-26T10:19:25+00:00",
   "dateModified": "2023-07-26T10:19:32+00:00",
-  "ogImage": "/wp-content/uploads/2023/07/prxyqxl-zps-1024x684.jpg"
+  "ogImage": "/wp-content/uploads/2023/07/prxyqxl-zps-1024x684.jpg",
+  "heroAlt": "Micrometer calibration with gauge blocks – Calibration of Micrometer"
 }
