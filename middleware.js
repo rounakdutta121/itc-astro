@@ -3,14 +3,19 @@
  * 410 Gone for spam posts that were injected into the old WordPress site (GO-LIVE check #8, 3 Dec 2026),
  * so Google drops them faster than with a 404. Every other URL never reaches this file.
  * scripts/serve-dist.mjs applies the same rule locally.
+ *
+ * matcher must be a static string array — Vercel cannot parse CallExpressions like flatMap().
  */
-export const GONE = [
-  '/slot-big-bass-bonanza-megaways',
-  '/founding-of-youtube-a-short-history',
-  '/digital-marketing-trends-that-still-matter-in-2026',
-]
-
-export const config = { matcher: GONE.flatMap((p) => [p, `${p}/`]) }
+export const config = {
+  matcher: [
+    '/slot-big-bass-bonanza-megaways',
+    '/slot-big-bass-bonanza-megaways/',
+    '/founding-of-youtube-a-short-history',
+    '/founding-of-youtube-a-short-history/',
+    '/digital-marketing-trends-that-still-matter-in-2026',
+    '/digital-marketing-trends-that-still-matter-in-2026/',
+  ],
+}
 
 export default function middleware() {
   return new Response(
