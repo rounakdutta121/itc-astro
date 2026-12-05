@@ -48,6 +48,7 @@ const PATH_TO_SERVICE: Record<string, string> = {
   '/vibration-testing/': 'environmental',
   '/salt-spray-testing/': 'environmental',
   '/jss-55555-testing/': 'environmental',
+  '/atex-testing-certification/': 'electrical',
   '/services/': '',
 }
 

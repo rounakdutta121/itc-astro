@@ -26,12 +26,16 @@
       "heading": "Overview",
       "paragraphs": [
         "Our high voltage and short circuit test facility is here to give your equipment the ultimate stress-test, ensuring its reliability even in the most extreme conditions.",
-        "Join us as we dive into the details of this cutting-edge facility that will leave you feeling confident in the safety and performance of your power distribution components.”",
-        "fuse High voltage & short circuit test"
+        "Join us as we dive into the details of this cutting-edge facility that will leave you feeling confident in the safety and performance of your power distribution components.”"
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
+      "images": [
+        {
+          "src": "/images/migrated/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/overview-16x9.webp",
+          "alt": ""
+        }
+      ],
       "keep": [
         "fuse High voltage & short circuit test"
       ]
@@ -52,8 +56,7 @@
       "paragraphs": [
         "When it comes to high voltage and short circuit testing, there are a few key things to know.",
         "First, Mcc and fuse must have a test facility that can provide the necessary power.",
-        "Second, devices being tested must be able to withstand high voltages and currents that will be present during the test. Finally, the test facility must be able to safely control the high voltage and current during the test.",
-        "Mcc High voltage & short circuit test"
+        "Second, devices being tested must be able to withstand high voltages and currents that will be present during the test. Finally, the test facility must be able to safely control the high voltage and current during the test."
       ],
       "bullets": [],
       "tables": [],
@@ -96,10 +99,6 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/4eaef2b23d4d.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
       "src": "/images/migrated/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/1ffa476bb8ff.webp",
       "alt": "High voltage & short circuit test facility for Mcc and fuse"
     },
@@ -109,10 +108,6 @@
     }
   ],
   "scrapedImages": [
-    {
-      "src": "/images/migrated/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/4eaef2b23d4d.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
     {
       "src": "/images/migrated/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/1ffa476bb8ff.webp",
       "alt": "High voltage & short circuit test facility for Mcc and fuse"

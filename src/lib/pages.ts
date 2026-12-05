@@ -47,7 +47,14 @@ const bySlug = new Map(
 )
 
 /** Pages that have their own template; every other URL uses the MigratedPage template. */
-export const HANDCRAFTED = ['/', '/about-us/', '/vibration-testing/', '/salt-spray-testing/', '/jss-55555-testing/']
+export const HANDCRAFTED = [
+  '/',
+  '/about-us/',
+  '/vibration-testing/',
+  '/salt-spray-testing/',
+  '/jss-55555-testing/',
+  '/atex-testing-certification/',
+]
 
 export type BuiltPage = { entry: PageEntry; page: PagePack }
 

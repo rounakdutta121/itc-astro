@@ -37,34 +37,18 @@ function unglue(text: string) {
     .replace(/:(\d+[).])/g, ': $1')
 }
 
-function splitReadable(paragraphs: string[]): string[] {
-  const out: string[] = []
-  for (const raw of paragraphs) {
-    let text = raw.trim()
-    if (!text) continue
-    text = unglue(text)
-    if (plainText(text).length < 280 || text.includes('<a ')) {
-      out.push(text)
-      continue
-    }
-    const parts = text.split(/(?<=\.)\s+(?=[A-Z0-9“"(])/)
-    if (parts.length < 2) {
-      out.push(text)
-      continue
-    }
-    let buf = ''
-    for (const part of parts) {
-      const next = buf ? `${buf} ${part}` : part
-      if (plainText(next).length > 240 && buf) {
-        out.push(buf.trim())
-        buf = part
-      } else {
-        buf = next
-      }
-    }
-    if (buf.trim()) out.push(buf.trim())
-  }
-  return out.length ? out : paragraphs
+/** Keep scraped paragraphs intact — only fix glued sentence boundaries. */
+function keepParagraphs(paragraphs: string[]): string[] {
+  return paragraphs
+    .map((raw) => unglue(raw.trim()))
+    .filter(Boolean)
+    .filter((raw) => {
+      const text = plainText(raw)
+      // Figcaption / image-label scraps that landed in paragraphs
+      if (!/[.!?]$/.test(text) && text.length < 55) return false
+      if (/^(fuse|mcc)\b/i.test(text) && !/[.!?]$/.test(text)) return false
+      return true
+    })
 }
 
 function cleanBullets(bullets: string[] | undefined): string[] {
@@ -88,7 +72,16 @@ function cleanParagraphs(paragraphs: string[] | undefined, keep: Set<string> = n
   for (const raw of paragraphs) {
     const text = plainText(raw).trim()
     if (!text) continue
-    if (text.length < 40 && !/[.!?]$/.test(text) && !text.includes('<a ') && !keep.has(text)) continue
+    if (keep.has(text)) {
+      out.push(unglue(raw.trim()))
+      continue
+    }
+    // Drop scrape leftovers: short non-sentences and figcaption fragments
+    if (!text.includes('<a ') && !/[.!?]$/.test(text)) {
+      if (text.length < 55) continue
+      if (/^(fuse|mcc|img|image|photo)\b/i.test(text)) continue
+      if (/\b(high voltage|short circuit)\b/i.test(text) && text.length < 90) continue
+    }
     out.push(unglue(raw.trim()))
   }
   return out.length ? out : paragraphs.map((p) => unglue(p.trim())).filter(Boolean)
@@ -177,7 +170,9 @@ function stripAll(items: string[] | undefined) {
 function normalizeSections(sections: Section[], pageH1: string): Section[] {
   return (sections || []).map((sec) => ({
     ...sec,
-    paragraphs: splitReadable(cleanParagraphs(stripAll(sec.paragraphs), new Set((sec.keep || []).map((t) => plainText(t))))),
+    paragraphs: keepParagraphs(
+      cleanParagraphs(stripAll(sec.paragraphs), new Set((sec.keep || []).map((t) => plainText(t)))),
+    ),
     bullets: cleanBullets(stripAll(sec.bullets)),
     tables: (sec.tables || []).map((t) => ({
       headers: (t.headers || []).map(stripBoilerplate),
@@ -372,27 +367,23 @@ export function articleModel(pack: PagePack) {
   const faqSections = sections.filter(isFaqSection)
   const conclusion = sections.find((s) => isConclusion(s.heading)) || null
 
+  // Keep images on the sections that owned them in the scrape — do not redistribute
+  // leftovers into empty sections (that mismatched art vs live itcindia.org).
   const ownedSrc = new Set<string>()
   for (const sec of [...storySections, ...(conclusion ? [conclusion] : [])]) {
     for (const im of scrapedOnly(sec.images)) ownedSrc.add(im.src)
   }
-  // F4: keep every live image (no 8-per-page / 3-per-section caps)
-  const extras = allImages.filter((im) => !ownedSrc.has(im.src))
-  const assigned: Figure[][] = storySections.map(() => [])
-  extras.forEach((im, i) => {
-    if (!storySections.length) return
-    assigned[i % storySections.length].push(im)
-  })
+  const orphanImages = allImages.filter((im) => !ownedSrc.has(im.src))
 
   const story: StoryBlock[] = storySections.map((sec, si) => ({
     sec,
     index: si + 1,
-    images: [...scrapedOnly(sec.images), ...(assigned[si] || [])],
+    images: scrapedOnly(sec.images),
   }))
 
   return {
     story,
-    orphanImages: storySections.length ? [] : allImages,
+    orphanImages,
     conclusion: conclusion
       ? { sec: conclusion, index: storySections.length + 1, images: scrapedOnly(conclusion.images) }
       : null,

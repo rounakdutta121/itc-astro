@@ -33,7 +33,7 @@ const heroAlt = (pack.heroAlt || '').trim()
 const isContact = pack.path === '/contact-us/'
 ---
 
-<div class="migrated-page migrated-page--article">
+<div class="migrated-page migrated-page--article migrated-page--media-pilot">
   <section class="hero migrated-hero" id="top">
     <div class="hero__media" aria-hidden={heroAlt ? undefined : 'true'}>
       <div class="hero__slides">
@@ -93,9 +93,23 @@ const isContact = pack.path === '/contact-us/'
             <ProseContent html={prose} pageH1={heading} />
           ) : (
             <Fragment>
-              {model.story.map((block) => <ArticleSectionBlock block={block} />)}
-              {model.orphanImages.map((im) => <ArticleFigure image={im} />)}
-              {model.conclusion ? <ArticleSectionBlock block={model.conclusion} /> : null}
+              {model.story.map((block) => <ArticleSectionBlock block={block} mediaFrame />)}
+              {
+                model.orphanImages.length ? (
+                  <section class="migrated-article__block migrated-article__block--frame migrated-article__block--frame-orphans">
+                    <div class="migrated-article__orphan-stack">
+                      {
+                        model.orphanImages.map((im) => (
+                          <div class="migrated-article__frame-media">
+                            <ArticleFigure image={im} />
+                          </div>
+                        ))
+                      }
+                    </div>
+                  </section>
+                ) : null
+              }
+              {model.conclusion ? <ArticleSectionBlock block={model.conclusion} mediaFrame /> : null}
               {model.faqSections.length ? (
                 <section class="migrated-article__faq">
                   <header class="migrated-article__block-head">

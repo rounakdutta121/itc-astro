@@ -171,3 +171,118 @@ export function wordCount(html: string | undefined) {
 
 /** Pages show the imported text when it has at least this many words (else the older sections). */
 export const PROSE_MIN_WORDS = 50
+
+type DomNode = cheerio.AnyNode
+
+function nodeTag(n: DomNode) {
+  return n.type === 'tag' ? (n as { name: string }).name : ''
+}
+
+function isPhotoMedia($: cheerio.CheerioAPI, n: DomNode) {
+  const name = nodeTag(n)
+  if (name === 'img') return true
+  if (name !== 'figure') return false
+  if ($(n).find('table').length) return false
+  return $(n).find('img').length > 0
+}
+
+function isEmptyProseNode($: cheerio.CheerioAPI, n: DomNode) {
+  if (n.type === 'text') return !String((n as { data?: string }).data || '').trim()
+  if (isPhotoMedia($, n)) return false
+  const text = $(n)
+    .text()
+    .replace(/\u00a0/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+  return !text && $(n).find('img,table,iframe,video').length === 0
+}
+
+function isHeadingLike($: cheerio.CheerioAPI, n: DomNode) {
+  const name = nodeTag(n)
+  if (name === 'h2' || name === 'h3' || name === 'h4') return true
+  if (name !== 'p') return false
+  const text = $(n)
+    .text()
+    .replace(/\s+/g, ' ')
+    .trim()
+  return text.length > 0 && text.length < 140
+}
+
+/** From nodes before an image, take the heading + following paras (or last 2 paras). */
+function takeCopyForFrame($: cheerio.CheerioAPI, pending: DomNode[]) {
+  if (!pending.length) return [] as DomNode[]
+  let headingAt = -1
+  for (let i = pending.length - 1; i >= 0; i--) {
+    if (isHeadingLike($, pending[i])) {
+      headingAt = i
+      break
+    }
+  }
+  if (headingAt >= 0) {
+    return pending.splice(headingAt)
+  }
+  const copy: DomNode[] = []
+  while (pending.length && copy.length < 2) {
+    const name = nodeTag(pending[pending.length - 1])
+    if (name !== 'p' && name !== 'ul' && name !== 'ol') break
+    copy.unshift(pending.pop()!)
+  }
+  return copy
+}
+
+/**
+ * Same as prepareProse, then wraps photo figures into the migrated 16:9 zigzag
+ * image/text frames so WordPress prose pages match article image sections.
+ */
+export function prepareProseMedia(html: string, pageH1: string) {
+  const prepared = prepareProse(html, pageH1)
+  const $ = cheerio.load(`<div id="root">${prepared}</div>`)
+  const nodes = $('#root')
+    .contents()
+    .toArray()
+    .filter((n) => !isEmptyProseNode($, n))
+
+  if (!nodes.some((n) => isPhotoMedia($, n))) return prepared
+
+  const out: string[] = []
+  let pending: DomNode[] = []
+  let frameNo = 0
+
+  const flushPending = () => {
+    if (!pending.length) return
+    out.push(
+      `<div class="migrated-article__block migrated-article__block--tight"><div class="migrated-article__block-body">${pending
+        .map((n) => $.html(n))
+        .join('')}</div></div>`,
+    )
+    pending = []
+  }
+
+  const emitFrame = (copyNodes: DomNode[], mediaNode: DomNode) => {
+    frameNo += 1
+    const flip = frameNo % 2 === 0
+    const cls = flip
+      ? 'migrated-article__block migrated-article__block--frame migrated-article__block--frame-flip'
+      : 'migrated-article__block migrated-article__block--frame'
+    const copyHtml =
+      copyNodes.map((n) => $.html(n)).join('') ||
+      `<p class="migrated-article__copy-fallback">${pageH1}</p>`
+    out.push(
+      `<section class="${cls}"><div class="migrated-article__frame"><div class="migrated-article__frame-media">${$.html(
+        mediaNode,
+      )}</div><div class="migrated-article__frame-copy"><div class="migrated-article__copy">${copyHtml}</div></div></div></section>`,
+    )
+  }
+
+  for (const node of nodes) {
+    if (!isPhotoMedia($, node)) {
+      pending.push(node)
+      continue
+    }
+    const copy = takeCopyForFrame($, pending)
+    flushPending()
+    emitFrame(copy, node)
+  }
+  flushPending()
+  return out.join('')
+}

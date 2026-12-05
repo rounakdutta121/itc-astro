@@ -22,6 +22,7 @@
 @import './components/QuoteModal.css';
 @import './components/ProseContent.css';
 @import './pages/VibrationTestingPage.css';
+@import './pages/AtexTestingPage.css';
 @import './pages/AboutPage.css';
 @import './pages/MigratedPage.css';
 @import './pages/PlaceholderPage.css';
