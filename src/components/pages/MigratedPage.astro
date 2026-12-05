@@ -126,6 +126,9 @@ const isContact = pack.path === '/contact-us/'
                         {item.bullets.length ? (
                           <ul class="migrated-article__bullets">{item.bullets.map((b) => <li><LinkedText text={b} /></li>)}</ul>
                         ) : null}
+                        {(item.afterBullets || []).map((p) => (
+                          <p><LinkedText text={p} /></p>
+                        ))}
                       </details>
                     ))}
                   </div>

@@ -12,6 +12,8 @@ export type Section = {
   heading: string
   paragraphs: string[]
   bullets: string[]
+  /** Prose that belongs after a recovered list (lead → bullets → after). */
+  afterBullets?: string[]
   tables?: ContentTable[]
   images?: ImageRef[]
   /** Short live lines that must stay visible (migration audit 3 Dec), even under 40 characters. */
