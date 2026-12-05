@@ -5,7 +5,6 @@ import { vibrationHeroImage, vibrationLabImages, vibrationPage as page } from '.
 import SiteLink from '../SiteLink.astro'
 import QuoteStrip from '../QuoteStrip.astro'
 import Metrics from '../Metrics.astro'
-import LiveText from '../LiveText.astro'
 
 type Props = { pack: PagePack }
 const { pack } = Astro.props
@@ -214,8 +213,6 @@ const h1 = pack.h1
       </ol>
     </div>
   </section>
-
-  <LiveText page={pack} />
 
   <section class="vib-faq factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on">
     <div class="wrap vib-faq__layout">

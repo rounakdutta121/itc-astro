@@ -5,7 +5,6 @@ import { aboutHeroImage, aboutLabImages, aboutPage as page } from '../../data/ab
 import SiteLink from '../SiteLink.astro'
 import QuoteStrip from '../QuoteStrip.astro'
 import Metrics from '../Metrics.astro'
-import LiveText from '../LiveText.astro'
 
 type Props = { pack: PagePack }
 const { pack } = Astro.props
@@ -187,8 +186,6 @@ const h1 = pack.h1
       ))}
     </div>
   </section>
-
-  <LiveText page={pack} />
 
   {/* 7 beige */}
   <section class="vib-faq vib-faq--light factory-bg factory-bg--grid is-pattern-on">
