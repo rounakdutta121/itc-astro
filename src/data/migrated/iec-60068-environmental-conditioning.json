@@ -26,6 +26,30 @@
   "description": "Why is IEC 60068 so popular standard for Environmental conditioning? IEC 60068 gives a set of techniques for testing the environmental performance and survival of electronic devices, components, and electromechanical goods. these environmental conditions are simulation for situations like transportation, storage, operational environments, extreme cold, and heat. Thank you for reading this post, don't forget…Read More+",
   "sections": [
     {
+      "heading": "The purpose of this testing is to ascertain a product’s suitability for usage, storage, or transportation at low temperatures. This technique makes use of ongoing frigid temperatures.",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 4
+    },
+    {
+      "heading": "Cold tests for non-heat-dissipating specimens are performed with a gradual temperature shift (Ab); cold tests for heat-dissipating specimens are performed with a gradual temperature change (Ad); and cold tests for continuously powered specimens are performed with a gradual temperature change (Ae).",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 4
+    },
+    {
+      "heading": "This test examines how well machinery or goods operate when they are used, moved, or kept at high temperatures. This technique makes use of dry heat and continuously heated temperatures. The following categories apply to the tests in IEC 60068-2-2:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 4
+    },
+    {
       "heading": "Why is IEC 60068 so popular standard for Environmental conditioning?",
       "paragraphs": [
         "IEC 60068 gives a set of techniques for testing the environmental performance and survival of electronic devices, components, and electromechanical goods. these environmental conditions are simulation for situations like transportation, storage, operational environments, extreme cold, and heat.",
@@ -38,18 +62,14 @@
     },
     {
       "heading": "IEC 60068-2-1 Testing Lab",
-      "paragraphs": [
-        "The purpose of this testing is to ascertain a product’s suitability for usage, storage, or transportation at low temperatures. This technique makes use of ongoing frigid temperatures."
-      ],
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
     },
     {
       "heading": "The following categories apply to the tests in IEC 60068-2-1:",
-      "paragraphs": [
-        "Cold tests for non-heat-dissipating specimens are performed with a gradual temperature shift (Ab); cold tests for heat-dissipating specimens are performed with a gradual temperature change (Ad); and cold tests for continuously powered specimens are performed with a gradual temperature change (Ae)."
-      ],
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -63,9 +83,7 @@
     },
     {
       "heading": "IEC 60068-2-2 Dry Heat Test",
-      "paragraphs": [
-        "This test examines how well machinery or goods operate when they are used, moved, or kept at high temperatures. This technique makes use of dry heat and continuously heated temperatures. The following categories apply to the tests in IEC 60068-2-2:"
-      ],
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []

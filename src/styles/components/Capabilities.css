@@ -133,3 +133,45 @@
     top: calc(var(--topbar-h) + var(--nav-h) + 1.25rem);
   }
 }
+
+/* F5: live home EMC block (preserved ranking topic) */
+.home-emc {
+  padding: 4.5rem 0;
+  border-top: 1px solid var(--line);
+  background: var(--ice);
+}
+
+.home-emc__layout {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 46rem;
+}
+
+.home-emc__title {
+  margin-top: 0.55rem;
+  font-size: clamp(1.65rem, 3.4vw, 2.35rem);
+  line-height: 1.15;
+}
+
+.home-emc__body {
+  display: grid;
+  gap: 0.85rem;
+  color: var(--mute);
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+.home-emc__sub {
+  margin: 0.35rem 0 0;
+  font: inherit;
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+.home-emc__body ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.25rem;
+}

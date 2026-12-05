@@ -5,6 +5,7 @@ import { jss55555HeroImage, jss55555LabImages, jss55555Page as page } from '../.
 import SiteLink from '../SiteLink.astro'
 import QuoteStrip from '../QuoteStrip.astro'
 import Metrics from '../Metrics.astro'
+import LiveText from '../LiveText.astro'
 
 type Props = { pack: PagePack }
 const { pack } = Astro.props
@@ -236,6 +237,8 @@ function richText(text: string) {
     </div>
   </section>
 
+  <LiveText page={pack} />
+
   <section class="vib-faq vib-faq--light factory-bg factory-bg--grid is-pattern-on">
     <div class="wrap vib-faq__layout">
       <header class="vib-faq__head">
@@ -246,7 +249,7 @@ function richText(text: string) {
       <div class="vib-faq__list">
         {page.faqs.map((item, i) => (
           <details class="vib-faq__item">
-            <summary>{i + 1}. {item.q}</summary>
+            <summary><h3 class="faq-q">{i + 1}. {item.q}</h3></summary>
             <p><strong>Answer:</strong> {item.a}</p>
           </details>
         ))}

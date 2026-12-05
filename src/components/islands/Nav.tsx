@@ -275,7 +275,7 @@ function MegaMenu({ item }: { item: NavItem }) {
             ) : (
               <div className="nav__fly-placeholder">
                 <p className="nav__fly-kicker">Detail</p>
-                <h3>Select a service</h3>
+                <p className="nav__fly-title">Select a service</p>
                 <p>
                   Hover a service with an arrow to open its standards and related
                   tests in this panel.

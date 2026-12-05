@@ -27,6 +27,14 @@
   "description": "ITC india is a laboratory providing face mask testing as per 14683:2019, ASTM F2100 and EN 149. It has complete testing facility for particle filtration testing and Bacterial filtration testing",
   "sections": [
     {
+      "heading": "ITC India is capable of testing N95 Respirator Masks for safety in accordance with the following standards:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
       "heading": "How is Facemask testing done in a Lab?",
       "paragraphs": [
         "In the United States, respirator production is regulated by NIOSH. These devices take the place of N95 disposable respirators and are typically reserved for medical and professional personnel.",
@@ -51,8 +59,7 @@
         "Particulate respirator is most commonly used for COVID-19 prevention as it intends to filter out airborne particles.",
         "Similar to medical masks, respirators that are meant to prevent transmission of disease or topic to strict regulatory standards in oscillate countries by now best made commercially understandable.",
         "N 95 Face mask",
-        "A Particulate respirator",
-        "ITC India is capable of testing N95 Respirator Masks for safety in accordance with the following standards:"
+        "A Particulate respirator"
       ],
       "bullets": [
         "ANSI Z 87.1,"
@@ -242,14 +249,6 @@
     {
       "src": "/images/migrated/face-mask-testing-lab/d4b2ab6a23e1.jpg",
       "alt": ""
-    },
-    {
-      "src": "/images/migrated/face-mask-testing-lab/43372f38eb1d.jpg",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/face-mask-testing-lab/9c18b309dd3f.jpg",
-      "alt": ""
     }
   ],
   "scrapedImages": [
@@ -283,14 +282,6 @@
     },
     {
       "src": "/images/migrated/face-mask-testing-lab/d4b2ab6a23e1.jpg",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/face-mask-testing-lab/43372f38eb1d.jpg",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/face-mask-testing-lab/9c18b309dd3f.jpg",
       "alt": ""
     }
   ],

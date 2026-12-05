@@ -5,6 +5,7 @@ import { aboutHeroImage, aboutLabImages, aboutPage as page } from '../../data/ab
 import SiteLink from '../SiteLink.astro'
 import QuoteStrip from '../QuoteStrip.astro'
 import Metrics from '../Metrics.astro'
+import LiveText from '../LiveText.astro'
 
 type Props = { pack: PagePack }
 const { pack } = Astro.props
@@ -187,6 +188,8 @@ const h1 = pack.h1
     </div>
   </section>
 
+  <LiveText page={pack} />
+
   {/* 7 beige */}
   <section class="vib-faq vib-faq--light factory-bg factory-bg--grid is-pattern-on">
     <div class="wrap vib-faq__layout">
@@ -198,7 +201,7 @@ const h1 = pack.h1
       <div class="vib-faq__list">
         {page.faqs.map((item, i) => (
           <details class="vib-faq__item">
-            <summary>{i + 1}. {item.q}</summary>
+            <summary><h3 class="faq-q">{i + 1}. {item.q}</h3></summary>
             <p><strong>Answer:</strong> {item.a}</p>
           </details>
         ))}

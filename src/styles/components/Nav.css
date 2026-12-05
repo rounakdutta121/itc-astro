@@ -369,7 +369,8 @@
   max-width: 28rem;
 }
 
-.nav__fly-placeholder h3 {
+.nav__fly-placeholder h3,
+.nav__fly-placeholder .nav__fly-title {
   font-family: var(--display);
   font-size: 1.45rem;
   font-weight: 800;

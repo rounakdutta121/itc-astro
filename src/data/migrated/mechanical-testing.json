@@ -34,21 +34,18 @@
     },
     {
       "heading": "Mechanical Testing Services",
-      "paragraphs": [
-        "These are the mechanical testing programmes listed on this page — eight service links, each opening its dedicated laboratory or article page."
-      ],
+      "paragraphs": [],
       "bullets": [
-        "<a href=\"/face-mask-testing-lab/\">All about masks: understanding quality of masks and CE marking of masks</a>",
-        "<a href=\"/safety-testing-for-face-shield-mask-respirators-mask/\">Safety testing of masks, face shields and respirators</a>",
-        "<a href=\"/gowns-drapes-testing/\">Gowns and drapes testing</a>",
-        "<a href=\"/cable-gland-testing/\">Cable gland testing</a>",
-        "<a href=\"/cable-tray-testing-laboratory/\">Cable tray testing</a>",
-        "<a href=\"/vibration-testing/\">Vibration testing</a>",
-        "<a href=\"/corrosion-testing/\">Corrosion testing</a>",
-        "<a href=\"/testing-of-chemical-composition/\">Chemical composition testing</a>",
-        "<a href=\"/rohs-testing/\">RoHS testing</a>",
-        "<a href=\"/iso-10218-robotics-safety-testing/\">Industrial robot safety, ISO 10218</a>"
+        "<a href=\"/face-mask-testing-lab/\">All about masks</a>",
+        "<a href=\"/face-mask-testing-lab/\">Understanding Quality Of Masks</a>",
+        "<a href=\"/safety-testing-for-face-shield-mask-respirators-mask/\">Safety Testing Of Masks</a>",
+        "<a href=\"/face-mask-testing-lab/\">CE marking Of Masks</a>",
+        "<a href=\"/cable-gland-testing/\">Cable Gland Testing</a>",
+        "<a href=\"/vibration-testing/\">Vibration Testing</a>",
+        "<a href=\"/cable-tray-testing-laboratory/\">Cable Tray Testing</a>",
+        "<a href=\"/corrosion-testing/\">Corrosion Testing</a>"
       ],
+      "bulletsAs": "h3",
       "tables": [],
       "images": []
     },

@@ -50,21 +50,17 @@
     },
     {
       "heading": "Photometry Testing Services",
-      "paragraphs": [
-        "These are the photometry programmes listed on this page — seven service links, each opening its dedicated laboratory page."
-      ],
+      "paragraphs": [],
       "bullets": [
-        "<a href=\"/luminaries-led-product-testing/\">Luminaries/LED Product Testing</a> — photometric evaluation for luminaires and LED lighting products.",
-        "<a href=\"/lm-79-testing/\">LM-79 Testing</a> — optical and electrical measurements of solid-state lighting as per IES LM-79.",
-        "<a href=\"/lm-80-testing/\">LM-80 Testing</a> — lumen maintenance testing for LED packages, arrays and modules.",
-        "<a href=\"/testing-of-uv-light-bulbs/\">Testing and Calibration of UV Lamp</a> — UV lamp / UV light bulb testing programmes.",
-        "<a href=\"/calibrating-a-uv-intensity-meter/\">Calibrating a UV intensity Meter</a> — calibration of UV intensity meters for reliable irradiance readings.",
-        "<a href=\"/measuring-uv-intensity/\">Measuring UV intensity</a> — measurement of UV intensity for lamps, processes and verification setups.",
-        "<a href=\"/flicker-test-on-led-luminaries/\">Flicker test on LED luminaires</a>",
-        "<a href=\"/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/\">Photobiological safety, IEC 62471</a>",
-        "<a href=\"/rdso-photometry-testing-led-luminaries/\">RDSO photometry for railway LED luminaires</a>",
-        "<a href=\"/led-ot-light-testing/\">LED OT light testing</a>"
+        "<a href=\"/luminaries-led-product-testing/\">Luminaries/LED Product Testing</a>",
+        "<a href=\"/lm-79-testing/\">LM-79 Testing</a>",
+        "<a href=\"/lm-80-testing/\">LM-80 Testing</a>",
+        "<a href=\"/testing-of-uv-light-bulbs/\">Testing and Calibration of UV Lamp</a>",
+        "<a href=\"/testing-of-uv-light-bulbs/\">Testing and Calibration of UV Lamp</a>",
+        "<a href=\"/calibrating-a-uv-intensity-meter/\">Calibrating a UV intensity Meter</a>",
+        "<a href=\"/measuring-uv-intensity/\">Measuring UV intensity</a>"
       ],
+      "bulletsAs": "h3",
       "tables": [],
       "images": []
     },

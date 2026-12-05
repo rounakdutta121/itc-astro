@@ -143,7 +143,12 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "src": "/wp-content/uploads/2019/04/Type-1.webp",
+          "alt": "Type 1"
+        }
+      ]
     },
     {
       "heading": "Conversion of NEMA Types to IEC IP Designations",
@@ -155,117 +160,125 @@
   ],
   "images": [
     {
+      "src": "/wp-content/uploads/2019/04/Type-1.webp",
+      "alt": "Type 1"
+    },
+    {
       "src": "/images/migrated/what-is-nema-certification/b148eae24649.webp",
       "alt": "Electrical Safety Testing Laboratory"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/1ca76ca8d512.webp",
+      "src": "/wp-content/uploads/2019/04/Type-2.webp",
       "alt": "Type 2"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/c4792629b52a.webp",
+      "src": "/wp-content/uploads/2019/04/Type-3.webp",
       "alt": "Type 3"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/949fb5720338.webp",
+      "src": "/wp-content/uploads/2019/04/Type-3R.webp",
       "alt": "Type 3R"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/7d190e3e5109.webp",
+      "src": "/wp-content/uploads/2019/04/Type-3S.webp",
       "alt": "Type 3S"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/ae49ea50bea2.webp",
+      "src": "/wp-content/uploads/2019/04/Type-4.webp",
       "alt": "Type 4"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/bf27e9e1e266.webp",
+      "src": "/wp-content/uploads/2019/04/Type-4X.webp",
       "alt": "Type 4X"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/827d0df74fd9.webp",
+      "src": "/wp-content/uploads/2019/04/Type-5.webp",
       "alt": "Type 5"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/437bf8ee98c6.webp",
+      "src": "/wp-content/uploads/2019/04/Type-6.webp",
       "alt": "Type 6"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/6c7e0de58ee8.webp",
+      "src": "/wp-content/uploads/2019/04/Type-7.webp",
       "alt": "Type 7"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/8bf109c51e54.webp",
+      "src": "/wp-content/uploads/2019/04/Type-9.webp",
       "alt": "Type 9"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/37c4a867dcef.webp",
+      "src": "/wp-content/uploads/2019/04/Type-12.webp",
       "alt": "Type 12"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/08e622a9b8eb.webp",
+      "src": "/wp-content/uploads/2019/04/Type-13.webp",
       "alt": "Type 13"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/fe98b733e9a2.webp",
+      "src": "/wp-content/uploads/2019/04/Conversion-of-NEMA-Types-to-IEC-IP-Designations.webp",
       "alt": "Conversion of NEMA Types to IEC IP Designations"
     }
   ],
   "scrapedImages": [
     {
+      "src": "/wp-content/uploads/2019/04/Type-1.webp",
+      "alt": "Type 1"
+    },
+    {
       "src": "/images/migrated/what-is-nema-certification/b148eae24649.webp",
       "alt": "Electrical Safety Testing Laboratory"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/1ca76ca8d512.webp",
+      "src": "/wp-content/uploads/2019/04/Type-2.webp",
       "alt": "Type 2"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/c4792629b52a.webp",
+      "src": "/wp-content/uploads/2019/04/Type-3.webp",
       "alt": "Type 3"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/949fb5720338.webp",
+      "src": "/wp-content/uploads/2019/04/Type-3R.webp",
       "alt": "Type 3R"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/7d190e3e5109.webp",
+      "src": "/wp-content/uploads/2019/04/Type-3S.webp",
       "alt": "Type 3S"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/ae49ea50bea2.webp",
+      "src": "/wp-content/uploads/2019/04/Type-4.webp",
       "alt": "Type 4"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/bf27e9e1e266.webp",
+      "src": "/wp-content/uploads/2019/04/Type-4X.webp",
       "alt": "Type 4X"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/827d0df74fd9.webp",
+      "src": "/wp-content/uploads/2019/04/Type-5.webp",
       "alt": "Type 5"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/437bf8ee98c6.webp",
+      "src": "/wp-content/uploads/2019/04/Type-6.webp",
       "alt": "Type 6"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/6c7e0de58ee8.webp",
+      "src": "/wp-content/uploads/2019/04/Type-7.webp",
       "alt": "Type 7"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/8bf109c51e54.webp",
+      "src": "/wp-content/uploads/2019/04/Type-9.webp",
       "alt": "Type 9"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/37c4a867dcef.webp",
+      "src": "/wp-content/uploads/2019/04/Type-12.webp",
       "alt": "Type 12"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/08e622a9b8eb.webp",
+      "src": "/wp-content/uploads/2019/04/Type-13.webp",
       "alt": "Type 13"
     },
     {
-      "src": "/images/migrated/what-is-nema-certification/fe98b733e9a2.webp",
+      "src": "/wp-content/uploads/2019/04/Conversion-of-NEMA-Types-to-IEC-IP-Designations.webp",
       "alt": "Conversion of NEMA Types to IEC IP Designations"
     }
   ],

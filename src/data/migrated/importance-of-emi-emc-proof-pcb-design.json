@@ -73,9 +73,7 @@
     },
     {
       "heading": "Course Outline:",
-      "paragraphs": [
-        "Introduction"
-      ],
+      "paragraphs": [],
       "keep": [
         "Introduction"
       ],
@@ -91,6 +89,22 @@
       ],
       "tables": [],
       "images": []
+    },
+    {
+      "heading": "Experts/Tutors Introduction",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 2
+    },
+    {
+      "heading": "Introduction",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is EMI/EMC?",

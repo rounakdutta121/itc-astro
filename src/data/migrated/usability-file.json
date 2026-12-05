@@ -27,6 +27,30 @@
   "description": "What is Usability File? Term ‘usability` is “a multi-dimensional quality that refers to the ability of a human to interact easily and relatively error-free with a system or product.” Therefore, throughout time, terms such as ‘user-friendly’ or ‘intuitive’ have become connected to the concept of usability. It also indicates that a system should work the…Read More+",
   "sections": [
     {
+      "heading": "Design Input",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Design Verification:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Design Validation:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
       "heading": "What is Usability File?",
       "paragraphs": [
         "Term ‘usability` is “a multi-dimensional quality that refers to the ability of a human to interact easily and relatively error-free with a system or product.” Therefore, throughout time, terms such as ‘user-friendly’ or ‘intuitive’ have become connected to the concept of usability. It also indicates that a system should work the way users expect it to. When it comes to healthcare and medical devices, usability has a great impact on it. If a medical device is lacking usability, there is a higher possibility that errors occur, or the use of the device might be slower, i.e. not as intended. Consequently, delivery of therapy may suffer or lack completely and patient safety may be in danger."
@@ -97,7 +121,6 @@
       ],
       "bullets": [
         "Design Controls -The need for human factors is implied:",
-        "Design input – includes “needs of the user and patient”",
         "Design verification – performance criteria met",
         "Design validation – “… devices conform to defined user needs and intended uses and shall include testing of production units under actual or simulated use conditions. Design validation shall include software validation and risk analysis….” [incl. use‐related risks]."
       ],

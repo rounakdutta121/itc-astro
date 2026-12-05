@@ -60,8 +60,7 @@
     {
       "heading": "Does not applicable :",
       "paragraphs": [
-        "There is a list of tests performed on the batteries for safe operation characteristics, durability Characterstics & performance Characteristics.",
-        "Why ITC? ITC is a photometric calibration lab which owns a number of reference detectors which are traceable to International standard systems of units. We have a team of trained technical experts. We offer calibration services at affordable costs."
+        "There is a list of tests performed on the batteries for safe operation characteristics, durability Characterstics & performance Characteristics."
       ],
       "bullets": [
         "lead-acid cells and monobloc batteries used for vehicle engine starting applications",
@@ -212,6 +211,38 @@
         }
       ],
       "images": []
+    },
+    {
+      "heading": "Safe operation characteristics",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Performance characteristics",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Durability Characteristics",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Why ITC?",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
     }
   ],
   "images": [

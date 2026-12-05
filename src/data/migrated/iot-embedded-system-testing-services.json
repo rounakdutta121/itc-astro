@@ -42,6 +42,22 @@
       "images": []
     },
     {
+      "heading": "🎥 Visual Equipment Insights",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 2
+    },
+    {
+      "heading": "🔗 Internal & External Resources",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 2
+    },
+    {
       "heading": "What is IoT and Embedded System Testing?",
       "paragraphs": [
         "IoT (Internet of Things) and Embedded System Testing is the process of evaluating the performance, reliability, security, and interoperability of smart devices that combine sensors, actuators, microcontrollers, and communication modules to interact with the environment and the internet. These tests ensure that connected devices function safely and consistently under real-world conditions."

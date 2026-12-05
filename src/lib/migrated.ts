@@ -376,7 +376,8 @@ export function articleModel(pack: PagePack) {
   for (const sec of [...storySections, ...(conclusion ? [conclusion] : [])]) {
     for (const im of scrapedOnly(sec.images)) ownedSrc.add(im.src)
   }
-  const extras = allImages.filter((im) => !ownedSrc.has(im.src)).slice(0, 8)
+  // F4: keep every live image (no 8-per-page / 3-per-section caps)
+  const extras = allImages.filter((im) => !ownedSrc.has(im.src))
   const assigned: Figure[][] = storySections.map(() => [])
   extras.forEach((im, i) => {
     if (!storySections.length) return
@@ -386,17 +387,17 @@ export function articleModel(pack: PagePack) {
   const story: StoryBlock[] = storySections.map((sec, si) => ({
     sec,
     index: si + 1,
-    images: [...scrapedOnly(sec.images).slice(0, 2), ...(assigned[si] || [])].slice(0, 3),
+    images: [...scrapedOnly(sec.images), ...(assigned[si] || [])],
   }))
 
   return {
     story,
-    orphanImages: storySections.length ? [] : allImages.slice(0, 8),
+    orphanImages: storySections.length ? [] : allImages,
     conclusion: conclusion
       ? { sec: conclusion, index: storySections.length + 1, images: scrapedOnly(conclusion.images) }
       : null,
     faqSections,
-    mediaCount: Math.min(allImages.length, 8),
+    mediaCount: allImages.length,
     moduleCount: storySections.length,
     sidebar: buildSidebar(pack),
   }

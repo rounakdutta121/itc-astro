@@ -41,8 +41,7 @@
         "e) The handset shall support SMS in Indian languages.",
         "f) The handset shall support MMS in Indian languages.",
         "g) The handset shall support email in Indian languages.",
-        "The mobile phone handset must support the display of at least three Indian languages, namely, Hindi, Bengali and Oriya, in addition to English.",
-        "The specific requirements for the display of Indian languages on mobile phone handsets are as follows:"
+        "The mobile phone handset must support the display of at least three Indian languages, namely, Hindi, Bengali and Oriya, in addition to English."
       ],
       "bullets": [],
       "tables": [],
@@ -78,6 +77,14 @@
         "d) Gujarati Script- IS 16333 (Part 3)",
         "e) Kannada Script- IS 16333 (Part 3)"
       ]
+    },
+    {
+      "heading": "The specific requirements for the display of Indian languages on mobile phone handsets are as follows:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 2
     }
   ],
   "images": [

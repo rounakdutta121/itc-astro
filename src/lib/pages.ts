@@ -16,6 +16,10 @@ export type Section = {
   images?: ImageRef[]
   /** Short live lines that must stay visible (migration audit 3 Dec), even under 40 characters. */
   keep?: string[]
+  /** F6: render bullets as H3 links instead of a list */
+  bulletsAs?: 'h3'
+  /** F13: live heading level when not H2 (default H2) */
+  level?: 2 | 3 | 4 | 5 | 6
 }
 export type RelatedLink = { href: string; label: string }
 

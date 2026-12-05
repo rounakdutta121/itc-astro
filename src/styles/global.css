@@ -37,6 +37,14 @@ html {
   max-width: 100%;
 }
 
+/* F1: FAQ question headings keep the same look as plain summary text */
+.faq-q {
+  display: inline;
+  font: inherit;
+  margin: 0;
+  color: inherit;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

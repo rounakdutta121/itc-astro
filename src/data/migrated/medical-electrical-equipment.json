@@ -23,6 +23,14 @@
   "description": "Medical Electrical Equipment is defined in the standard as electrical equipment having an applied part or transferring energy to or from the patient or detecting such energy transfer to or from the patient and which is",
   "sections": [
     {
+      "heading": "High Frequency Surgical Equipment",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 4
+    },
+    {
       "heading": "What is Medical Electrical Equipment?",
       "paragraphs": [
         "Medical Electrical Equipment is defined in the standard as electrical equipment having an applied part or transferring energy to or from the patient or detecting such energy transfer to or from the patient and which is:"
@@ -36,9 +44,7 @@
     },
     {
       "heading": "This includes a wide range of medical devices, for example:",
-      "paragraphs": [
-        "High Frequency Surgical Equipment"
-      ],
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -88,7 +94,7 @@
     {
       "heading": "Applicable Standard to Medical Devices & Medical Systems:",
       "paragraphs": [
-        "IEC 60601 is a family of standards whose scope covers the safety, essential performance and electromagnetic compatibility of Medical Electrical Equipment and Systems. The “Part 1” of standard, IEC 60601-1 covers basic safety and essential performance for all Medical Electrical Equipment and the “Part 2” or “Particular” standards cover requirements for specific product groups (e.g IEC 60601-2-2 High Frequency Surgical Equipment)."
+        "IEC 60601 is a family of standards whose scope covers the safety, essential performance and electromagnetic compatibility of Medical Electrical Equipment and Systems. The “Part 1” of standard, IEC 60601-1 covers basic safety and essential performance for all Medical Electrical Equipment and the “Part 2” or “Particular” standards cover requirements for specific product groups (e.g IEC 60601-2-2 )."
       ],
       "bullets": [],
       "tables": [],

@@ -147,6 +147,27 @@
       "images": []
     },
     {
+      "heading": "Electronic testing services",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/emc-emi-testing/\">EMC/EMI Testing</a>",
+        "<a href=\"/household/\">Household Equipment Testing</a>",
+        "<a href=\"/it-equipments-testing/\">Information Technology Testing</a>",
+        "<a href=\"/electro-medical-equipments-testing/\">Electromedical Equipment Testing</a>",
+        "<a href=\"/electrical-safety-testing-for-medical-device/\">Testing For Medical Devices</a>",
+        "<a href=\"/iec-80601-2-49-testing/\">Patient Monitor testing IS 13450 PART 2 SEC 49/ IEC 80601-2-49/ISO 80601-2-49</a>",
+        "<a href=\"/batteries-for-portable-products-testing-lab-is-16046-iec-62133/\">Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133)</a>",
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">Ventilator testing Lab as per ISO 80601-2-12</a>",
+        "<a href=\"/iec-60601-2-10/\">Nerve and Muscle Stimulator Testing as per IEC 60601-2-10</a>",
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">FREE testing for ventilators as per ISO 80601-2-12 /IEC 60601-1</a>",
+        "<a href=\"/testing-of-micro-wave-ovens/\">Testing of Micro- Wave Ovens as per IEC 60335-2-25 and IS 302 part 2 sec 25</a>",
+        "<a href=\"/testing-of-sensors-as-per-standard-iec-60751/\">Testing of sensors as per IEC 60751</a>"
+      ],
+      "bulletsAs": "h3",
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Related testing services",
       "paragraphs": [
         "Other services for electronic product makers:"

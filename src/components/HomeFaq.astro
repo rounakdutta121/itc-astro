@@ -12,7 +12,7 @@ import { company, homeFaqs } from '../data/content'
     <div class="home-faq__list">
       {homeFaqs.map((item, i) => (
         <details class="home-faq__item">
-          <summary>{i + 1}. {item.q}</summary>
+          <summary><h3 class="faq-q">{i + 1}. {item.q}</h3></summary>
           <p>{item.a}</p>
         </details>
       ))}

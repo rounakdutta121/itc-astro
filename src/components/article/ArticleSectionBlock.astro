@@ -8,20 +8,31 @@ import ArticleFigure from './ArticleFigure.astro'
 type Props = { block: StoryBlock }
 const { sec, index, images } = Astro.props.block
 const tables = realTables(sec.tables)
+const level = sec.level && sec.level >= 2 && sec.level <= 6 ? sec.level : 2
+const HeadingTag = `h${level}` as 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+const asH3Links = sec.bulletsAs === 'h3'
 ---
 
 <section class="migrated-article__block">
   <header class="migrated-article__block-head">
     <span class="migrated-article__index" aria-hidden="true">{String(index).padStart(2, '0')}</span>
-    <h2 class="migrated-article__heading">{sec.heading}</h2>
+    <HeadingTag class="migrated-article__heading">{sec.heading}</HeadingTag>
   </header>
   <div class="migrated-article__block-body">
     {sec.paragraphs.map((p) => <p><LinkedText text={p} /></p>)}
     {
       sec.bullets.length ? (
-        <ul class="migrated-article__bullets">
-          {sec.bullets.map((b) => <li><LinkedText text={b} /></li>)}
-        </ul>
+        asH3Links ? (
+          <div class="migrated-article__h3-links">
+            {sec.bullets.map((b) => (
+              <h3 class="migrated-article__subhead"><LinkedText text={b} /></h3>
+            ))}
+          </div>
+        ) : (
+          <ul class="migrated-article__bullets">
+            {sec.bullets.map((b) => <li><LinkedText text={b} /></li>)}
+          </ul>
+        )
       ) : null
     }
     <SectionTables tables={tables} />

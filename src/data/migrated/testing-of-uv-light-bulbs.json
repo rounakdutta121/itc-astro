@@ -18,7 +18,7 @@
   "path": "/testing-of-uv-light-bulbs/",
   "source": "https://www.itcindia.org/testing-of-uv-light-bulbs/",
   "ok": true,
-  "title": "UV Testing: Testing of UV light Bulbs - Electrical Safety Testing Laboratory",
+  "title": "UV Testing Lab | Testing of UV Light Bulbs & UV-C Lamps | ITC India",
   "h1": "UV Testing: Testing of UV Light Bulbs",
   "description": "ITC India ia a testing lab that conduct UV Testing for UV lights and UV light bulbs. The tests conducted under UV light testing are...",
   "sections": [
@@ -30,6 +30,14 @@
       "bullets": [],
       "tables": [],
       "images": []
+    },
+    {
+      "heading": "Testing lab for calibration of UV bulb",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is UV?",
@@ -323,7 +331,7 @@
       "label": "CALIBRATION OF PROFILE PROJECTORS"
     }
   ],
-  "seoTitle": "UV Testing Lab | UV Lamp & UV-C Bulb Testing | ITC India",
+  "seoTitle": "UV Testing Lab | Testing of UV Light Bulbs & UV-C Lamps | ITC India",
   "metaDescription": "UV testing for UV lamps, UV-C disinfection bulbs and devices: UV irradiance, photobiological safety (IEC 62471) and electrical safety. Get a quote.",
   "canonical": "https://www.itcindia.org/testing-of-uv-light-bulbs/",
   "robots": "index, follow",

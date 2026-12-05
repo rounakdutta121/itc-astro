@@ -73,10 +73,7 @@
     },
     {
       "heading": "Sample Size",
-      "paragraphs": [
-        "Step 3: Use latest data for curve fit",
-        "Step 4: Curve fit and projection"
-      ],
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -105,6 +102,22 @@
       "bullets": [],
       "tables": [],
       "images": []
+    },
+    {
+      "heading": "Step 3: Use latest data for curve fit",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 4
+    },
+    {
+      "heading": "Step 4: Curve fit and projection",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 4
     }
   ],
   "images": [

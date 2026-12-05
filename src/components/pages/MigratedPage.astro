@@ -100,12 +100,12 @@ const isContact = pack.path === '/contact-us/'
                 <section class="migrated-article__faq">
                   <header class="migrated-article__block-head">
                     <span class="migrated-article__index" aria-hidden="true">FAQ</span>
-                    <h2 class="migrated-article__heading">Frequently asked questions</h2>
+                    <h2 class="migrated-article__heading">FAQs</h2>
                   </header>
                   <div class="migrated-article__faq-list">
                     {model.faqSections.map((item, fi) => (
                       <details class="migrated-article__faq-item" open={fi === 0}>
-                        <summary>{fi + 1}. {item.heading}</summary>
+                        <summary><h3 class="faq-q">{fi + 1}. {item.heading}</h3></summary>
                         {item.paragraphs.map((p, pi) => (
                           <p>{pi === 0 ? <strong>Answer: </strong> : null}<LinkedText text={p} /></p>
                         ))}
@@ -154,7 +154,7 @@ const isContact = pack.path === '/contact-us/'
               <span class="migrated-side__pulse" aria-hidden="true"></span>
               <span>Live index</span>
             </div>
-            <h2>{model.sidebar.heading}</h2>
+            <p class="migrated-side__title">{model.sidebar.heading}</p>
             <p>{model.sidebar.note}</p>
           </header>
           <nav class="migrated-side__nav" data-lenis-prevent="true">
